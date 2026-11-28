@@ -31,8 +31,9 @@ that way, and how you tested it.
 
 ### Before you start <!-- {docsify-ignore} -->
 
-Before reading the instructions for this part of the project, review the [rubric](#grading-criteria),
-especially the A+ / Exceeds Expectations category.
+Before reading the instructions for this part of the project, review the
+[rubric](project-2c-practice.html ':ignore :target=_blank'), especially the A+ / Exceeds Expectations
+category.
 
 As a group, discuss which grade bracket you are aiming for and what it will take to get there. Be
 realistic about everyone's availability and willingness to put in the work. Do not overpromise and
@@ -124,8 +125,7 @@ Before your session, re-read your design requirements document and your testing 
 app you submitted for Part B.
 
 Rehearse together with the [practice sheet](project-2c-practice.html ':ignore :target=_blank'),
-which opens in a new tab. It has a demo timer, a question timer and a feature draw, and you can
-tick the rubric as you go or print it.
+which opens in a new tab. Print it, and tick the items your group would lose points for.
 
 ### Ready and on time <!-- {docsify-ignore} -->
 
@@ -211,51 +211,48 @@ To prepare, find one before-and-after prompt in your transcripts, and one Copilo
 
 ## Grading criteria
 
-Your viva voce score is based on seven criteria, out of 90 points:
+The viva voce is scored out of 90 points, across 7 criteria:
 
-1. Ready and on time, 10 points. We will evaluate whether your group is ready when we say go, and
-   finishes the demo before 5:00.
-2. One connected demo, 10 points. We will evaluate whether every member presents, in a clear order,
-   without long gaps, and whether your group has clearly rehearsed together.
-3. Design decisions, 15 points. We will evaluate whether you can explain why you designed a feature
-   this way for your user, what else you considered, and what changed from your sketch or design
-   document.
-4. How it works, 15 points. We will evaluate whether a member who did not build a feature can trace
-   it from what goes in to what comes out, and name the course concept at work.
-5. Testing and bugs, 10 points. We will evaluate whether you can explain how you decided what to
-   test, one bug from finding it to checking the fix, and what you would do differently.
-6. Working with Copilot, 15 points. We will evaluate whether you can show that you judged Copilot's
-   output: a prompt you changed, and a mistake it made.
-7. Whole-group understanding, 15 points. We will evaluate whether every member answers accurately,
-   in their own words, including about parts of the app they did not build.
+1. Ready and on time, 10 points. The group is ready when the TA says go, and the demo finishes
+   before 5:00.
+2. One connected demo, 10 points. Every member presents, in a clear order, without long gaps, and
+   the demo is clearly rehearsed.
+3. Design decisions, 15 points. The group explains why a feature was designed this way for the
+   user, what else was considered, and what changed from the sketch or design document.
+4. How it works, 15 points. A member who did not build a feature traces it from input to output,
+   and names the course concept at work.
+5. Testing and bugs, 10 points. The group explains how it decided what to test, 1 bug from finding
+   it to checking the fix, and what it would do differently.
+6. Working with Copilot, 15 points. The group shows that it judged Copilot's output: a changed
+   prompt, and a mistake Copilot made.
+7. Whole-group understanding, 15 points. Every member answers accurately, in their own words,
+   including about parts of the app they did not build.
 
-How your TA marks each criterion:
+How each criterion is marked:
 
 - Each criterion starts at full points
-- For each item under [Grading scale](#grading-scale) that applies, your TA takes off the points
-  shown next to it
-- Some items have two levels, such as a reason that is missing or only partly there. Your TA takes
-  off one level, not both
-- A gap is taken off once, in one criterion
-- Your TA may take off more points for something the list does not cover, and names it in your
-  feedback
+- For each item under [Grading scale](#grading-scale) that applies, the points shown next to it are
+  taken off
+- Some items have 2 levels, such as a reason that is missing or only partly there. Only 1 level is
+  taken off
+- A gap is taken off once, in 1 criterion
+- The TA may take off points for something the list does not cover, and names it in the feedback
 - A criterion cannot go below 0
-- What you show in the demo and what you say in the questions count the same
-- We do not take points off for nervousness, accent, taking time to think, or technical problems
-  outside your control
+- The demo and the answers to questions count the same
+- No points are taken off for nervousness, accent, taking time to think, or technical problems
+  outside the group's control
 
 ### Steering questions <!-- {docsify-ignore} -->
 
-Answer the whole question the first time. If your answer leaves out part of what we asked, we may
-ask for that part again, more narrowly or with a hint. This is a steering question.
+A steering question asks again, more narrowly or with a hint, for part of a question that the first
+answer left out.
 
 - Each steering question costs 1 point from that criterion, up to 3 points per criterion
-- If you still cannot answer after a steering question, the steering question costs nothing. Your
-  TA takes off the item instead
+- A steering question that still gets no answer costs nothing. The item is taken off instead
 - These cost nothing: a follow-up question listed under [Details](#details), a new question, a
-  question to another member, asking us to repeat or rephrase a question, and taking time to think
-- We spend about 2 minutes on each of criteria 3 to 6. When the time is up, we move on and mark the
-  criterion from what you said. Moving on is not a steering question
+  question to another member, a request to repeat or rephrase a question, and time to think
+- About 2 minutes are spent on each of criteria 3 to 6. When the time is up, the TA moves on and
+  marks the criterion from what was said. Moving on is not a steering question
 
 ### Your Part C mark <!-- {docsify-ignore} -->
 
@@ -283,80 +280,83 @@ LockDown Browser, for the best, second best and third best project in their sect
 
 ## Grading scale
 
-Each criterion starts at full points. The table under each criterion lists what your TA takes points
-off for. The same rubric is on the [practice sheet](project-2c-practice.html ':ignore :target=_blank'),
-which you can print.
+Each criterion starts at full points. The table under each criterion lists possible items that lose
+points. It is not a complete list. The TA may also take off points for something the list does not
+cover, and names it in the feedback.
+
+The same rubric is on the printable
+[practice sheet](project-2c-practice.html ':ignore :target=_blank').
 
 ### 1. Ready and on time (10 points) <!-- {docsify-ignore} -->
 
-| Your TA takes off points if | Points |
+| Possible items | Points |
 | :-------------------------- | :----: |
-| Your group is not in the room with your app on the screen when we say go | 5 |
-| We stop the demo at 5:00 | 5 |
+| Group not in the room, or app not on the screen, when the TA says go | 5 |
+| Demo stopped at 5:00 | 5 |
 
 ### 2. One connected demo (10 points) <!-- {docsify-ignore} -->
 
-| Your TA takes off points if | Points |
+| Possible items | Points |
 | :-------------------------- | :----: |
-| A member who is in the room does not present | 3 |
-| There is no clear order: features are shown at random, or the demo jumps back and forth | 1.5 |
-| There are long gaps: silence or waiting longer than 10 seconds | 1.5 |
-| There is no sign of rehearsal: members are unsure who speaks next, or a speaker does not continue from where the last one stopped | 4 |
+| A member in the room does not present | 3 |
+| No clear order: the demo jumps back and forth | 1.5 |
+| Gaps longer than 10 seconds | 1.5 |
+| No sign of rehearsal: unclear who speaks next, or speakers do not pick up from each other | 4 |
 
 ### 3. Design decisions (15 points) <!-- {docsify-ignore} -->
 
-| Your TA takes off points if | Points |
+| Possible items | Points |
 | :-------------------------- | :----: |
-| Your reason is not tied to your user, for example "it is easier" or "Copilot suggested it" | 5 |
-| You name an alternative, but not why you did not use it | 2.5 |
-| You name no alternative | 5 |
-| You name a change from your sketch or design document, but not why you made it | 2.5 |
-| You cannot name a change from your sketch or design document | 5 |
+| Reason is general ("it is easier to use") or handed off ("Copilot suggested it") | 5 |
+| Alternative named without saying why it was rejected | 2.5 |
+| No alternative named | 5 |
+| Change from the sketch or design document named without a reason | 2.5 |
+| No change from the sketch or design document named | 5 |
 
 ### 4. How it works (15 points) <!-- {docsify-ignore} -->
 
-| Your TA takes off points if | Points |
+| Possible items | Points |
 | :-------------------------- | :----: |
-| You explain the course concept correctly, but cannot show where it is in the app | 2.5 |
-| You explain the course concept incorrectly | 5 |
-| One step of what the app does with the input is missing or wrong | 2.5 |
-| You cannot explain what the app does with the input | 5 |
-| What goes in or what comes out is unclear | 2.5 |
-| Both what goes in and what comes out are unclear | 5 |
+| Concept explained correctly, but not shown in the app | 2.5 |
+| Concept explained incorrectly | 5 |
+| 1 step between input and output missing or wrong | 2.5 |
+| No explanation of what the app does with the input | 5 |
+| Input or output unclear | 2.5 |
+| Input and output both unclear | 5 |
 
 ### 5. Testing and bugs (10 points) <!-- {docsify-ignore} -->
 
-| Your TA takes off points if | Points |
+| Possible items | Points |
 | :-------------------------- | :----: |
-| You describe how you decided what to test only in general terms, such as "we tried everything" | 2.5 |
-| Your bug is missing how you found it or how you fixed it | 1.5 |
-| You cannot describe a bug, or the test most likely to find one | 2.5 |
-| You do not say how you knew the fix worked. Not counted if you cannot describe a bug | 2.5 |
-| You do not say what you would do differently | 2.5 |
+| Testing described only in general terms ("everything was tested") | 2.5 |
+| Bug described without how it was found or fixed | 1.5 |
+| Neither a bug nor the test most likely to find one is described | 2.5 |
+| No check that the fix worked. Not counted if no bug is described | 2.5 |
+| Nothing named to do differently next time | 2.5 |
 
 ### 6. Working with Copilot (15 points) <!-- {docsify-ignore} -->
 
-| Your TA takes off points if | Points |
+| Possible items | Points |
 | :-------------------------- | :----: |
-| You show a changed prompt, but not why you changed it | 2.5 |
-| You show no changed prompt, and cannot say how you judged Copilot's first answer | 5 |
-| You cannot say what improved after the change. Not counted if you show no changed prompt | 5 |
-| You name a Copilot mistake, but not how you noticed it | 2.5 |
-| You cannot name a Copilot mistake, or say how you checked its code | 5 |
+| Changed prompt shown without a reason | 2.5 |
+| No changed prompt, and no account of how the first answer was judged | 5 |
+| No improvement named after the change. Not counted if no changed prompt is shown | 5 |
+| Copilot mistake named without saying how it was noticed | 2.5 |
+| No Copilot mistake named, and no account of how its code was checked | 5 |
 
 ### 7. Whole-group understanding (15 points) <!-- {docsify-ignore} -->
 
-| Your TA takes off points if | Points |
+| Possible items | Points |
 | :-------------------------- | :----: |
-| One member cannot answer a question about a part they did not build | 2.5 |
-| Two or more members cannot answer a question about a part they did not build | 5 |
-| One member reads a full answer aloud from a script, notes or slides | 2.5 |
-| Two or more members read full answers aloud | 5 |
-| Fewer than half the members give almost every answer | 5 |
+| 1 member cannot answer about a part they did not build | 2.5 |
+| 2 or more members cannot answer about a part they did not build | 5 |
+| 1 member reads a full answer from a script, notes or slides | 2.5 |
+| 2 or more members read full answers | 5 |
+| Fewer than half the members carry the session | 5 |
 
-### Your score and its band <!-- {docsify-ignore} -->
+### Score bands <!-- {docsify-ignore} -->
 
-Your viva voce score out of 90 falls in one of the four bands described in
+The viva voce score out of 90 falls in 1 of the 4 bands described in
 [How this is graded](project-2.md#how-this-is-graded):
 
 | Viva voce score | Band |

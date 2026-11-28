@@ -205,7 +205,7 @@ integrity process. -->
 - Part A has its own [rubric](project-2a.md#grading-criteria), marked complete, partial or
   incomplete
 - Part B uses the [Part B rubric](project-2b.md#grading-criteria)
-- Part C uses the [Part C rubric](project-2c.md#grading-criteria)
+- Part C uses the [Part C rubric](project-2c-practice.html ':ignore :target=_blank')
 - The rubrics ask only for what each part's page asks for, plus the optional Exceeds Expectations
   items listed under each criterion in [Part B](project-2b.md#grading-scale)
 
