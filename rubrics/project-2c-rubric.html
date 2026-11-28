@@ -6,7 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Project 2C Viva Voce</title>
   <meta name="description" content="The Project 2C viva voce rubric on one printable sheet.">
-  <link rel="icon" href="assets/favicon/ubc-favicon.jpg">
+  <!--
+    Source of docs/assets/project-resources/project-2c-rubric.pdf, the rubric the Project 2C page links to.
+    To change the rubric: edit the Markdown in the rubric-source block below, open this file in a browser,
+    choose Print or save as PDF (Letter, headers and footers off, background graphics on), and replace the PDF.
+  -->
   <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
   <script>
@@ -195,7 +199,7 @@
 
 <body>
   <nav class="bar" aria-label="Sheet actions">
-    <a href="index.html#/project-2c">Project 2C page</a>
+    <span></span>
     <button type="button" id="print">Print or save as PDF</button>
   </nav>
 
@@ -209,8 +213,141 @@
       </div>
     </header>
 
-    <div id="rubric"><p>Loading the rubric from the Project 2C page.</p></div>
+    <div id="rubric"><p>Loading the rubric.</p></div>
   </main>
+
+  <script type="text/markdown" id="rubric-source">
+# Project 2C: Viva Voce
+
+## Grading criteria
+
+The viva voce is scored out of 90 points, across 7 criteria:
+
+1. Ready and on time, 10 points. The group is ready when the TA says go, and the demo finishes
+   before 5:00.
+2. One connected demo, 10 points. Every member presents, in a clear order, without long gaps, and
+   the demo is clearly rehearsed.
+3. Design decisions, 15 points. The group explains why a feature was designed this way for the
+   user, what else was considered, and what changed from the sketch or design document.
+4. How it works, 15 points. A member who did not build a feature traces it from input to output,
+   and names the course concept at work.
+5. Testing and bugs, 10 points. The group explains how it decided what to test, 1 bug from finding
+   it to checking the fix, and what it would do differently.
+6. Working with Copilot, 15 points. The group shows that it judged Copilot's output: a changed
+   prompt, and a mistake Copilot made.
+7. Whole-group understanding, 15 points. Every member answers accurately, in their own words,
+   including about parts of the app they did not build.
+
+How each criterion is marked:
+
+- Each criterion starts at full points
+- For each possible item that applies, the points shown next to it are taken off
+- Some items have 2 levels, such as a reason that is missing or only partly there. Only 1 level is
+  taken off
+- A gap is taken off once, in 1 criterion
+- The TA may take off points for something the list does not cover, and names it in the feedback
+- A criterion cannot go below 0
+- The demo and the answers to questions count the same
+- No points are taken off for nervousness, accent, taking time to think, or technical problems
+  outside the group's control
+
+### Steering questions <!-- {docsify-ignore} -->
+
+A steering question asks again, more narrowly or with a hint, for part of a question that the first
+answer left out.
+
+- Each steering question costs 1 point from that criterion, up to 3 points per criterion
+- A steering question that still gets no answer costs nothing. The item is taken off instead
+- These cost nothing: a follow-up question listed under Details on the Project 2C page, a new question, a
+  question to another member, a request to repeat or rephrase a question, and time to think
+- About 2 minutes are spent on each of criteria 3 to 6. When the time is up, the TA moves on and
+  marks the criterion from what was said. Moving on is not a steering question
+
+## Grading scale
+
+Each criterion starts at full points. The table under each criterion lists possible items that lose
+points. It is not a complete list. The TA may also take off points for something the list does not
+cover, and names it in the feedback.
+
+### 1. Ready and on time (10 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Group not in the room, or app not on the screen, when the TA says go | 5 |
+| Demo stopped at 5:00 | 5 |
+
+### 2. One connected demo (10 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| A member in the room does not present | 3 |
+| No clear order: the demo jumps back and forth | 1.5 |
+| Gaps longer than 10 seconds | 1.5 |
+| No sign of rehearsal: unclear who speaks next, or speakers do not pick up from each other | 4 |
+
+### 3. Design decisions (15 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Reason is general ("it is easier to use") or handed off ("Copilot suggested it") | 5 |
+| Alternative named without saying why it was rejected | 2.5 |
+| No alternative named | 5 |
+| Change from the sketch or design document named without a reason | 2.5 |
+| No change from the sketch or design document named | 5 |
+
+### 4. How it works (15 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Concept explained correctly, but not shown in the app | 2.5 |
+| Concept explained incorrectly | 5 |
+| 1 step between input and output missing or wrong | 2.5 |
+| No explanation of what the app does with the input | 5 |
+| Input or output unclear | 2.5 |
+| Input and output both unclear | 5 |
+
+### 5. Testing and bugs (10 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Testing described only in general terms ("everything was tested") | 2.5 |
+| Bug described without how it was found or fixed | 1.5 |
+| Neither a bug nor the test most likely to find one is described | 2.5 |
+| No check that the fix worked. Not counted if no bug is described | 2.5 |
+| Nothing named to do differently next time | 2.5 |
+
+### 6. Working with Copilot (15 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Changed prompt shown without a reason | 2.5 |
+| No changed prompt, and no account of how the first answer was judged | 5 |
+| No improvement named after the change. Not counted if no changed prompt is shown | 5 |
+| Copilot mistake named without saying how it was noticed | 2.5 |
+| No Copilot mistake named, and no account of how its code was checked | 5 |
+
+### 7. Whole-group understanding (15 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| 1 member cannot answer about a part they did not build | 2.5 |
+| 2 or more members cannot answer about a part they did not build | 5 |
+| 1 member reads a full answer from a script, notes or slides | 2.5 |
+| 2 or more members read full answers | 5 |
+| Fewer than half the members carry the session | 5 |
+
+### Score bands <!-- {docsify-ignore} -->
+
+The viva voce score out of 90 falls in 1 of the 4 bands described in
+[How this is graded](project-2.md#how-this-is-graded):
+
+| Viva voce score | Band |
+| :-------------- | :--- |
+| 81 to 90 | Exceeds Expectations (A+) |
+| 72 to 80.5 | Meets Expectations (A-, A) |
+| 61.5 to 71.5 | Approaches Expectations (B- to B+) |
+| 61 or less | Not Within Expectations (C+ and below) |
+</script>
 
   <script>
     (function () {
@@ -534,18 +671,15 @@
 
       document.getElementById('print').addEventListener('click', function () { window.print(); });
 
-      fetch('project-2c.md', { cache: 'no-cache' })
-        .then(function (res) { if (!res.ok) throw new Error(res.status); return res.text(); })
-        .then(function (md) {
-          var data = parse(md);
-          if (!data.criteria.length) throw new Error('no criteria');
-          render(data);
-        })
-        .catch(function () {
-          var root = document.getElementById('rubric');
-          root.textContent = '';
-          root.appendChild(el('p', 'error', 'The rubric could not be loaded. Open this sheet from the course website, or use the rubric on the Project 2C page.'));
-        });
+      try {
+        var data = parse(document.getElementById('rubric-source').textContent);
+        if (!data.criteria.length) throw new Error('no criteria');
+        render(data);
+      } catch (e) {
+        var root = document.getElementById('rubric');
+        root.textContent = '';
+        root.appendChild(el('p', 'error', 'The rubric could not be read. Check the Markdown in the rubric-source block.'));
+      }
     })();
   </script>
 </body>
