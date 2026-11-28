@@ -1,8 +1,5 @@
 # Project 2: From Blocks to Code
 
-> [!NOTE]
-> The viva voce rubric is to be announced.
-
 <details class="changelog">
 <summary>Changelog</summary>
 
@@ -207,15 +204,19 @@ integrity process. -->
 
 - Part A has its own [rubric](project-2a.md#grading-criteria), marked complete, partial or
   incomplete
-- Part B uses the [Part B rubric](project-2b.md#grading-criteria). The Part C rubric is to be
-  announced
+- Part B uses the [Part B rubric](project-2b.md#grading-criteria)
+- Part C uses the [Part C rubric](project-2c.md#grading-criteria)
 - The rubrics ask only for what each part's page asks for, plus the optional Exceeds Expectations
   items listed under each criterion in [Part B](project-2b.md#grading-scale)
 
 ### The four bands <!-- {docsify-ignore} -->
 
-Each criterion in Parts B and C is worth a set number of points and gets one of four bands. The
-band sets the share of those points you can earn.
+Each criterion in Part B is worth a set number of points and gets one of four bands. The band sets
+the share of those points you can earn.
+
+Part C works differently. Each criterion starts at full points, and your TA takes off points for
+each missing item. Your viva voce total out of 90 then falls in one of the same four bands. See the
+[Part C grading scale](project-2c.md#grading-scale).
 
 | Band | What it means | UBC letter grades | Share of the criterion's points |
 | :-- | :-- | :-- | :--: |
