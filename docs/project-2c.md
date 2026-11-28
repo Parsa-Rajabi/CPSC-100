@@ -32,7 +32,7 @@ that way, and how you tested it.
 ### Before you start <!-- {docsify-ignore} -->
 
 Before reading the instructions for this part of the project, review the
-[rubric](project-2c-practice.html ':ignore :target=_blank'), especially the A+ / Exceeds Expectations
+[rubric](assets/project-resources/project-2c-rubric.pdf ':ignore :target=_blank'), especially the A+ / Exceeds Expectations
 category.
 
 As a group, discuss which grade bracket you are aiming for and what it will take to get there. Be
@@ -124,8 +124,8 @@ video and audio. See [Regrading criteria](#regrading-criteria).
 Before your session, re-read your design requirements document and your testing report. Demo the
 app you submitted for Part B.
 
-Rehearse together with the [practice sheet](project-2c-practice.html ':ignore :target=_blank'),
-which opens in a new tab. Print it, and tick the items your group would lose points for.
+Rehearse together with the [rubric](assets/project-resources/project-2c-rubric.pdf ':ignore :target=_blank'). Print it, and tick the items your group would
+lose points for.
 
 ### Ready and on time <!-- {docsify-ignore} -->
 
@@ -211,48 +211,7 @@ To prepare, find one before-and-after prompt in your transcripts, and one Copilo
 
 ## Grading criteria
 
-The viva voce is scored out of 90 points, across 7 criteria:
-
-1. Ready and on time, 10 points. The group is ready when the TA says go, and the demo finishes
-   before 5:00.
-2. One connected demo, 10 points. Every member presents, in a clear order, without long gaps, and
-   the demo is clearly rehearsed.
-3. Design decisions, 15 points. The group explains why a feature was designed this way for the
-   user, what else was considered, and what changed from the sketch or design document.
-4. How it works, 15 points. A member who did not build a feature traces it from input to output,
-   and names the course concept at work.
-5. Testing and bugs, 10 points. The group explains how it decided what to test, 1 bug from finding
-   it to checking the fix, and what it would do differently.
-6. Working with Copilot, 15 points. The group shows that it judged Copilot's output: a changed
-   prompt, and a mistake Copilot made.
-7. Whole-group understanding, 15 points. Every member answers accurately, in their own words,
-   including about parts of the app they did not build.
-
-How each criterion is marked:
-
-- Each criterion starts at full points
-- For each item under [Grading scale](#grading-scale) that applies, the points shown next to it are
-  taken off
-- Some items have 2 levels, such as a reason that is missing or only partly there. Only 1 level is
-  taken off
-- A gap is taken off once, in 1 criterion
-- The TA may take off points for something the list does not cover, and names it in the feedback
-- A criterion cannot go below 0
-- The demo and the answers to questions count the same
-- No points are taken off for nervousness, accent, taking time to think, or technical problems
-  outside the group's control
-
-### Steering questions <!-- {docsify-ignore} -->
-
-A steering question asks again, more narrowly or with a hint, for part of a question that the first
-answer left out.
-
-- Each steering question costs 1 point from that criterion, up to 3 points per criterion
-- A steering question that still gets no answer costs nothing. The item is taken off instead
-- These cost nothing: a follow-up question listed under [Details](#details), a new question, a
-  question to another member, a request to repeat or rephrase a question, and time to think
-- About 2 minutes are spent on each of criteria 3 to 6. When the time is up, the TA moves on and
-  marks the criterion from what was said. Moving on is not a steering question
+[Project 2C rubric (PDF)](assets/project-resources/project-2c-rubric.pdf ':ignore :target=_blank')
 
 ### Your Part C mark <!-- {docsify-ignore} -->
 
@@ -275,96 +234,6 @@ LockDown Browser, for the best, second best and third best project in their sect
 - Your Part C mark cannot go above 100%
 - You may vote for your own group, but vote as objectively as you can
 - If groups tie for the most votes, your TA runs a tie-break vote in the lab
-
----
-
-## Grading scale
-
-Each criterion starts at full points. The table under each criterion lists possible items that lose
-points. It is not a complete list. The TA may also take off points for something the list does not
-cover, and names it in the feedback.
-
-The same rubric is on the printable
-[practice sheet](project-2c-practice.html ':ignore :target=_blank').
-
-### 1. Ready and on time (10 points) <!-- {docsify-ignore} -->
-
-| Possible items | Points |
-| :-------------------------- | :----: |
-| Group not in the room, or app not on the screen, when the TA says go | 5 |
-| Demo stopped at 5:00 | 5 |
-
-### 2. One connected demo (10 points) <!-- {docsify-ignore} -->
-
-| Possible items | Points |
-| :-------------------------- | :----: |
-| A member in the room does not present | 3 |
-| No clear order: the demo jumps back and forth | 1.5 |
-| Gaps longer than 10 seconds | 1.5 |
-| No sign of rehearsal: unclear who speaks next, or speakers do not pick up from each other | 4 |
-
-### 3. Design decisions (15 points) <!-- {docsify-ignore} -->
-
-| Possible items | Points |
-| :-------------------------- | :----: |
-| Reason is general ("it is easier to use") or handed off ("Copilot suggested it") | 5 |
-| Alternative named without saying why it was rejected | 2.5 |
-| No alternative named | 5 |
-| Change from the sketch or design document named without a reason | 2.5 |
-| No change from the sketch or design document named | 5 |
-
-### 4. How it works (15 points) <!-- {docsify-ignore} -->
-
-| Possible items | Points |
-| :-------------------------- | :----: |
-| Concept explained correctly, but not shown in the app | 2.5 |
-| Concept explained incorrectly | 5 |
-| 1 step between input and output missing or wrong | 2.5 |
-| No explanation of what the app does with the input | 5 |
-| Input or output unclear | 2.5 |
-| Input and output both unclear | 5 |
-
-### 5. Testing and bugs (10 points) <!-- {docsify-ignore} -->
-
-| Possible items | Points |
-| :-------------------------- | :----: |
-| Testing described only in general terms ("everything was tested") | 2.5 |
-| Bug described without how it was found or fixed | 1.5 |
-| Neither a bug nor the test most likely to find one is described | 2.5 |
-| No check that the fix worked. Not counted if no bug is described | 2.5 |
-| Nothing named to do differently next time | 2.5 |
-
-### 6. Working with Copilot (15 points) <!-- {docsify-ignore} -->
-
-| Possible items | Points |
-| :-------------------------- | :----: |
-| Changed prompt shown without a reason | 2.5 |
-| No changed prompt, and no account of how the first answer was judged | 5 |
-| No improvement named after the change. Not counted if no changed prompt is shown | 5 |
-| Copilot mistake named without saying how it was noticed | 2.5 |
-| No Copilot mistake named, and no account of how its code was checked | 5 |
-
-### 7. Whole-group understanding (15 points) <!-- {docsify-ignore} -->
-
-| Possible items | Points |
-| :-------------------------- | :----: |
-| 1 member cannot answer about a part they did not build | 2.5 |
-| 2 or more members cannot answer about a part they did not build | 5 |
-| 1 member reads a full answer from a script, notes or slides | 2.5 |
-| 2 or more members read full answers | 5 |
-| Fewer than half the members carry the session | 5 |
-
-### Score bands <!-- {docsify-ignore} -->
-
-The viva voce score out of 90 falls in 1 of the 4 bands described in
-[How this is graded](project-2.md#how-this-is-graded):
-
-| Viva voce score | Band |
-| :-------------- | :--- |
-| 81 to 90 | Exceeds Expectations (A+) |
-| 72 to 80.5 | Meets Expectations (A-, A) |
-| 61.5 to 71.5 | Approaches Expectations (B- to B+) |
-| 61 or less | Not Within Expectations (C+ and below) |
 
 ---
 

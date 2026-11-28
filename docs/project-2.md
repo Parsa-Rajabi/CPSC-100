@@ -205,7 +205,7 @@ integrity process. -->
 - Part A has its own [rubric](project-2a.md#grading-criteria), marked complete, partial or
   incomplete
 - Part B uses the [Part B rubric](project-2b.md#grading-criteria)
-- Part C uses the [Part C rubric](project-2c-practice.html ':ignore :target=_blank')
+- Part C uses the [Part C rubric](assets/project-resources/project-2c-rubric.pdf ':ignore :target=_blank')
 - The rubrics ask only for what each part's page asks for, plus the optional Exceeds Expectations
   items listed under each criterion in [Part B](project-2b.md#grading-scale)
 
@@ -216,7 +216,7 @@ the share of those points you can earn.
 
 Part C works differently. Each criterion starts at full points, and your TA takes off points for
 each missing item. Your viva voce total out of 90 then falls in one of the same four bands. See the
-[Part C grading scale](project-2c.md#grading-scale).
+[Part C rubric](assets/project-resources/project-2c-rubric.pdf ':ignore :target=_blank').
 
 | Band | What it means | UBC letter grades | Share of the criterion's points |
 | :-- | :-- | :-- | :--: |
