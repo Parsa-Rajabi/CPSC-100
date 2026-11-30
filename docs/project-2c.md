@@ -1,8 +1,5 @@
 # Project 2C: Viva Voce
 
-> [!NOTE]
-> The rubric is to be announced.
-
 <details class="changelog">
 <summary>Changelog</summary>
 
@@ -10,6 +7,8 @@
 
 | Date | Update |
 | :--: | :----- |
+| Nov 30 | Moved the Wed Dec 2 5:00-6:00pm and Thu Dec 3 1:00-2:00pm sessions to ICCS 204. |
+| Nov 28 | Added the draft rubric. |
 | Nov 24 | Added the schedule, what to bring and the regrade rule. |
 | Oct 23 | Added the Part C instructions. The grading criteria will be released later. |
 
@@ -33,8 +32,9 @@ that way, and how you tested it.
 
 ### Before you start <!-- {docsify-ignore} -->
 
-Before reading the instructions for this part of the project, review the [rubric](#grading-criteria),
-especially the A+ / Exceeds Expectations category.
+Before reading the instructions for this part of the project, review the
+[rubric](assets/project-resources/project-2c-rubric.pdf ':ignore :target=_blank'), especially the A+ / Exceeds Expectations
+category.
 
 As a group, discuss which grade bracket you are aiming for and what it will take to get there. Be
 realistic about everyone's availability and willingness to put in the work. Do not overpromise and
@@ -63,8 +63,7 @@ groups in the three office hours sessions have already confirmed their times wit
 
 Each group has 15 minutes:
 
-- A 5-minute demo, with every member presenting for the same amount of time: 1 minute each in a
-  group of 5, or 1 minute 15 seconds each in a group of 4
+- A 5-minute demo. Every member presents a part of it, and we stop the demo at 5:00
 - 10 minutes of questions from members of the teaching team
 
 | Day | Time | Session | Groups | Room |
@@ -74,8 +73,8 @@ Each group has 15 minutes:
 | Wed Dec 2 | 12:00-1:00pm | Lab time | C1, C2, C4 | ICCS X050 |
 | Wed Dec 2 | 3:00-4:00pm | Office hours | C5, D4, D5 | [SWING 110](drop-in-hours.md#swing-110) |
 | Wed Dec 2 | 4:00-5:00pm | Lab time | D1, D2, D3 | ICCS X351 |
-| Wed Dec 2 | 5:00-6:00pm | Office hours | B2, B6, C6 | [ICICS X241](drop-in-hours.md#icics-x241-and-x341) |
-| Thu Dec 3 | 1:00-2:00pm | Office hours | B4, C3, E3 | [ICICS X241](drop-in-hours.md#icics-x241-and-x341) |
+| Wed Dec 2 | 5:00-6:00pm | Office hours | B2, B6, C6 | [ICCS 204](https://maps.ubc.ca/?code=ICCS) |
+| Thu Dec 3 | 1:00-2:00pm | Office hours | B4, C3, E3 | [ICCS 204](https://maps.ubc.ca/?code=ICCS) |
 | Thu Dec 3 | 2:00-3:00pm | Lab time | E1, E2, E4 | ICCS X050 |
 
 You may bring notes, cue cards or slide notes. Slides are not required.
@@ -108,6 +107,14 @@ video and audio. See [Regrading criteria](#regrading-criteria).
 ## Late policy
 
 - Attending is mandatory, and it is a [passing requirement](syllabus.md#passing-criteria)
+- Arrive at the room 5 minutes before your session
+- If your group is not in the room with your app on the screen when we say go, your group loses 5
+  points. See [Ready and on time](#ready-and-on-time)
+- If a member arrives after we say go, the group starts without them. That member loses 1.5 points
+  from their iPeer 2 score, which lowers their peer evaluation multiplier by 0.05. See
+  [Late peer evaluations](project-peer-evaluation.md#late-peer-evaluations)
+- A member who misses the session does not lower the group's score. Without an approved academic
+  concession, that member gets 0 for the viva voce. With one, they do a short make-up viva voce
 - If something serious or ongoing is happening, use the
   [academic concession](syllabus.md#academic-concessions) process. Tell us early, not afterwards
 
@@ -115,46 +122,84 @@ video and audio. See [Regrading criteria](#regrading-criteria).
 
 ## Details
 
-Before your session, re-read your design requirements document and your testing report.
+Before your session, re-read your design requirements document and your testing report. Demo the
+app you submitted for Part B.
 
-### Demonstration <!-- {docsify-ignore} -->
+Rehearse together with the [rubric](assets/project-resources/project-2c-rubric.pdf ':ignore :target=_blank'). Print it, and tick the items your group would
+lose points for.
 
-To prepare your demo:
+### Ready and on time <!-- {docsify-ignore} -->
 
-- Test your demo on the device you will present with
+- Arrive at the room 5 minutes before your session
+- Have your app open on the laptop you present with, ready to show on the screen
+- Have your app ready on a second laptop, in case it does not open on the first
+- A recorded 5-minute video of your demo is a good extra backup. It is not required
+- The demo clock starts when your first member speaks. At 4:00 we show a 1-minute card. At 5:00 we
+  stop the demo, even in the middle of a sentence
+- If something outside your control fails, such as the projector, we pause the clock
+- Rehearse with a timer, and aim to finish by 4:30
+
+### One connected demo <!-- {docsify-ignore} -->
+
+- Every member presents a part of the demo
+- Show your features in a clear order, for example by following your user through one task
 - Decide who demonstrates which feature
-- Practise moving from one speaker to the next
+- Practise moving from one speaker to the next, so that each member continues from where the last
+  one stopped
+- Avoid gaps longer than 10 seconds, for example while finding a screen or swapping laptops
+- Test your demo on the device you will present with
 
-### Design decisions and course concepts <!-- {docsify-ignore} -->
+### Design decisions <!-- {docsify-ignore} -->
 
-We ask about your design decisions:
+We ask:
 
-- Who is your user, and how does each feature help them?
-- Why did you design it this way instead of another way?
-- How does your app use the course concepts you chose?
+- Pick one feature. Why did you design it this way for your user, and what else did you consider?
+- Follow-up: what changed from your Pre-lab 8 sketch or your design document, and why?
 
 Connect your answers to your user. "Copilot suggested it" is not enough as a reason. "We kept it
 because it makes the next meal easier for our user to find" is a reason.
 
+To prepare, list each feature, who it helps, and one alternative you considered and why you did not
+use it.
+
+### How it works <!-- {docsify-ignore} -->
+
+We pick one of your numbered features at random and ask who built it. Then we ask a member who did
+not build it:
+
+- Trace this feature for us: what goes in, what the app does with it, and what comes out. Which
+  course concept is at work?
+
+You do not need to read or quote any code. For example: "F3: when the user clicks Sort, the app
+compares the scores, puts the highest first, and shows the new list. This uses a loop and a
+conditional."
+
+To prepare, make sure every member can trace every feature this way.
+
 ### Testing and bugs <!-- {docsify-ignore} -->
 
-We ask about testing and finding bugs:
+We ask:
 
-- How did you decide what to test?
-- What methods did you use to find bugs, such as unexpected input, clicking every button, or
-  having someone else try the app?
-- Tell us about a bug you found. How did you find it, and how did you fix it?
+- How did you decide what to test? For example, unexpected input, clicking every button, or having
+  someone else try the app
+- Tell us about one bug: how you found it, how you fixed it, and how you knew the fix worked. If
+  you found no bugs, tell us which test was most likely to find one, and why
+- Follow-up: what would you do differently if you started again?
 
-### Changes along the way <!-- {docsify-ignore} -->
+### Working with Copilot <!-- {docsify-ignore} -->
 
-We ask about the changes you made while building:
+We ask:
 
-- What changed from your design requirements document, and why?
-- Where did Copilot make a mistake, and how did you notice? If it never did, how did you check
-  its code?
+- Show us a prompt you changed. What was wrong with the first answer, and what improved? If you
+  never changed a prompt, how did you decide that Copilot's first answer was good enough?
+- Follow-up: where did Copilot get something wrong, and how did you notice? If it never did, how did
+  you check its code?
 
-### Delivery <!-- {docsify-ignore} -->
+To prepare, find one before-and-after prompt in your transcripts, and one Copilot mistake.
 
+### Whole-group understanding <!-- {docsify-ignore} -->
+
+- We direct questions to named members, so every member answers at least one
 - Make sure every member can explain every part of the app, including code they did not prompt for
 - Speak, do not read. A few words of notes are fine. Do not read a full answer aloud from a script,
   your documents or your slides
@@ -162,14 +207,14 @@ We ask about the changes you made while building:
   us to repeat it
 - Use your documents as evidence. When you mention a feature or a test, name it by its number, such
   as F2 or T3
-- Practise together before your session, so that your demo runs without restarts or pauses longer
-  than 10 seconds, and each member continues from where the last one stopped
 
 ---
 
 ## Grading criteria
 
-The rubric is to be announced.
+[Project 2C rubric (PDF)](assets/project-resources/project-2c-rubric.pdf ':ignore :target=_blank')
+
+### Your Part C mark <!-- {docsify-ignore} -->
 
 Your viva voce score is 90% of your Part C mark. The other 10% is:
 
@@ -190,12 +235,6 @@ LockDown Browser, for the best, second best and third best project in their sect
 - Your Part C mark cannot go above 100%
 - You may vote for your own group, but vote as objectively as you can
 - If groups tie for the most votes, your TA runs a tie-break vote in the lab
-
----
-
-## Grading scale
-
-The grading scale is to be announced, with the rubric.
 
 ---
 

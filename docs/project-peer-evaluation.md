@@ -158,6 +158,14 @@ If the group grade for that milestone was 90%, the student's individual grade fo
 
 So after the late penalty, the student's individual grade for that milestone would be 75.75%.
 
+### Arriving late to the viva voce
+
+If you arrive at your [Project 2 viva voce](project-2c.md#late-policy) after we say go, you lose
+1.5 points from your iPeer 2 score. That lowers your peer evaluation multiplier by 0.05.
+
+Using the same scenario above, an average score of 26.25/30 becomes 24.75/30, and the multiplier
+goes from 0.875 to 0.825. This penalty is separate from the penalty for submitting iPeer 2 late.
+
 ---
 
 ## Quality of Peer Evaluations
