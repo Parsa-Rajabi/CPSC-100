@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Nov 30 | Moved the Wed Dec 2 5:00-6:00pm and Thu Dec 3 1:00-2:00pm sessions to ICCS 204. |
 | Nov 28 | Added the draft rubric. |
 | Nov 24 | Added the schedule, what to bring and the regrade rule. |
 | Oct 23 | Added the Part C instructions. The grading criteria will be released later. |
@@ -72,8 +73,8 @@ Each group has 15 minutes:
 | Wed Dec 2 | 12:00-1:00pm | Lab time | C1, C2, C4 | ICCS X050 |
 | Wed Dec 2 | 3:00-4:00pm | Office hours | C5, D4, D5 | [SWING 110](drop-in-hours.md#swing-110) |
 | Wed Dec 2 | 4:00-5:00pm | Lab time | D1, D2, D3 | ICCS X351 |
-| Wed Dec 2 | 5:00-6:00pm | Office hours | B2, B6, C6 | [ICICS X241](drop-in-hours.md#icics-x241-and-x341) |
-| Thu Dec 3 | 1:00-2:00pm | Office hours | B4, C3, E3 | [ICICS X241](drop-in-hours.md#icics-x241-and-x341) |
+| Wed Dec 2 | 5:00-6:00pm | Office hours | B2, B6, C6 | [ICCS 204](https://maps.ubc.ca/?code=ICCS) |
+| Thu Dec 3 | 1:00-2:00pm | Office hours | B4, C3, E3 | [ICCS 204](https://maps.ubc.ca/?code=ICCS) |
 | Thu Dec 3 | 2:00-3:00pm | Lab time | E1, E2, E4 | ICCS X050 |
 
 You may bring notes, cue cards or slide notes. Slides are not required.
