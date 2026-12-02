@@ -137,6 +137,23 @@ test('Claude is named only in the two required credit lines', () => {
   assert.doesNotMatch(html + engineSrc + dataSrc, /chatgpt|openai|\bllm\b|handover|anthropic/i);
 });
 
+test('the teaching-team card shows local same-origin photos, no third-party image host', () => {
+  // The card exists and its faces are built in the inline script from local asset files.
+  assert.match(html, /<section class="card" data-id="team"/);
+  assert.match(html, /<div class="faces" id="team-faces">/);
+  assert.match(inline, /'\.\.\/assets\/teaching-team\/'/);
+  // Every photo named in the data file is a bare local filename, not an absolute URL.
+  const photos = [...dataSrc.matchAll(/photo:\s*'([^']+)'/g)].map((m) => m[1]);
+  assert.ok(photos.length >= 1, 'no team photos found');
+  for (const p of photos) {
+    assert.doesNotMatch(p, /^https?:|\/\//, p);
+    assert.match(p, /\.(jpg|jpeg|png|webp)$/i, p);
+  }
+  // The files the data points at are present in the repo.
+  const dir = path.join(DOCS, 'assets', 'teaching-team');
+  for (const p of photos) assert.ok(fs.existsSync(path.join(dir, p)), p + ' is missing');
+});
+
 test('student-facing copy uses curly apostrophes, no week numbers, no arrows', () => {
   // Visible markup prose: no straight-apostrophe contraction.
   const straight = (visible.match(/[A-Za-z]'[A-Za-z]/g) || []);

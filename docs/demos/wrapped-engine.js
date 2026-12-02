@@ -205,6 +205,10 @@
     return hasApps || hasWinners;
   }
 
+  function isTeamShown(data) {
+    return Array.isArray(data.team) && data.team.length > 0;
+  }
+
   // The full card order. `shown` leaves out a card whose data is missing. The page builds
   // the progress bar and the "Card N of M" counter from this list, so a hidden card never
   // takes a slot.
@@ -213,6 +217,7 @@
     { id: 'intro', color: 'decomp' },
     { id: 'time', color: 'pattern' },
     { id: 'behind', color: 'algo' },
+    { id: 'team', color: 'model', shown: isTeamShown },
     { id: 'top3', color: 'abstr' },
     { id: 'photo', color: 'eval' },
     { id: 'coffee', color: 'algo' },
@@ -274,6 +279,7 @@
     visibleSuperlatives: visibleSuperlatives,
     isSuperlativesShown: isSuperlativesShown,
     isProject2Shown: isProject2Shown,
+    isTeamShown: isTeamShown,
     CARD_ORDER: CARD_ORDER,
     cards: cards,
     shareText: shareText

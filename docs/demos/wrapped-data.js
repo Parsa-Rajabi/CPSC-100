@@ -19,7 +19,7 @@
     // Students’ side (from the course schedule, up to today).
     lecturesHeld: 32,           // Lecture slots to Dec 2, minus the Nov 23 project day.
     minutesPerLecture: 50,
-    labs: 11,                   // Lab 0 to Lab 10.
+    labs: 10,                   // 10 labs this term.
     projectGroups: 24,
     waysToProgram: 3,           // Blocks (Snap), Python, vibe coding.
 
@@ -33,6 +33,19 @@
       admin: 120,
       other: 120
     },
+
+    // The teaching team, shown with their photos (the “Meet the team” card). The photos
+    // are the same files as the Teaching Team page, in docs/assets/teaching-team/, so to
+    // add or change one, drop the file there and name it here. Empty the list to hide the
+    // card. These are staff whose photos are already public on the site: never add a student.
+    team: [
+      { name: 'Parsa Rajabi', role: 'Instructor', photo: 'parsa-rajabi.jpg' },
+      { name: 'Parsa Seyfourian', role: 'TA', photo: 'parsa-seyfourian.jpg' },
+      { name: 'Kate Manskaia', role: 'TA', photo: 'kate-manskaia.jpg' },
+      { name: 'Tarvin Arora', role: 'TA', photo: 'tarvin-arora.jpg' },
+      { name: 'Sally Han', role: 'TA', photo: 'sally-han.jpg' },
+      { name: 'Jessica He', role: 'TA', photo: 'jessica-he.jpg' }
+    ],
 
     // Class superlatives. A row with a null value is hidden. If every row is null,
     // the whole card is skipped.

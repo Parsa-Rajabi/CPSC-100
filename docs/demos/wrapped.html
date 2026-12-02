@@ -129,6 +129,18 @@
     .rows .row { font-size: 16px; font-weight: 600; padding: 7px 0; border-top: 1.5px solid currentColor; }
     .rows .row:first-child { border-top: none; }
 
+    /* Teaching-team faces ------------------------------------------------- */
+    .faces { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 10px; margin: 10px 0 4px; }
+    .face { margin: 0; text-align: center; }
+    .face img {
+      width: 100%; max-width: 94px; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+      display: block; margin: 0 auto 7px; border-radius: 14px;
+      border: 2.5px solid var(--card-text); box-shadow: 3px 3px 0 var(--card-text);
+      background: color-mix(in srgb, var(--card-text) 12%, transparent);
+    }
+    .face-name { display: block; font-size: 14px; font-weight: 800; line-height: 1.2; }
+    .face-role { display: block; font-size: 12px; font-weight: 700; opacity: 0.82; margin-top: 2px; }
+
     /* Stickers ------------------------------------------------------------ */
     .sticker {
       flex: 0 0 auto; width: 60px; height: 60px; border-radius: 15px;
@@ -422,7 +434,18 @@
         <p class="note">Estimated from weekly averages, up to today. Meetings are part of the total, not extra.</p>
       </section>
 
-      <!-- 5. Your top three -->
+      <!-- 5. Meet the team -->
+      <section class="card" data-id="team" data-color="model" style="--tri: 8deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Meet the team</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="pattern" style="--tilt: -6deg;" aria-hidden="true" data-icon="sparkle"></span>
+        </div>
+        <p class="lead">Behind all those hours: your instructor and the TAs who ran your labs.</p>
+        <div class="faces" id="team-faces"></div>
+        <p class="note">You’ll see them one last time at the final exam.</p>
+      </section>
+
+      <!-- 6. Your top three -->
       <section class="card" data-id="top3" data-color="abstr" style="--tri: 10deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Your top three</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -443,7 +466,7 @@
         </details>
       </section>
 
-      <!-- 6. The life of one photo -->
+      <!-- 7. The life of one photo -->
       <section class="card" data-id="photo" data-color="eval" style="--tri: -10deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">The life of one photo</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -455,7 +478,7 @@
         <p class="journey-hint" data-journey-hint="photo"></p>
       </section>
 
-      <!-- 7. The life of one coffee order -->
+      <!-- 8. The life of one coffee order -->
       <section class="card" data-id="coffee" data-color="algo" style="--tri: 12deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">The life of one coffee order</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -467,7 +490,7 @@
         <p class="journey-hint" data-journey-hint="coffee"></p>
       </section>
 
-      <!-- 8. Six ideas you can't unhear -->
+      <!-- 9. Six ideas you can't unhear -->
       <section class="card" data-id="ideas" data-color="model" style="--tri: -12deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Six ideas you can’t unhear</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -483,7 +506,7 @@
         </ol>
       </section>
 
-      <!-- 9. Class superlatives -->
+      <!-- 10. Class superlatives -->
       <section class="card" data-id="superlatives" data-color="abstr" style="--tri: 9deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Class superlatives</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -493,7 +516,7 @@
         <div id="superlatives-list"></div>
       </section>
 
-      <!-- 10. Project 2 showcase -->
+      <!-- 11. Project 2 showcase -->
       <section class="card" data-id="project2" data-color="decomp" style="--tri: -9deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Project 2 showcase</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -503,7 +526,7 @@
         <p class="note">Every app started as a list of features you wrote yourselves.</p>
       </section>
 
-      <!-- 11. Your thinking status (quiz) -->
+      <!-- 12. Your thinking status (quiz) -->
       <section class="card" data-id="quiz" data-color="eval" style="--tri: 11deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Your thinking status</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -512,7 +535,7 @@
         <div id="quiz-body"></div>
       </section>
 
-      <!-- 12. Result -->
+      <!-- 13. Result -->
       <section class="card" data-id="result" data-color="navy" style="--tri: -11deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Your thinking status is</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -521,7 +544,7 @@
         <div id="result-body"></div>
       </section>
 
-      <!-- 13. Your receipts -->
+      <!-- 14. Your receipts -->
       <section class="card" data-id="receipts" data-color="algo" style="--tri: 13deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Your receipts</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -538,7 +561,7 @@
         <p class="note">Same idea, very different data. That difference is a design decision.</p>
       </section>
 
-      <!-- 14. Then and now -->
+      <!-- 15. Then and now -->
       <section class="card" data-id="thennow" data-color="navy" style="--tri: -13deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Then and now</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -555,7 +578,7 @@
         </table>
       </section>
 
-      <!-- 15. Three questions to take anywhere -->
+      <!-- 16. Three questions to take anywhere -->
       <section class="card" data-id="questions" data-color="pattern" style="--tri: 10deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">Three questions to take anywhere</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -569,7 +592,7 @@
         <p class="lead">They work on any system, even one that doesn’t exist yet.</p>
       </section>
 
-      <!-- 16. One last thing -->
+      <!-- 17. One last thing -->
       <section class="card" data-id="surveys" data-color="decomp" style="--tri: -10deg;">
         <div class="heading-row">
           <div><h2 class="card-title" tabindex="-1">One last thing</h2><span class="squiggle" aria-hidden="true"></span></div>
@@ -594,7 +617,7 @@
         <div class="tinted">Final exam: <span data-final-exam></span></div>
       </section>
 
-      <!-- 17. That's a wrap -->
+      <!-- 18. That's a wrap -->
       <section class="card" data-id="wrap" data-color="navy" style="--tri: 16deg;">
         <div class="confetti" id="confetti" aria-hidden="true"></div>
         <h2 class="card-title" tabindex="-1">That’s a wrap</h2>
@@ -762,6 +785,23 @@
     document.getElementById('behind-instr').textContent = 'About ' + fmt(D.instructorHoursPerWeek) + ' hours a week from your instructor';
     document.getElementById('behind-ta').textContent = 'About ' + fmt(D.taHoursPerWeek) + ' hours a week from each of ' + fmt(D.taCount) + ' TAs';
     document.querySelectorAll('[data-final-exam]').forEach(function (el) { el.textContent = D.finalExam; });
+
+    // --- Teaching team faces (card 5) ------------------------------------
+    // Photos are the same local files as the Teaching Team page; nothing is loaded
+    // from another site, so the page keeps its no-third-party-request promise.
+    (function () {
+      var wrap = document.getElementById('team-faces');
+      if (!wrap || !Array.isArray(D.team)) return;
+      var base = '../assets/teaching-team/';
+      wrap.innerHTML = D.team.map(function (m) {
+        return '<figure class="face">' +
+          '<img src="' + base + m.photo + '" alt="Photo of ' + m.name + '" ' +
+          'width="400" height="500" loading="lazy" decoding="async">' +
+          '<figcaption><span class="face-name">' + m.name + '</span>' +
+          (m.role ? '<span class="face-role">' + m.role + '</span>' : '') +
+          '</figcaption></figure>';
+      }).join('');
+    })();
 
     // --- Journeys ---------------------------------------------------------
     var PHOTO_ICONS = ['pixel', 'text', 'cloud', 'eye', 'branch', 'feed', 'robot'];

@@ -153,6 +153,20 @@ describe('cards and hiding', () => {
     assert.equal(E.isProject2Shown(withWinners), true);
   });
 
+  test('the team card shows with the default team and hides when the list is empty', () => {
+    assert.equal(E.isTeamShown(DATA), true);
+    assert.ok(E.cards(DATA).some((c) => c.id === 'team'));
+    const empty = clone(DATA);
+    empty.team = [];
+    assert.equal(E.isTeamShown(empty), false);
+    assert.ok(!E.cards(empty).some((c) => c.id === 'team'));
+  });
+
+  test('the team card sits right after Behind the scenes', () => {
+    const ids = E.cards(DATA).map((c) => c.id);
+    assert.equal(ids[ids.indexOf('behind') + 1], 'team');
+  });
+
   test('a survey with no link falls back to the slides-and-Canvas text', () => {
     assert.deepEqual(E.surveyInfo(null), { hasLink: false, text: E.SURVEY_FALLBACK });
     assert.match(E.SURVEY_FALLBACK, /Canvas/);
@@ -173,7 +187,7 @@ describe('share card text', () => {
     assert.equal(s.skill, null);
     assert.deepEqual(s.stats, [
       '1,600 minutes of lecture',
-      '11 labs',
+      '10 labs',
       '62,400 teaching-team minutes'
     ]);
   });

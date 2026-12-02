@@ -32,9 +32,9 @@ test.describe('@wrapped CPSC 100 Wrapped', () => {
     const errors = trackConsole(page);
     await page.goto(URL);
     await expect(page.locator('.card[data-active]')).toHaveAttribute('data-id', 'cover');
-    // Project 2 is hidden by default, so sixteen cards show.
-    await expect(page.locator('#progress .seg')).toHaveCount(16);
-    await expect(page.locator('#counter')).toHaveText('1 of 16');
+    // Project 2 is hidden by default and the team card is shown, so seventeen cards show.
+    await expect(page.locator('#progress .seg')).toHaveCount(17);
+    await expect(page.locator('#counter')).toHaveText('1 of 17');
     expect(errors).toEqual([]);
   });
 
@@ -42,7 +42,21 @@ test.describe('@wrapped CPSC 100 Wrapped', () => {
     await page.goto(URL);
     await goTo(page, 'wrap');
     await expect(page.locator('.card[data-active]')).toHaveAttribute('data-id', 'wrap');
-    await expect(page.locator('#counter')).toHaveText('16 of 16');
+    await expect(page.locator('#counter')).toHaveText('17 of 17');
+  });
+
+  test('the teaching-team card shows every member with a same-origin photo that loads', async ({ page }) => {
+    await page.goto(URL);
+    await goTo(page, 'team');
+    const imgs = page.locator('.card[data-active] .face img');
+    await expect(imgs).toHaveCount(6);
+    for (let i = 0; i < 6; i++) {
+      const img = imgs.nth(i);
+      // A local file next to the page, not a third-party image host.
+      await expect(img).toHaveAttribute('src', /^\.\.\/assets\/teaching-team\/[^/]+\.jpg$/);
+      // naturalWidth is non-zero only once the image has actually decoded.
+      await expect(img).toHaveJSProperty('naturalWidth', 400);
+    }
   });
 
   test('Skip to the surveys jumps to the surveys card', async ({ page }) => {
