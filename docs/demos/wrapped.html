@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="A tap-through recap of CPSC 100 for Fall 2026: the term in numbers, two data journeys, and the six computational thinking skills.">
+  <title>CPSC 100 Wrapped | CPSC 100</title>
+  <style>
+    :root {
+      --navy: #002145; --decomp: #F48A6C; --pattern: #FBCB5D; --abstr: #08D69E;
+      --model: #0E6E93; --algo: #0A3A4B; --eval: #F25C80;
+      --ink-navy: #002145; --ink-white: #ffffff;
+      --page-bg: #e9edf2; --frame-shadow: rgba(0, 20, 45, 0.28);
+      --font: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --frame-w: 460px; --frame-h: 920px; --radius: 30px;
+    }
+    :root:not([data-theme="light"]) {
+      /* Dark mode, unless the page is forced light. */
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --navy: #001A38; --decomp: #EE8264; --pattern: #F6C452; --abstr: #07CB96;
+        --model: #0D6A8D; --algo: #08323F; --eval: #EF5479;
+        --page-bg: #0a0d12; --frame-shadow: rgba(0, 0, 0, 0.6);
+      }
+    }
+    :root[data-theme="dark"] {
+      --navy: #001A38; --decomp: #EE8264; --pattern: #F6C452; --abstr: #07CB96;
+      --model: #0D6A8D; --algo: #08323F; --eval: #EF5479;
+      --page-bg: #0a0d12; --frame-shadow: rgba(0, 0, 0, 0.6);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; background: var(--page-bg); color: var(--ink-navy);
+      font-family: var(--font); -webkit-font-smoothing: antialiased;
+      display: flex; align-items: center; justify-content: center;
+      min-height: 100dvh;
+    }
+
+    /* Card colours -------------------------------------------------------- */
+    [data-color="navy"]   { --card-bg: var(--navy);    --card-text: var(--ink-white); }
+    [data-color="decomp"] { --card-bg: var(--decomp);  --card-text: var(--ink-navy); }
+    [data-color="pattern"]{ --card-bg: var(--pattern); --card-text: var(--ink-navy); }
+    [data-color="abstr"]  { --card-bg: var(--abstr);   --card-text: var(--ink-navy); }
+    [data-color="model"]  { --card-bg: var(--model);   --card-text: var(--ink-white); }
+    [data-color="algo"]   { --card-bg: var(--algo);    --card-text: var(--ink-white); }
+    [data-color="eval"]   { --card-bg: var(--eval);    --card-text: var(--ink-navy); }
+
+    /* The phone-shaped story frame --------------------------------------- */
+    .frame {
+      position: relative; width: 100vw; height: 100dvh;
+      max-width: var(--frame-w); max-height: var(--frame-h);
+      overflow: hidden; background: var(--navy);
+      box-shadow: 0 24px 60px var(--frame-shadow);
+    }
+    @media (min-width: 500px) and (min-height: 740px) {
+      .frame { border-radius: var(--radius); }
+    }
+
+    .progress {
+      position: absolute; top: 0; left: 0; right: 0; z-index: 30;
+      display: flex; gap: 4px; padding: calc(10px + env(safe-area-inset-top)) 14px 8px;
+      pointer-events: none;
+    }
+    .progress .seg {
+      flex: 1; height: 4px; border-radius: 2px; background: rgba(255, 255, 255, 0.3);
+      overflow: hidden;
+    }
+    .progress .seg.done { background: rgba(255, 255, 255, 0.9); }
+    .progress .seg.now  { background: rgba(255, 255, 255, 0.9); }
+    .counter {
+      position: absolute; top: calc(18px + env(safe-area-inset-top)); right: 14px; z-index: 30;
+      font-size: 12px; font-weight: 700; color: rgba(255, 255, 255, 0.92);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); pointer-events: none;
+    }
+
+    .deck { position: absolute; inset: 0; }
+    .card {
+      position: absolute; inset: 0; display: flex; flex-direction: column;
+      padding: calc(54px + env(safe-area-inset-top)) 26px calc(118px + env(safe-area-inset-bottom));
+      background: var(--card-bg); color: var(--card-text);
+      overflow-y: auto; -webkit-overflow-scrolling: touch;
+      opacity: 0; visibility: hidden; transition: opacity 0.35s ease;
+    }
+    .card[data-active] { opacity: 1; visibility: visible; z-index: 10; }
+    .card[hidden] { display: none; }
+
+    /* A faint background triangle, rotated a little per card. */
+    .card::after {
+      content: ""; position: absolute; right: -40px; bottom: 60px; width: 230px; height: 230px;
+      background: var(--card-text); opacity: 0.07; z-index: 0; pointer-events: none;
+      clip-path: polygon(50% 0, 100% 100%, 0 100%);
+      transform: rotate(var(--tri, 12deg));
+    }
+    .card > * { position: relative; z-index: 1; }
+
+    .heading-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    h2.card-title, h1.card-title {
+      font-size: clamp(26px, 7vw, 34px); font-weight: 900; line-height: 1.08; margin: 0 0 2px;
+      letter-spacing: -0.01em; outline: none;
+    }
+    h1.card-title { font-size: clamp(30px, 9vw, 42px); }
+    .squiggle {
+      display: block; width: 86px; height: 11px; margin: 8px 0 16px; background: currentColor;
+      -webkit-mask: var(--wave) left center / auto 100% no-repeat;
+              mask: var(--wave) left center / auto 100% no-repeat;
+    }
+    .lead { font-size: clamp(17px, 4.6vw, 20px); line-height: 1.45; margin: 0 0 14px; font-weight: 600; }
+    .huge {
+      font-size: clamp(60px, 20vw, 104px); font-weight: 900; line-height: 0.95;
+      letter-spacing: -0.03em; margin: 8px 0 2px; font-variant-numeric: tabular-nums;
+    }
+    .huge-label { font-size: clamp(16px, 4.4vw, 19px); font-weight: 700; margin: 0 0 14px; }
+    .big-quote { font-size: clamp(22px, 6.2vw, 30px); font-weight: 800; line-height: 1.18; margin: 6px 0 14px; }
+    .note { font-size: 13.5px; line-height: 1.5; opacity: 0.86; margin: 12px 0 0; }
+    .spacer { flex: 1 1 auto; min-height: 10px; }
+    p { margin: 0 0 12px; }
+
+    .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 6px 0 2px; }
+    .stat {
+      border: 2px solid currentColor; border-radius: 14px; padding: 12px 14px; background: transparent;
+    }
+    .stat b { display: block; font-size: 26px; font-weight: 900; font-variant-numeric: tabular-nums; }
+    .stat span { font-size: 13px; font-weight: 600; opacity: 0.92; }
+    .rows { margin: 4px 0 2px; }
+    .rows .row { font-size: 16px; font-weight: 600; padding: 7px 0; border-top: 1.5px solid currentColor; }
+    .rows .row:first-child { border-top: none; }
+
+    /* Teaching-team faces ------------------------------------------------- */
+    .faces { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 10px; margin: 10px 0 4px; }
+    .face { margin: 0; text-align: center; }
+    .face img {
+      width: 100%; max-width: 94px; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+      display: block; margin: 0 auto 7px; border-radius: 14px;
+      border: 2.5px solid var(--card-text); box-shadow: 3px 3px 0 var(--card-text);
+      background: color-mix(in srgb, var(--card-text) 12%, transparent);
+    }
+    .face-name { display: block; font-size: 14px; font-weight: 800; line-height: 1.2; }
+    .face-role { display: block; font-size: 12px; font-weight: 700; opacity: 0.82; margin-top: 2px; }
+
+    /* Stickers ------------------------------------------------------------ */
+    .sticker {
+      flex: 0 0 auto; width: 60px; height: 60px; border-radius: 15px;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--sticker-bg); color: var(--ink-navy);
+      border: 3px solid var(--card-text);
+      box-shadow: 4px 4px 0 var(--card-text);
+      transform: rotate(var(--tilt, -5deg)); animation: pop 0.42s cubic-bezier(.2,1.4,.5,1) both;
+    }
+    .sticker svg { width: 30px; height: 30px; }
+    .sticker.small { width: 50px; height: 50px; border-radius: 13px; box-shadow: 3px 3px 0 var(--card-text); }
+    .sticker.small svg { width: 26px; height: 26px; }
+    [data-sticker="navy"]   { --sticker-bg: var(--navy); color: var(--ink-white); }
+    [data-sticker="decomp"] { --sticker-bg: var(--decomp); }
+    [data-sticker="pattern"]{ --sticker-bg: var(--pattern); }
+    [data-sticker="abstr"]  { --sticker-bg: var(--abstr); }
+    [data-sticker="model"]  { --sticker-bg: var(--model); color: var(--ink-white); }
+    [data-sticker="algo"]   { --sticker-bg: var(--algo); color: var(--ink-white); }
+    [data-sticker="eval"]   { --sticker-bg: var(--eval); }
+    @keyframes pop { 0% { transform: rotate(var(--tilt,-5deg)) scale(0.2); opacity: 0; }
+                     70% { transform: rotate(var(--tilt,-5deg)) scale(1.12); opacity: 1; }
+                     100% { transform: rotate(var(--tilt,-5deg)) scale(1); } }
+
+    /* Buttons and pressables --------------------------------------------- */
+    .btn {
+      font: inherit; font-weight: 800; cursor: pointer; border-radius: 13px;
+      border: 2.5px solid currentColor; background: var(--card-text); color: var(--card-bg);
+      padding: 13px 18px; min-height: 48px; box-shadow: 3px 3px 0 currentColor;
+      transition: transform 0.08s ease, box-shadow 0.08s ease; text-align: left;
+    }
+    .btn.outline { background: transparent; color: var(--card-text); }
+    .btn:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 currentColor; }
+    .btn:active { transform: translate(3px, 3px); box-shadow: 0 0 0 currentColor; }
+    .btn:focus-visible, .ctl:focus-visible, .quiz-answer:focus-visible,
+    summary:focus-visible, a:focus-visible {
+      outline: 3px solid currentColor; outline-offset: 3px;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    a { color: inherit; font-weight: 800; }
+
+    details { border: 2px solid currentColor; border-radius: 14px; margin: 8px 0; overflow: hidden; }
+    summary {
+      list-style: none; cursor: pointer; padding: 13px 14px; min-height: 48px;
+      display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    .toggle-mark {
+      flex: 0 0 auto; width: 22px; height: 22px; border: 2px solid currentColor; border-radius: 6px;
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 900; line-height: 1;
+    }
+    details[open] .toggle-mark::before { content: "\00d7"; }
+    details:not([open]) .toggle-mark::before { content: "+"; }
+    details .body { padding: 0 14px 13px; font-size: 15px; line-height: 1.45; }
+    details .num { font-weight: 900; margin-right: 6px; }
+    details .topics { font-size: 13.5px; opacity: 0.9; margin-top: 6px; }
+
+    /* Journeys ------------------------------------------------------------ */
+    .journey-panel { border: 2.5px solid currentColor; border-radius: 16px; padding: 16px; margin: 6px 0 12px; position: relative; }
+    .journey-panel .sticker { position: absolute; top: -16px; right: 14px; }
+    .journey-where { font-size: 13px; font-weight: 800; letter-spacing: 0.02em; opacity: 0.9; text-transform: none; }
+    .journey-stop { font-size: clamp(24px, 7vw, 32px); font-weight: 900; margin: 4px 0 8px; line-height: 1.08; }
+    .journey-line { font-size: 17px; line-height: 1.45; font-weight: 600; }
+    .journey-topic { font-size: 14px; font-weight: 700; margin-top: 12px; opacity: 0.95; }
+    .journey-source { font-size: 12.5px; line-height: 1.4; opacity: 0.85; margin-top: 10px; }
+    .dots { display: flex; gap: 7px; margin: 6px 0 8px; }
+    .dots .dot { width: 9px; height: 9px; border-radius: 50%; border: 2px solid currentColor; }
+    .dots .dot.on { background: currentColor; }
+    .journey-hint { font-size: 14px; font-weight: 700; }
+
+    .reveal-list { list-style: none; padding: 0; margin: 6px 0; counter-reset: idea; }
+    .reveal-list li {
+      font-size: clamp(17px, 4.6vw, 20px); font-weight: 700; line-height: 1.3; padding: 11px 0 11px 44px;
+      border-top: 1.5px solid currentColor; position: relative;
+      opacity: 0; transform: translateY(8px); transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    .reveal-list li:first-child { border-top: none; }
+    .reveal-list li.shown { opacity: 1; transform: none; }
+    .reveal-list li::before {
+      counter-increment: idea; content: counter(idea); position: absolute; left: 0; top: 10px;
+      width: 30px; height: 30px; border: 2px solid currentColor; border-radius: 9px;
+      display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 900;
+    }
+
+    .superlative { padding: 10px 0; border-top: 1.5px solid currentColor; }
+    .superlative:first-child { border-top: none; }
+    .superlative b { display: block; font-size: 15px; font-weight: 900; }
+    .superlative span { font-size: 15.5px; line-height: 1.4; }
+
+    table.twocol { width: 100%; border-collapse: collapse; margin: 6px 0; }
+    table.twocol th { text-align: left; font-size: 13px; padding: 8px 8px; border-bottom: 2px solid currentColor; }
+    table.twocol td { font-size: 14.5px; line-height: 1.35; padding: 9px 8px; border-bottom: 1.5px solid currentColor; vertical-align: top; }
+    table.twocol td:first-child { opacity: 0.82; }
+
+    .receipt {
+      border: 2px dashed currentColor; border-radius: 6px; padding: 14px 16px; margin: 6px 0 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .receipt .line { display: flex; justify-content: space-between; gap: 14px; padding: 7px 0; font-size: 14px; border-top: 1px dashed currentColor; }
+    .receipt .line:first-child { border-top: none; }
+    .receipt .line b { font-weight: 900; text-align: right; }
+
+    .numbered-q { counter-reset: q; list-style: none; padding: 0; margin: 6px 0; }
+    .numbered-q li { font-size: clamp(18px, 5vw, 22px); font-weight: 800; padding: 10px 0 10px 40px; position: relative; }
+    .numbered-q li::before { counter-increment: q; content: counter(q); position: absolute; left: 0; top: 8px; width: 28px; height: 28px; border: 2px solid currentColor; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 900; }
+
+    .survey { border: 2px solid currentColor; border-radius: 14px; padding: 13px 15px; margin: 9px 0; }
+    .survey b { display: block; font-size: 16px; font-weight: 900; }
+    .survey p { font-size: 14px; margin: 4px 0 8px; }
+    .tinted { background: color-mix(in srgb, var(--card-text) 12%, transparent); border-radius: 14px; padding: 13px 15px; margin: 12px 0 0; font-weight: 800; }
+    .bonus-note { font-size: 14px; line-height: 1.45; font-weight: 600; margin-top: 10px; }
+
+    /* Quiz ---------------------------------------------------------------- */
+    .q-count { font-size: 13px; font-weight: 800; opacity: 0.9; }
+    .q-text { font-size: clamp(20px, 5.6vw, 26px); font-weight: 900; line-height: 1.15; margin: 6px 0 14px; }
+    .quiz-answer {
+      display: block; width: 100%; text-align: left; font: inherit; font-weight: 700; font-size: 16.5px;
+      cursor: pointer; border: 2.5px solid currentColor; border-radius: 13px; background: transparent;
+      color: var(--card-text); padding: 14px 16px; min-height: 48px; margin-bottom: 10px;
+      box-shadow: 3px 3px 0 currentColor; transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.1s ease;
+    }
+    .quiz-answer:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 currentColor; }
+    .quiz-answer:active, .quiz-answer.picked { transform: translate(3px, 3px); box-shadow: 0 0 0 currentColor; background: var(--card-text); color: var(--card-bg); }
+
+    .result-name { font-size: clamp(30px, 8vw, 40px); font-weight: 900; margin: 10px 0 2px; }
+    .result-skill { font-size: 19px; font-weight: 800; opacity: 0.95; margin: 0 0 8px; }
+    .result-facts .row b { display: block; font-size: 13px; opacity: 0.85; }
+    .result-facts .row { padding: 8px 0; border-top: 1.5px solid currentColor; font-size: 15px; font-weight: 600; }
+    .result-facts .row:first-child { border-top: none; }
+
+    /* Hexagon ------------------------------------------------------------- */
+    .hex { width: 180px; height: 180px; margin: 0 auto 4px; display: block; }
+    .hex.small { width: 120px; height: 120px; }
+    .hex-wrap { text-align: center; }
+
+    /* Controls ------------------------------------------------------------ */
+    .controls {
+      position: absolute; left: 0; right: 0; bottom: 0; z-index: 40;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 16px calc(14px + env(safe-area-inset-bottom));
+      background: linear-gradient(to top, var(--ctl-bg, var(--navy)) 55%, transparent);
+      pointer-events: none;
+    }
+    .controls > * { pointer-events: auto; }
+    .ctl {
+      font: inherit; cursor: pointer; border-radius: 12px; border: 2.5px solid var(--ctl-ink, #fff);
+      background: var(--ctl-ink, #fff); color: var(--ctl-bg, var(--navy));
+      font-weight: 800; min-height: 48px; min-width: 48px; padding: 12px 18px;
+      box-shadow: 3px 3px 0 var(--ctl-ink, #fff); transition: transform 0.08s ease, box-shadow 0.08s ease;
+    }
+    .ctl.outline { background: transparent; color: var(--ctl-ink, #fff); }
+    .ctl:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ctl-ink, #fff); }
+    .ctl:active { transform: translate(3px, 3px); box-shadow: 0 0 0; }
+    .ctl.round { border-radius: 50%; width: 48px; padding: 0; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900; }
+    .ctl[disabled] { opacity: 0.35; cursor: default; box-shadow: none; transform: none; }
+    .ctl svg { width: 22px; height: 22px; display: block; }
+
+    /* Mouse chevrons */
+    .chevron {
+      position: absolute; top: 50%; transform: translateY(-50%); z-index: 25;
+      width: 46px; height: 46px; border-radius: 50%; border: 2.5px solid var(--card-text);
+      background: color-mix(in srgb, var(--card-bg) 70%, transparent); color: var(--card-text);
+      display: none; align-items: center; justify-content: center; cursor: pointer;
+      box-shadow: 2px 2px 0 var(--card-text);
+    }
+    .chevron.left { left: 12px; } .chevron.right { right: 12px; }
+    .chevron svg { width: 24px; height: 24px; }
+    body.has-mouse .chevron.active { display: flex; }
+
+    /* Tap ring (card 2) */
+    .tap-ring {
+      position: absolute; top: 50%; right: 18px; transform: translateY(-50%); z-index: 26;
+      display: flex; flex-direction: column; align-items: center; gap: 6px; pointer-events: none;
+      color: var(--card-text); font-weight: 900; font-size: 13px;
+    }
+    .tap-ring[hidden] { display: none; }
+    .tap-ring .ring { width: 52px; height: 52px; border-radius: 50%; border: 3px solid currentColor; animation: pulse 1.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { transform: scale(1); opacity: 0.55; } 50% { transform: scale(1.2); opacity: 1; } }
+
+    /* Confetti */
+    .confetti { position: absolute; inset: 0; z-index: 20; pointer-events: none; overflow: hidden; }
+    .confetti i { position: absolute; top: -24px; width: 14px; height: 14px; clip-path: polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%); animation: fall linear forwards; }
+    @keyframes fall { to { transform: translateY(110vh) rotate(540deg); opacity: 0.9; } }
+
+    .share-preview { width: 60%; max-width: 230px; margin: 4px auto 14px; display: block; border-radius: 14px; border: 2.5px solid currentColor; box-shadow: 4px 4px 0 currentColor; }
+
+    /* Help dialog --------------------------------------------------------- */
+    dialog#help {
+      border: none; border-radius: 20px; padding: 0; max-width: 360px; width: calc(100vw - 36px);
+      background: var(--navy); color: #fff; box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+    dialog#help::backdrop { background: rgba(0, 10, 25, 0.55); }
+    .help-inner { padding: 20px 20px calc(16px + env(safe-area-inset-bottom)); }
+    .help-inner h2 { font-size: 24px; font-weight: 900; margin: 0; outline: none; }
+    .help-inner h3 { font-size: 15px; font-weight: 900; margin: 16px 0 6px; }
+    .help-inner p, .help-inner li { font-size: 14px; line-height: 1.5; }
+    .help-inner ul { margin: 0; padding-left: 18px; }
+    .kbd-table { width: 100%; border-collapse: collapse; margin-top: 4px; }
+    .kbd-table td { padding: 5px 4px; font-size: 13.5px; border-top: 1px solid rgba(255,255,255,0.2); vertical-align: top; }
+    kbd { font: inherit; font-size: 12px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.35); border-radius: 5px; padding: 1px 6px; }
+    .help-close { position: absolute; top: 12px; right: 12px; }
+
+    /* Tooltip */
+    .tooltip {
+      position: absolute; bottom: 72px; left: 50%; transform: translateX(-50%); z-index: 45;
+      background: var(--navy); color: #fff; font-size: 12.5px; font-weight: 600; line-height: 1.35;
+      padding: 8px 11px; border-radius: 9px; max-width: 220px; text-align: center; display: none;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    }
+    .tooltip.show { display: block; }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+    }
+    .credit { font-size: 11.5px; line-height: 1.4; opacity: 0.8; margin-top: 14px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0s !important;
+        transition-delay: 0s !important;
+        animation-duration: 0s !important;
+        animation-delay: 0s !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="frame" id="frame" aria-label="CPSC 100 Wrapped">
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <div class="counter" id="counter" aria-hidden="true"></div>
+
+    <div class="deck" id="deck">
+      <!-- 1. Cover -->
+      <section class="card" data-id="cover" data-color="navy" style="--tri: 20deg;">
+        <div class="hex-wrap"><div id="cover-hex"></div></div>
+        <h1 class="card-title" tabindex="-1">Our term, wrapped</h1>
+        <span class="squiggle" aria-hidden="true"></span>
+        <p class="lead">CPSC 100: Computational Thinking<br>UBC, <span data-term></span></p>
+        <p class="note" id="cover-howto"></p>
+        <div class="btn-row"><button type="button" class="btn outline" data-action="skip-surveys">Skip to the surveys</button></div>
+        <div class="spacer"></div>
+        <p class="credit">Inspired by Spotify Wrapped. Developed by Parsa vibe coding with Claude.</p>
+      </section>
+
+      <!-- 2. Your intro track -->
+      <section class="card" data-id="intro" data-color="decomp" style="--tri: -8deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Your intro track</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="pattern" style="--tilt: 7deg;" aria-hidden="true" data-icon="music"></span>
+        </div>
+        <p class="lead">The first question we asked this term:</p>
+        <p class="big-quote">“What is a computer, how does it work, and what does it mean to be responsible for it?”</p>
+        <div class="spacer"></div>
+        <p class="note">Keep it in mind. It comes back at the end.</p>
+      </section>
+
+      <!-- 3. Time well spent -->
+      <section class="card" data-id="time" data-color="pattern" style="--tri: 15deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Time well spent</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="decomp" style="--tilt: -6deg;" aria-hidden="true" data-icon="clock"></span>
+        </div>
+        <p class="huge" id="time-number" data-countup="lectureMinutes">0</p>
+        <p class="huge-label">minutes of lecture together</p>
+        <p class="lead" id="time-compare"></p>
+        <div class="stat-grid">
+          <div class="stat"><b data-stat="lecturesHeld"></b><span>lectures</span></div>
+          <div class="stat"><b data-stat="labs"></b><span>labs</span></div>
+          <div class="stat"><b data-stat="projectGroups"></b><span>project groups</span></div>
+          <div class="stat"><b data-stat="waysToProgram"></b><span>ways to program: blocks, Python and vibe coding</span></div>
+        </div>
+        <p class="note">Counted from the course schedule, up to today. Songs at about 3½ minutes each.</p>
+      </section>
+
+      <!-- 4. Behind the scenes -->
+      <section class="card" data-id="behind" data-color="algo" style="--tri: -14deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Behind the scenes</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="pattern" style="--tilt: 6deg;" aria-hidden="true" data-icon="people"></span>
+        </div>
+        <p class="lead">While you were in class, the teaching team was busy too.</p>
+        <p class="huge" id="behind-number" data-countup="teamMinutes">0</p>
+        <p class="huge-label">minutes the teaching team put into this course</p>
+        <p class="lead" id="behind-sub"></p>
+        <div class="rows">
+          <div class="row" id="behind-meetings"></div>
+          <div class="row" id="behind-instr"></div>
+          <div class="row" id="behind-ta"></div>
+        </div>
+        <p class="note">Estimated from weekly averages, up to today. Meetings are part of the total, not extra.</p>
+      </section>
+
+      <!-- 5. Meet the team -->
+      <section class="card" data-id="team" data-color="model" style="--tri: 8deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Meet the team</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="pattern" style="--tilt: -6deg;" aria-hidden="true" data-icon="sparkle"></span>
+        </div>
+        <p class="lead">Behind all those hours: your instructor and the TAs who ran your labs.</p>
+        <div class="faces" id="team-faces"></div>
+        <p class="note">You’ll see them one last time at the final exam.</p>
+      </section>
+
+      <!-- 6. Your top three -->
+      <section class="card" data-id="top3" data-color="abstr" style="--tri: 10deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Your top three</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="pattern" style="--tilt: -7deg;" aria-hidden="true" data-icon="layers"></span>
+        </div>
+        <p class="lead">This term followed data through its whole life. Tap a part to see its topics.</p>
+        <details>
+          <summary><span class="toggle-mark" aria-hidden="true"></span><span><span class="num">1.</span>Digital Birth</span></summary>
+          <div class="body">How data is created, stored and protected.<div class="topics">Topics: Binary and images; Data storage; Privacy and cookies; Snap programs</div></div>
+        </details>
+        <details>
+          <summary><span class="toggle-mark" aria-hidden="true"></span><span><span class="num">2.</span>Digital Adolescence</span></summary>
+          <div class="body">How algorithms sort, group and decide.<div class="topics">Topics: Searching and sorting; Pricing and decision rules; Decision trees; K-means clustering; Recommenders; Algorithmic bias</div></div>
+        </details>
+        <details>
+          <summary><span class="toggle-mark" aria-hidden="true"></span><span><span class="num">3.</span>Digital Adulthood</span></summary>
+          <div class="body">How we build with data, and live with it.<div class="topics">Topics: Python; Vibe coding your web app; How AI learns; AI agents with a human in the loop; Learning with AI; Consent and digital traces</div></div>
+        </details>
+      </section>
+
+      <!-- 7. The life of one photo -->
+      <section class="card" data-id="photo" data-color="eval" style="--tri: -10deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">The life of one photo</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="pattern" style="--tilt: 6deg;" aria-hidden="true" data-icon="camera"></span>
+        </div>
+        <p class="lead" data-journey-intro="photo"></p>
+        <div class="journey-panel" data-journey="photo"></div>
+        <div class="dots" data-journey-dots="photo" aria-hidden="true"></div>
+        <p class="journey-hint" data-journey-hint="photo"></p>
+      </section>
+
+      <!-- 8. The life of one coffee order -->
+      <section class="card" data-id="coffee" data-color="algo" style="--tri: 12deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">The life of one coffee order</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="decomp" style="--tilt: -6deg;" aria-hidden="true" data-icon="coffee"></span>
+        </div>
+        <p class="lead" data-journey-intro="coffee"></p>
+        <div class="journey-panel" data-journey="coffee"></div>
+        <div class="dots" data-journey-dots="coffee" aria-hidden="true"></div>
+        <p class="journey-hint" data-journey-hint="coffee"></p>
+      </section>
+
+      <!-- 9. Six ideas you can't unhear -->
+      <section class="card" data-id="ideas" data-color="model" style="--tri: -12deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Six ideas you can’t unhear</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="pattern" style="--tilt: 7deg;" aria-hidden="true" data-icon="bulb"></span>
+        </div>
+        <ol class="reveal-list" id="ideas-list">
+          <li>Everything a computer stores is a number.</li>
+          <li>Harmless facts become personal when you combine them.</li>
+          <li>Every algorithm is a set of design decisions.</li>
+          <li>Recommenders shape what you see next.</li>
+          <li>AI learns from data, and it can be confidently wrong.</li>
+          <li>Data is hard to delete. Your traces last.</li>
+        </ol>
+      </section>
+
+      <!-- 10. Class superlatives -->
+      <section class="card" data-id="superlatives" data-color="abstr" style="--tri: 9deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Class superlatives</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="eval" style="--tilt: -6deg;" aria-hidden="true" data-icon="trophy"></span>
+        </div>
+        <p class="lead">The awards nobody asked for.</p>
+        <div id="superlatives-list"></div>
+      </section>
+
+      <!-- 11. Project 2 showcase -->
+      <section class="card" data-id="project2" data-color="decomp" style="--tri: -9deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Project 2 showcase</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="pattern" style="--tilt: 6deg;" aria-hidden="true" data-icon="rocket"></span>
+        </div>
+        <div id="project2-body"></div>
+        <p class="note">Every app started as a list of features you wrote yourselves.</p>
+      </section>
+
+      <!-- 12. Your thinking status (quiz) -->
+      <section class="card" data-id="quiz" data-color="eval" style="--tri: 11deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Your thinking status</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="abstr" style="--tilt: -6deg;" aria-hidden="true" data-icon="sparkle"></span>
+        </div>
+        <div id="quiz-body"></div>
+      </section>
+
+      <!-- 13. Result -->
+      <section class="card" data-id="result" data-color="navy" style="--tri: -11deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Your thinking status is</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" id="result-sticker" data-sticker="pattern" style="--tilt: 6deg;" aria-hidden="true" data-icon="sparkle"></span>
+        </div>
+        <div id="result-body"></div>
+      </section>
+
+      <!-- 14. Your receipts -->
+      <section class="card" data-id="receipts" data-color="algo" style="--tri: 13deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Your receipts</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="abstr" style="--tilt: -7deg;" aria-hidden="true" data-icon="receipt"></span>
+        </div>
+        <p class="lead">How this Wrapped was made, compared with the real one.</p>
+        <div class="receipt">
+          <div class="line"><span>Plays Spotify counted for your Wrapped</span><b>Jan 1 to Nov 15</b></div>
+          <div class="line"><span>Student data used for this one</span><b>None</b></div>
+          <div class="line"><span>Where the numbers came from</span><b>Course schedule and the teaching team</b></div>
+          <div class="line"><span>Quiz answers saved or sent</span><b>None</b></div>
+          <div class="line"><span>Your share card</span><b>Made on your phone, never uploaded</b></div>
+        </div>
+        <p class="note">Same idea, very different data. That difference is a design decision.</p>
+      </section>
+
+      <!-- 15. Then and now -->
+      <section class="card" data-id="thennow" data-color="navy" style="--tri: -13deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Then and now</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="eval" style="--tilt: 6deg;" aria-hidden="true" data-icon="rewind"></span>
+        </div>
+        <table class="twocol">
+          <thead><tr><th>In September</th><th>Today</th></tr></thead>
+          <tbody>
+            <tr><td>Binary was a new word.</td><td>You can turn a colour into numbers.</td></tr>
+            <tr><td>Cookie pop-ups were just in the way.</td><td>You can spot a dark pattern.</td></tr>
+            <tr><td>An algorithm sounded like math class.</td><td>You can trace one and ask who it leaves out.</td></tr>
+            <tr><td>AI was a chatbot.</td><td>You know what it learns from, and you check what it says.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 16. Three questions to take anywhere -->
+      <section class="card" data-id="questions" data-color="pattern" style="--tri: 10deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">Three questions to take anywhere</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="eval" style="--tilt: -6deg;" aria-hidden="true" data-icon="chat"></span>
+        </div>
+        <ol class="numbered-q">
+          <li>What data goes in?</li>
+          <li>Who decides what happens to it?</li>
+          <li>Who is affected, and how?</li>
+        </ol>
+        <p class="lead">They work on any system, even one that doesn’t exist yet.</p>
+      </section>
+
+      <!-- 17. One last thing -->
+      <section class="card" data-id="surveys" data-color="decomp" style="--tri: -10deg;">
+        <div class="heading-row">
+          <div><h2 class="card-title" tabindex="-1">One last thing</h2><span class="squiggle" aria-hidden="true"></span></div>
+          <span class="sticker" data-sticker="abstr" style="--tilt: 6deg;" aria-hidden="true" data-icon="clipboard"></span>
+        </div>
+        <p class="lead">Three surveys, right now in class.</p>
+        <div class="survey">
+          <b>Course evaluation</b>
+          <p>UBC’s Student Experience of Instruction survey, with your CWL.</p>
+          <div data-survey-link="evaluation"></div>
+        </div>
+        <div class="survey">
+          <b>Final course reflection</b>
+          <div data-survey-link="reflection"></div>
+        </div>
+        <div class="survey">
+          <b>Group experience survey</b>
+          <p>Asks for your name and student number for the bonus.</p>
+          <div data-survey-link="group"></div>
+        </div>
+        <p class="bonus-note">If 85% of the class completes both the course evaluation and the final reflection, everyone gets 1% on the final exam. The group experience survey is worth 0.5% for completing it.</p>
+        <div class="tinted">Final exam: <span data-final-exam></span></div>
+      </section>
+
+      <!-- 18. That's a wrap -->
+      <section class="card" data-id="wrap" data-color="navy" style="--tri: 16deg;">
+        <div class="confetti" id="confetti" aria-hidden="true"></div>
+        <h2 class="card-title" tabindex="-1">That’s a wrap</h2>
+        <span class="squiggle" aria-hidden="true"></span>
+        <img id="share-preview" class="share-preview" alt="">
+        <div class="btn-row">
+          <button type="button" class="btn" id="share-btn" hidden>Share</button>
+          <button type="button" class="btn" id="save-btn">Save image</button>
+          <button type="button" class="btn outline" data-action="restart">Start again</button>
+        </div>
+        <p class="lead">Remember the first question? What is a computer, how does it work, and what does it mean to be responsible for it? Now you can answer it.</p>
+        <p class="lead">Thank you for a great term. See you Monday at the final exam review.</p>
+        <div class="spacer"></div>
+        <p class="credit">Inspired by Spotify Wrapped. Developed by Parsa vibe coding with Claude. Not affiliated with or endorsed by Spotify.</p>
+      </section>
+    </div>
+
+    <div class="chevron left" id="chev-left" aria-hidden="true"></div>
+    <div class="chevron right" id="chev-right" aria-hidden="true"></div>
+    <div class="tap-ring" id="tap-ring" hidden aria-hidden="true"><div class="ring"></div><span data-tap-label>Tap</span></div>
+
+    <div class="tooltip" id="help-tip" role="tooltip">Help and controls. Press ? anytime.</div>
+    <div class="controls" id="controls">
+      <button type="button" class="ctl outline" id="back-btn" aria-label="Back" aria-keyshortcuts="ArrowLeft"></button>
+      <button type="button" class="ctl round" id="help-btn" aria-label="Help and controls" aria-haspopup="dialog" aria-keyshortcuts="Shift+/">?</button>
+      <button type="button" class="ctl" id="next-btn" aria-keyshortcuts="ArrowRight">Next</button>
+    </div>
+
+    <p class="sr-only" id="live" aria-live="polite"></p>
+  </main>
+
+  <dialog id="help">
+    <div class="help-inner">
+      <button type="button" class="ctl round help-close" id="help-close" aria-label="Close help">×</button>
+      <div class="heading-row">
+        <h2 tabindex="-1" id="help-title">How this works</h2>
+        <span class="sticker small" data-sticker="pattern" style="--tilt: -6deg;" aria-hidden="true" data-icon="keyboard"></span>
+      </div>
+      <h3>Move around</h3>
+      <ul id="help-move"></ul>
+      <h3>Keyboard</h3>
+      <table class="kbd-table"><tbody>
+        <tr><td><kbd>&rarr;</kbd></td><td>Next card, or next stop on a journey</td></tr>
+        <tr><td><kbd>&larr;</kbd></td><td>Back</td></tr>
+        <tr><td><kbd>Home</kbd> <kbd>End</kbd></td><td>First or last card</td></tr>
+        <tr><td><kbd>Tab</kbd></td><td>Move between controls</td></tr>
+        <tr><td><kbd>Enter</kbd> <kbd>Space</kbd></td><td>Press the focused control. On a card heading, go to the next card.</td></tr>
+        <tr><td><kbd>&uarr;</kbd> <kbd>&darr;</kbd></td><td>Move between answers inside the quiz</td></tr>
+        <tr><td><kbd>?</kbd></td><td>Open this help</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>Close this help, or hide the tooltip</td></tr>
+      </tbody></table>
+      <h3>Your privacy</h3>
+      <p>Nothing you tap is saved or sent. Your quiz answers stay on this screen.</p>
+      <div class="btn-row"><button type="button" class="btn" id="help-got-it">Got it</button></div>
+    </div>
+  </dialog>
+
+  <canvas id="share-canvas" width="1080" height="1920" class="sr-only" aria-hidden="true"></canvas>
+
+  <script src="wrapped-data.js?v=1"></script>
+  <script src="wrapped-engine.js?v=1"></script>
+  <script>
+  'use strict';
+  var ENGINE_VERSION = 1;
+  (function () {
+    var D = window.WRAPPED_DATA, E = window.WrappedEngine;
+    if (!D || !E) return;
+    var derived = E.derived(D);
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // --- Icons (24x24, stroked, round caps, no fill) ----------------------
+    var ICONS = {
+      music: '<path d="M9 18V6l10-2v9"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/>',
+      clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.5 2"/>',
+      people: '<circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 5.6a3 3 0 0 1 0 5.6"/><path d="M17.5 14.4A5.5 5.5 0 0 1 20.5 19"/>',
+      layers: '<path d="M12 3 21 8l-9 5-9-5 9-5Z"/><path d="M3.5 13 12 18l8.5-5"/>',
+      camera: '<path d="M3.5 8.5A1.5 1.5 0 0 1 5 7h2L8.5 5h7L17 7h2a1.5 1.5 0 0 1 1.5 1.5V18a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18Z"/><circle cx="12" cy="12.5" r="3.3"/>',
+      coffee: '<path d="M5 8h11v5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z"/><path d="M16 9.5h2.2a2.3 2.3 0 0 1 0 4.6H16"/><path d="M8 3v2.2M11.5 3v2.2"/>',
+      bulb: '<path d="M9.5 18h5"/><path d="M10.5 21h3"/><path d="M12 3a6 6 0 0 0-3.8 10.6c.7.6 1.1 1.2 1.1 2.4h5.4c0-1.2.4-1.8 1.1-2.4A6 6 0 0 0 12 3Z"/>',
+      trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0Z"/><path d="M8 5.5H5.5V7a3 3 0 0 0 3 3M16 5.5h2.5V7a3 3 0 0 1-3 3"/><path d="M12 13v3M9 20h6M10.3 20l.4-4h2.6l.4 4"/>',
+      rocket: '<path d="M12 3c3 2.2 4.5 5 4.5 8L14 13.5h-4L7.5 11C7.5 8 9 5.2 12 3Z"/><circle cx="12" cy="9" r="1.5"/><path d="M9.5 13.5 7.5 18M14.5 13.5l2 4.5M12 15v4"/>',
+      sparkle: '<path d="M12 3.5l1.7 5 5 1.7-5 1.7-1.7 5-1.7-5-5-1.7 5-1.7Z"/><path d="M18.5 4l.6 1.7 1.7.6-1.7.6-.6 1.7-.6-1.7-1.7-.6 1.7-.6Z"/>',
+      receipt: '<path d="M6.5 3h11v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5Z"/><path d="M9.5 8h5M9.5 12h5"/>',
+      rewind: '<path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M3 4v4h4"/><path d="M12 8v4.5l3 1.8"/>',
+      chat: '<path d="M4 5h16v10H9l-4 3.5V15H4Z"/><path d="M10 8.2a2 2 0 1 1 2.6 2c-.6.3-1.1.8-1.1 1.6M11.5 14h.01"/>',
+      clipboard: '<path d="M9 4h6v2.2H9Z"/><path d="M8.5 5H6v15.5h12V5h-2.5"/><path d="M9.3 13l1.9 1.9L15.2 11"/>',
+      keyboard: '<rect x="3" y="7" width="18" height="11" rx="2.2"/><path d="M7 11h.01M11 11h.01M15 11h.01M18 11h.01M7 14.5h10"/>',
+      pixel: '<rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M4 9.3h16M4 14.6h16M9.3 4v16M14.6 4v16"/>',
+      text: '<path d="M6 6h12M12 6v12M9 18h6M6 6v1.5M18 6v1.5"/>',
+      cloud: '<path d="M7 18a4 4 0 0 1-.6-8A5 5 0 0 1 16 9.6a3.6 3.6 0 0 1 .6 8Z"/>',
+      eye: '<path d="M2.5 12S6 6 12 6s9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/>',
+      branch: '<circle cx="7" cy="6" r="2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="12" r="2"/><path d="M7 8v8M7 12h3.5c2 0 3-.8 4.6-1.6M15 13.6C13.4 12.8 12.5 12 10.5 12"/>',
+      feed: '<rect x="4" y="4" width="16" height="16" rx="2.2"/><path d="M8 9h8M8 13h8M8 17h5"/>',
+      robot: '<rect x="5" y="9" width="14" height="9" rx="2"/><path d="M9 13.5h.01M15 13.5h.01M12 6v3"/><circle cx="12" cy="5" r="1.3"/><path d="M5 13H3.5M20.5 13H19"/>',
+      finger: '<path d="M9 12V6a1.6 1.6 0 0 1 3.2 0v5"/><path d="M12.2 11V8.2a1.6 1.6 0 0 1 3.2 0V12"/><path d="M15.4 12.2v-.4a1.6 1.6 0 0 1 3.1 0v3.4a5 5 0 0 1-5 5h-1a4 4 0 0 1-2.9-1.3L6 16.4l1.3-1.3a1.6 1.6 0 0 1 1.7-.4"/>',
+      pin: '<path d="M12 21s6-5.3 6-10a6 6 0 1 0-12 0c0 4.7 6 10 6 10Z"/><circle cx="12" cy="11" r="2.2"/>',
+      tag: '<path d="M3.5 12 12 3.5h7.5V11L11 19.5Z"/><circle cx="15.8" cy="8.2" r="1.3"/>',
+      repeat: '<path d="M5 9a5 5 0 0 1 5-5h6"/><path d="M14 1.5 17 4l-3 2.5"/><path d="M19 15a5 5 0 0 1-5 5H8"/><path d="M10 22.5 7 20l3-2.5"/>',
+      popup: '<rect x="3.5" y="5" width="13" height="10" rx="2"/><rect x="9" y="10.5" width="11.5" height="8.5" rx="2"/>',
+      footprints: '<path d="M8.5 5c1.4 0 2 1.4 2 3s-.6 4-2 4-2-2-2-3.5S7 5 8.5 5Z"/><path d="M15.5 10c1.4 0 2 1.4 2 3s-.6 4-2 4-2-2-2-3.5.6-3.5 2-3.5Z"/><path d="M6.8 15.5c0 1.2 1.3 1.5 2.2 1M13.8 20.5c0 1.2 1.3 1.5 2.2 1"/>',
+      chevL: '<path d="M15 5l-7 7 7 7"/>',
+      chevR: '<path d="M9 5l7 7-7 7"/>'
+    };
+    function svg(id, cls) {
+      return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ' +
+        'stroke-linecap="round" stroke-linejoin="round"' + (cls ? ' class="' + cls + '"' : '') +
+        ' aria-hidden="true">' + (ICONS[id] || '') + '</svg>';
+    }
+    document.querySelectorAll('[data-icon]').forEach(function (el) {
+      el.innerHTML = svg(el.getAttribute('data-icon'));
+    });
+
+    // A squiggle underline as a mask, so it takes currentColor.
+    var wave = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='86' height='11' viewBox='0 0 86 11'%3E%3Cpath d='M1 6 Q 11 1 21 6 T 41 6 T 61 6 T 81 6' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E\")";
+    document.documentElement.style.setProperty('--wave', wave);
+
+    // --- Hexagon ----------------------------------------------------------
+    var SKILLS = E.SKILLS;
+    function hexPoints(cx, cy, r) {
+      var pts = [];
+      for (var i = 0; i < 6; i++) {
+        var a = Math.PI / 180 * (60 * i - 90);
+        pts.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]);
+      }
+      return pts;
+    }
+    function hexagonSVG(opts) {
+      opts = opts || {};
+      var cx = 50, cy = 50, r = 44;
+      var pts = hexPoints(cx, cy, r);
+      var wedges = '';
+      for (var i = 0; i < 6; i++) {
+        var p1 = pts[i], p2 = pts[(i + 1) % 6];
+        var d = 'M' + cx + ' ' + cy + ' L' + p1[0].toFixed(1) + ' ' + p1[1].toFixed(1) +
+                ' L' + p2[0].toFixed(1) + ' ' + p2[1].toFixed(1) + ' Z';
+        var skill = SKILLS[i];
+        var fill, stroke;
+        if (opts.mono) {
+          var on = opts.highlight === skill.key;
+          fill = on ? 'currentColor' : 'none';
+          stroke = 'currentColor';
+        } else {
+          fill = 'var(--' + skill.color + ')';
+          stroke = 'rgba(255,255,255,0.55)';
+        }
+        wedges += '<path class="wedge" d="' + d + '" fill="' + fill + '" stroke="' + stroke +
+                  '" stroke-width="1.5" stroke-linejoin="round" style="--i:' + i + '"/>';
+      }
+      return '<svg class="hex' + (opts.small ? ' small' : '') + '" viewBox="0 0 100 100" ' +
+             'role="img" aria-label="The six computational thinking skills" ' +
+             (opts.animate && !reduced ? 'data-animate="1"' : '') + '>' + wedges + '</svg>';
+    }
+    document.getElementById('cover-hex').innerHTML = hexagonSVG({ animate: true });
+
+    // --- Fill static data placeholders -----------------------------------
+    function fmt(n) { return E.formatNumber(n); }
+    document.querySelectorAll('[data-term]').forEach(function (el) { el.textContent = D.term; });
+    document.querySelectorAll('[data-stat]').forEach(function (el) {
+      el.textContent = fmt(D[el.getAttribute('data-stat')]);
+    });
+    document.getElementById('time-compare').textContent = E.comparisonLine(D);
+    document.getElementById('behind-sub').textContent =
+      'That’s ' + fmt(derived.teamHours) + ' hours, or about ' + fmt(derived.fullDays) + ' full days.';
+    document.getElementById('behind-meetings').textContent = fmt(derived.teamMeetingMinutes) + ' minutes in team meetings';
+    document.getElementById('behind-instr').textContent = 'About ' + fmt(D.instructorHoursPerWeek) + ' hours a week from your instructor';
+    document.getElementById('behind-ta').textContent = 'About ' + fmt(D.taHoursPerWeek) + ' hours a week from each of ' + fmt(D.taCount) + ' TAs';
+    document.querySelectorAll('[data-final-exam]').forEach(function (el) { el.textContent = D.finalExam; });
+
+    // --- Teaching team faces (card 5) ------------------------------------
+    // Photos are the same local files as the Teaching Team page; nothing is loaded
+    // from another site, so the page keeps its no-third-party-request promise.
+    (function () {
+      var wrap = document.getElementById('team-faces');
+      if (!wrap || !Array.isArray(D.team)) return;
+      var base = '../assets/teaching-team/';
+      wrap.innerHTML = D.team.map(function (m) {
+        return '<figure class="face">' +
+          '<img src="' + base + m.photo + '" alt="Photo of ' + m.name + '" ' +
+          'width="400" height="500" loading="lazy" decoding="async">' +
+          '<figcaption><span class="face-name">' + m.name + '</span>' +
+          (m.role ? '<span class="face-role">' + m.role + '</span>' : '') +
+          '</figcaption></figure>';
+      }).join('');
+    })();
+
+    // --- Journeys ---------------------------------------------------------
+    var PHOTO_ICONS = ['pixel', 'text', 'cloud', 'eye', 'branch', 'feed', 'robot'];
+    var COFFEE_ICONS = ['finger', 'pin', 'tag', 'repeat', 'popup', 'footprints'];
+    var journeys = {
+      photo: { stops: D.photoJourney, intro: D.photoIntro, end: D.photoEnd, icons: PHOTO_ICONS, sticker: 'pattern', pos: 0 },
+      coffee: { stops: D.coffeeJourney, intro: D.coffeeIntro, end: D.coffeeEnd, icons: COFFEE_ICONS, sticker: 'decomp', pos: 0 }
+    };
+    document.querySelectorAll('[data-journey-intro]').forEach(function (el) {
+      el.textContent = journeys[el.getAttribute('data-journey-intro')].intro;
+    });
+
+    function renderJourney(name) {
+      var j = journeys[name];
+      var stop = j.stops[j.pos];
+      var total = j.stops.length;
+      var panel = document.querySelector('[data-journey="' + name + '"]');
+      var html = '<span class="sticker small" data-sticker="' + j.sticker + '" style="--tilt:' +
+        (j.pos % 2 ? 6 : -6) + 'deg;" aria-hidden="true">' + svg(j.icons[j.pos]) + '</span>';
+      html += '<p class="journey-where">' + stop.part + ', stop ' + (j.pos + 1) + ' of ' + total + '</p>';
+      html += '<p class="journey-stop">' + stop.stop + '</p>';
+      html += '<p class="journey-line">' + stop.line + '</p>';
+      html += '<p class="journey-topic">Course topic: ' + stop.topic + '</p>';
+      if (stop.source) {
+        html += '<p class="journey-source">' + stop.source + ' ' +
+          '<a href="' + stop.sourceUrl + '" target="_blank" rel="noopener">Read the finding</a></p>';
+      }
+      panel.innerHTML = html;
+      var dots = document.querySelector('[data-journey-dots="' + name + '"]');
+      var dh = '';
+      for (var k = 0; k < total; k++) dh += '<span class="dot' + (k === j.pos ? ' on' : '') + '"></span>';
+      dots.innerHTML = dh;
+      var hint = document.querySelector('[data-journey-hint="' + name + '"]');
+      if (j.pos === total - 1) {
+        hint.textContent = j.end;
+      } else {
+        hint.textContent = hasMouse ? 'Click or press the right arrow key to see the next stop.' : 'Tap to see the next stop.';
+      }
+    }
+
+    // --- Superlatives -----------------------------------------------------
+    (function () {
+      var list = E.visibleSuperlatives(D).map(function (s) {
+        return '<div class="superlative"><b>' + s.label + '</b><span>' + s.value + '</span></div>';
+      }).join('');
+      document.getElementById('superlatives-list').innerHTML = list;
+    })();
+
+    // --- Project 2 --------------------------------------------------------
+    (function () {
+      if (!E.isProject2Shown(D)) return;
+      var p = D.project2, html = '';
+      if (p.appsBuilt != null) {
+        html += '<p class="huge">' + fmt(p.appsBuilt) + '</p><p class="huge-label">apps built and tested</p>';
+      }
+      if (p.appIdeas && p.appIdeas.length) {
+        html += '<p class="lead">Ideas included:</p><div class="rows">' +
+          p.appIdeas.map(function (i) { return '<div class="row">' + i + '</div>'; }).join('') + '</div>';
+      }
+      if (p.winners && p.winners.length) {
+        html += '<p class="lead">Top app in each lab</p><div class="rows">' +
+          p.winners.map(function (w) { return '<div class="row">' + w.lab + ': ' + w.app + '</div>'; }).join('') + '</div>';
+      }
+      document.getElementById('project2-body').innerHTML = html;
+    })();
+
+    // --- Surveys ----------------------------------------------------------
+    document.querySelectorAll('[data-survey-link]').forEach(function (el) {
+      var info = E.surveyInfo(D.surveys[el.getAttribute('data-survey-link')]);
+      if (info.hasLink) {
+        el.innerHTML = '<a href="' + info.url + '" target="_blank" rel="noopener">Open the survey</a>';
+      } else {
+        el.innerHTML = '<span class="journey-hint">' + info.text + '</span>';
+      }
+    });
+
+    // --- Quiz -------------------------------------------------------------
+    var quiz = { picks: [], done: false, result: null, view: 'start' };
+    var QUESTIONS = E.QUESTIONS;
+    function renderQuiz() {
+      var body = document.getElementById('quiz-body');
+      if (quiz.done) {
+        body.innerHTML =
+          '<p class="lead">All four answered</p>' +
+          '<p class="lead">Your thinking status is on the next card.</p>' +
+          '<div class="btn-row">' +
+          '<button type="button" class="btn" data-action="see-result">See my thinking status</button>' +
+          '<button type="button" class="btn outline" data-action="retake">Retake the questions</button></div>';
+        return;
+      }
+      if (quiz.picks.length === 0 && quiz.view === 'start') {
+        body.innerHTML = '<p class="lead">Four quick questions to find the computational thinking skill that sounds most like you. There are no wrong answers.</p>' +
+          '<div class="btn-row"><button type="button" class="btn" data-action="quiz-begin">Start the questions</button></div>';
+        return;
+      }
+      var n = quiz.picks.length; // 0-based current question
+      var q = QUESTIONS[n];
+      var html = '<p class="q-count">Question ' + (n + 1) + ' of 4</p><p class="q-text">' + q.text + '</p>';
+      q.answers.forEach(function (a, i) {
+        html += '<button type="button" class="quiz-answer" data-skill="' + a.skill + '" data-ai="' + i + '">' + a.text + '</button>';
+      });
+      body.innerHTML = html;
+      var first = body.querySelector('.quiz-answer');
+      if (first) first.focus();
+    }
+    function pickAnswer(skill) {
+      quiz.picks.push(skill);
+      if (quiz.picks.length >= 4) {
+        quiz.done = true;
+        quiz.result = E.scoreQuiz(quiz.picks);
+        renderResult();
+        drawShare();
+        goToId('result');
+      } else {
+        renderQuiz();
+      }
+    }
+    function retakeQuiz() {
+      quiz.picks = []; quiz.done = false; quiz.result = null; quiz.view = 'questions';
+      renderQuiz(); renderResult(); drawShare();
+    }
+
+    // --- Result -----------------------------------------------------------
+    function renderResult() {
+      var body = document.getElementById('result-body');
+      var card = document.querySelector('[data-id="result"]');
+      if (!quiz.done || !quiz.result) {
+        card.setAttribute('data-color', 'navy');
+        document.getElementById('result-sticker').setAttribute('data-sticker', 'pattern');
+        body.innerHTML = '<p class="lead">Answer the four questions on the last card to see yours.</p>' +
+          '<div class="btn-row"><button type="button" class="btn" data-action="go-quiz">Go to the questions</button></div>';
+        return;
+      }
+      var s = E.SKILL_BY_KEY[quiz.result];
+      card.setAttribute('data-color', s.color);
+      document.getElementById('result-sticker').setAttribute('data-sticker', s.key === 'pattern' ? 'eval' : 'pattern');
+      var all = SKILLS.map(function (x) { return '<div class="row">' + x.name + ': ' + x.skill + '</div>'; }).join('');
+      body.innerHTML =
+        '<div class="hex-wrap">' + hexagonSVG({ mono: true, highlight: s.key, small: true }) + '</div>' +
+        '<p class="result-name">' + s.name + '</p>' +
+        '<p class="result-skill">' + s.skill + '</p>' +
+        '<p class="lead">' + s.line + '</p>' +
+        '<div class="result-facts">' +
+        '<div class="row"><b>In this course</b>' + s.inCourse + '</div>' +
+        '<div class="row"><b>The topic that used it most</b>' + s.topicMost + '</div>' +
+        '<div class="row"><b>Where it goes next</b>' + s.next + '</div></div>' +
+        '<details><summary><span class="toggle-mark" aria-hidden="true"></span>See all six statuses</summary>' +
+        '<div class="body"><div class="rows">' + all + '</div></div></details>' +
+        '<div class="btn-row"><button type="button" class="btn outline" data-action="retake">Retake the questions</button></div>';
+    }
+
+    // --- Navigation -------------------------------------------------------
+    var hasMouse = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    var cards = []; // visible card elements in order
+    var index = 0;
+    var deck = document.getElementById('deck');
+
+    function rebuildVisible() {
+      var shown = E.cards(D).map(function (c) { return c.id; });
+      cards = [];
+      deck.querySelectorAll('.card').forEach(function (el) {
+        var id = el.getAttribute('data-id');
+        if (shown.indexOf(id) === -1) {
+          el.hidden = true; el.setAttribute('inert', '');
+        } else {
+          el.hidden = false; cards.push(el);
+        }
+      });
+    }
+
+    function currentId() { return cards[index].getAttribute('data-id'); }
+
+    function buildProgress() {
+      var p = document.getElementById('progress');
+      p.innerHTML = cards.map(function () { return '<span class="seg"></span>'; }).join('');
+    }
+
+    function updateControls() {
+      var id = currentId();
+      var backBtn = document.getElementById('back-btn');
+      var nextBtn = document.getElementById('next-btn');
+      // Back disabled only at the very first card.
+      backBtn.disabled = (index === 0);
+      // Next label.
+      var label = 'Next';
+      if (id === 'cover') label = 'Start';
+      else if (id === 'photo' || id === 'coffee') {
+        label = journeys[id].pos < journeys[id].stops.length - 1 ? 'Next stop' : 'Next';
+      }
+      nextBtn.textContent = label;
+      nextBtn.disabled = (index === cards.length - 1 && !(id === 'photo' || id === 'coffee'));
+      // Control bar colour follows the card.
+      var cs = getComputedStyle(cards[index]);
+      document.getElementById('controls').style.setProperty('--ctl-bg', cs.getPropertyValue('--card-bg'));
+      document.getElementById('controls').style.setProperty('--ctl-ink', cs.getPropertyValue('--card-text'));
+    }
+
+    function updateProgress() {
+      var segs = document.querySelectorAll('#progress .seg');
+      segs.forEach(function (s, i) {
+        s.className = 'seg' + (i < index ? ' done' : (i === index ? ' now' : ''));
+      });
+      document.getElementById('counter').textContent = (index + 1) + ' of ' + cards.length;
+    }
+
+    var countedUp = {};
+    function showCard(i, opts) {
+      opts = opts || {};
+      var prevId = cards[index] ? cards[index].getAttribute('data-id') : null;
+      cards.forEach(function (el, k) {
+        if (k === i) { el.removeAttribute('inert'); el.setAttribute('data-active', ''); }
+        else { el.setAttribute('inert', ''); el.removeAttribute('data-active'); }
+      });
+      index = i;
+      var id = currentId();
+      // The tap ring is dismissed once the reader leaves card 2 the first time.
+      if (prevId === 'intro' && id !== 'intro') tapRingDismissed = true;
+      updateProgress();
+      updateControls();
+      // Journeys: entering position.
+      if (id === 'photo' || id === 'coffee') {
+        journeys[id].pos = opts.fromNext ? journeys[id].stops.length - 1 : 0;
+        renderJourney(id);
+        updateControls();
+        announce(journeyAnnounce(id));
+      } else {
+        announce('Card ' + (index + 1) + ' of ' + cards.length);
+      }
+      if (id === 'quiz') renderQuiz();
+      if (id === 'result') renderResult();
+      // Count-ups.
+      if ((id === 'time' || id === 'behind') && !countedUp[id]) { countedUp[id] = true; runCountups(cards[i]); }
+      // Confetti on the final card.
+      if (id === 'wrap') { drawShare(); if (!reduced) runConfetti(); }
+      // Reveal list.
+      if (id === 'ideas') revealList(cards[i]);
+      // Tap ring on card 2 first time.
+      maybeTapRing(id);
+      // Focus the heading so screen readers start there.
+      var h = cards[i].querySelector('.card-title');
+      if (h && opts.focus !== false) h.focus();
+      // Scroll to top.
+      cards[i].scrollTop = 0;
+    }
+
+    function announce(msg) { document.getElementById('live').textContent = msg; }
+    function journeyAnnounce(id) {
+      var j = journeys[id], stop = j.stops[j.pos];
+      return stop.part + ', stop ' + (j.pos + 1) + ' of ' + j.stops.length + '. ' + stop.stop + '. ' + stop.line;
+    }
+
+    function goToId(id) {
+      for (var i = 0; i < cards.length; i++) {
+        if (cards[i].getAttribute('data-id') === id) { showCard(i); return; }
+      }
+    }
+
+    function forward() {
+      var id = currentId();
+      if (id === 'photo' || id === 'coffee') {
+        var j = journeys[id];
+        var nx = E.journeyNext(j.pos, j.stops.length);
+        if (nx !== 'leave') { j.pos = nx; renderJourney(id); updateControls(); announce(journeyAnnounce(id)); return; }
+      }
+      if (index < cards.length - 1) showCard(index + 1);
+    }
+    function backward() {
+      var id = currentId();
+      if (id === 'photo' || id === 'coffee') {
+        var j = journeys[id];
+        var pv = E.journeyPrev(j.pos);
+        if (pv !== 'leave') { j.pos = pv; renderJourney(id); updateControls(); announce(journeyAnnounce(id)); return; }
+      }
+      if (index > 0) showCard(index - 1, { fromNext: true });
+    }
+
+    // Count-ups
+    function runCountups(card) {
+      card.querySelectorAll('[data-countup]').forEach(function (el) {
+        var target = derived[el.getAttribute('data-countup')];
+        if (reduced) { el.textContent = fmt(target); return; }
+        var start = performance.now(), dur = 1300;
+        function frame(now) {
+          var t = Math.min(1, (now - start) / dur);
+          var eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = fmt(Math.round(target * eased));
+          if (t < 1) requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
+      });
+    }
+    function revealList(card) {
+      var items = card.querySelectorAll('.reveal-list li');
+      items.forEach(function (li, i) {
+        if (reduced) { li.classList.add('shown'); return; }
+        setTimeout(function () { li.classList.add('shown'); }, 120 * i);
+      });
+    }
+    function runConfetti() {
+      var box = document.getElementById('confetti');
+      if (box.childElementCount) return;
+      var colors = ['--decomp', '--pattern', '--abstr', '--model', '--eval'];
+      var frag = '';
+      for (var i = 0; i < 30; i++) {
+        var c = colors[i % colors.length];
+        frag += '<i style="left:' + (Math.random() * 100) + '%;background:var(' + c + ');' +
+          'animation-duration:' + (2.2 + Math.random() * 1.8) + 's;animation-delay:' + (Math.random() * 0.6) + 's;"></i>';
+      }
+      box.innerHTML = frag;
+    }
+
+    // Tap ring on card 2: shown once, until the first move away from that card.
+    var tapRingDismissed = false;
+    function maybeTapRing(id) {
+      var ring = document.getElementById('tap-ring');
+      if (id === 'intro' && !tapRingDismissed) {
+        ring.querySelector('[data-tap-label]').textContent = hasMouse ? 'Click' : 'Tap';
+        ring.hidden = false;
+      } else {
+        ring.hidden = true;
+      }
+    }
+
+    // --- Share card -------------------------------------------------------
+    var shareBlob = null, shareReady = false;
+    function shareAlt(share) {
+      return 'Share card: a six-skill hexagon, “' + share.title + '”, ' + share.term + ', ' +
+        (share.skill ? share.status + ', ' + share.skill : share.status) + ', and the class stats ' +
+        share.stats.join(', ') + '.';
+    }
+    function drawShare() {
+      var canvas = document.getElementById('share-canvas');
+      var ctx = canvas.getContext('2d');
+      var share = E.shareText(D, quiz.result);
+      function paint() {
+        var W = 1080, H = 1920;
+        ctx.clearRect(0, 0, W, H);
+        var navy = getComputedStyle(document.documentElement).getPropertyValue('--navy').trim() || '#002145';
+        var g = ctx.createLinearGradient(0, 0, 0, H);
+        g.addColorStop(0, navy); g.addColorStop(1, '#0a2f5c');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        // Hexagon
+        drawHexCanvas(ctx, W / 2, 470, 220, quiz.result);
+        ctx.textAlign = 'center'; ctx.fillStyle = '#fff';
+        ctx.font = '900 76px ' + fontStack();
+        ctx.fillText(share.title, W / 2, 860);
+        ctx.font = '700 46px ' + fontStack();
+        ctx.fillStyle = 'rgba(255,255,255,0.85)';
+        ctx.fillText(share.term, W / 2, 930);
+        ctx.fillStyle = '#fff'; ctx.font = '900 64px ' + fontStack();
+        ctx.fillText(share.status, W / 2, 1120);
+        if (share.skill) {
+          ctx.font = '700 44px ' + fontStack();
+          ctx.fillStyle = 'rgba(255,255,255,0.85)';
+          ctx.fillText(share.skill, W / 2, 1185);
+        }
+        ctx.fillStyle = '#fff'; ctx.font = '700 46px ' + fontStack();
+        var y = 1420;
+        share.stats.forEach(function (line) { ctx.fillText(line, W / 2, y); y += 86; });
+        ctx.font = '400 30px ' + fontStack();
+        ctx.fillStyle = 'rgba(255,255,255,0.7)';
+        wrapText(ctx, share.credit, W / 2, 1830, W - 140, 40);
+        canvas.toBlob(function (b) {
+          shareBlob = b; shareReady = true;
+          var img = document.getElementById('share-preview');
+          if (img) { img.src = URL.createObjectURL(b); img.alt = shareAlt(share); }
+        }, 'image/png');
+      }
+      if (document.fonts && document.fonts.ready) { document.fonts.ready.then(paint); } else { paint(); }
+    }
+    function fontStack() { return '"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif'; }
+    function wrapText(ctx, text, x, y, maxW, lh) {
+      var words = text.split(' '), line = '', lines = [];
+      words.forEach(function (w) {
+        if (ctx.measureText(line + w).width > maxW && line) { lines.push(line.trim()); line = w + ' '; }
+        else line += w + ' ';
+      });
+      lines.push(line.trim());
+      var startY = y - (lines.length - 1) * lh;
+      lines.forEach(function (l, i) { ctx.fillText(l, x, startY + i * lh); });
+    }
+    function drawHexCanvas(ctx, cx, cy, r, highlight) {
+      var pts = [];
+      for (var i = 0; i < 6; i++) { var a = Math.PI / 180 * (60 * i - 90); pts.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); }
+      for (var k = 0; k < 6; k++) {
+        var p1 = pts[k], p2 = pts[(k + 1) % 6], s = SKILLS[k];
+        ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]); ctx.closePath();
+        var col = getComputedStyle(document.documentElement).getPropertyValue('--' + s.color).trim();
+        if (highlight && highlight !== s.key) {
+          ctx.globalAlpha = 0.28; ctx.fillStyle = col; ctx.fill(); ctx.globalAlpha = 1;
+        } else { ctx.fillStyle = col; ctx.fill(); }
+        ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(255,255,255,0.6)'; ctx.stroke();
+      }
+    }
+
+    // --- Help dialog + tooltip -------------------------------------------
+    var dlg = document.getElementById('help');
+    var helpBtn = document.getElementById('help-btn');
+    var tip = document.getElementById('help-tip');
+    var lastFocus = null, dialogOpen = false;
+    (function fillHelpMove() {
+      var ul = document.getElementById('help-move');
+      ul.innerHTML = hasMouse
+        ? '<li>Click the right side of a card to go on, the left side to go back.</li>' +
+          '<li>Or use the Back and Next buttons, or the arrow keys.</li>'
+        : '<li>Tap the right side of a card to go on, the left side to go back.</li>' +
+          '<li>Or swipe left and right, or use the Back and Next buttons.</li>';
+    })();
+    function openHelp() {
+      lastFocus = document.activeElement; dialogOpen = true;
+      if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+      document.getElementById('help-title').focus();
+      hideTip();
+    }
+    function closeHelp() {
+      dialogOpen = false;
+      if (dlg.open) dlg.close();
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+    function showTip() { tip.classList.add('show'); }
+    function hideTip() { tip.classList.remove('show'); }
+    helpBtn.addEventListener('click', openHelp);
+    document.getElementById('help-close').addEventListener('click', closeHelp);
+    document.getElementById('help-got-it').addEventListener('click', closeHelp);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) closeHelp(); });
+    dlg.addEventListener('cancel', function () { dialogOpen = false; if (lastFocus) lastFocus.focus(); });
+    if (hasMouse) {
+      helpBtn.addEventListener('mouseenter', showTip);
+      helpBtn.addEventListener('mouseleave', hideTip);
+    }
+    helpBtn.addEventListener('focus', showTip);
+    helpBtn.addEventListener('blur', hideTip);
+
+    // --- Buttons / controls ----------------------------------------------
+    document.getElementById('back-btn').innerHTML = svg('chevL') + '<span class="sr-only">Back</span>';
+    document.getElementById('next-btn').addEventListener('click', forward);
+    document.getElementById('back-btn').addEventListener('click', backward);
+
+    document.body.addEventListener('click', function (e) {
+      var act = e.target.closest('[data-action]');
+      if (!act) return;
+      var a = act.getAttribute('data-action');
+      if (a === 'skip-surveys') { goToId('surveys'); }
+      else if (a === 'restart') { goToId('cover'); }
+      else if (a === 'quiz-begin') { quiz.view = 'questions'; renderQuiz(); }
+      else if (a === 'see-result') { goToId('result'); }
+      else if (a === 'go-quiz') { goToId('quiz'); }
+      else if (a === 'retake') { retakeQuiz(); goToId('quiz'); }
+    });
+    document.getElementById('quiz-body').addEventListener('click', function (e) {
+      var ans = e.target.closest('.quiz-answer');
+      if (!ans) return;
+      ans.classList.add('picked');
+      pickAnswer(ans.getAttribute('data-skill'));
+    });
+
+    // --- Tap / click zones + swipe ---------------------------------------
+    function isInteractive(t) {
+      return t.closest('button, a, summary, details, input, label, .quiz-answer, .chevron');
+    }
+    deck.addEventListener('click', function (e) {
+      if (isInteractive(e.target)) return;
+      var rect = cards[index].getBoundingClientRect();
+      var x = e.clientX - rect.left;
+      if (x < rect.width * 0.3) backward(); else forward();
+    });
+    var tStartX = null, tStartY = null;
+    deck.addEventListener('touchstart', function (e) {
+      tStartX = e.changedTouches[0].clientX; tStartY = e.changedTouches[0].clientY;
+    }, { passive: true });
+    deck.addEventListener('touchend', function (e) {
+      if (tStartX == null) return;
+      var dx = e.changedTouches[0].clientX - tStartX, dy = e.changedTouches[0].clientY - tStartY;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+        if (dx < 0) forward(); else backward();
+      }
+      tStartX = tStartY = null;
+    }, { passive: true });
+
+    // --- Mouse chevrons ---------------------------------------------------
+    if (hasMouse) {
+      document.body.classList.add('has-mouse');
+      var chevL = document.getElementById('chev-left'), chevR = document.getElementById('chev-right');
+      chevL.innerHTML = svg('chevL'); chevR.innerHTML = svg('chevR');
+      chevL.addEventListener('click', backward);
+      chevR.addEventListener('click', forward);
+      deck.addEventListener('mousemove', function (e) {
+        if (isInteractive(e.target) || dialogOpen) { chevL.classList.remove('active'); chevR.classList.remove('active'); return; }
+        var rect = cards[index].getBoundingClientRect();
+        var x = e.clientX - rect.left;
+        var atStart = index === 0;
+        var id = currentId();
+        var atEnd = index === cards.length - 1 && !(id === 'photo' || id === 'coffee');
+        if (x < rect.width * 0.3) {
+          chevL.classList.toggle('active', !atStart); chevR.classList.remove('active');
+        } else {
+          chevR.classList.toggle('active', !atEnd); chevL.classList.remove('active');
+        }
+      });
+      deck.addEventListener('mouseleave', function () { chevL.classList.remove('active'); chevR.classList.remove('active'); });
+    }
+
+    // --- Keyboard ---------------------------------------------------------
+    document.addEventListener('keydown', function (e) {
+      if (dialogOpen) {
+        if (e.key === 'Escape') { e.preventDefault(); closeHelp(); }
+        return;
+      }
+      if (e.key === '?' || (e.key === '/' && e.shiftKey)) { e.preventDefault(); openHelp(); return; }
+      if (e.key === 'Escape') { hideTip(); return; }
+      var inQuiz = currentId() === 'quiz' && e.target.closest && e.target.closest('.quiz-answer');
+      if (inQuiz && (e.key === 'ArrowUp' || e.key === 'ArrowDown')) {
+        e.preventDefault();
+        var answers = Array.prototype.slice.call(document.querySelectorAll('#quiz-body .quiz-answer'));
+        var at = answers.indexOf(document.activeElement);
+        var d = e.key === 'ArrowDown' ? 1 : -1;
+        var nx = (at + d + answers.length) % answers.length;
+        answers[nx].focus();
+        return;
+      }
+      // Enter/Space on a heading advances.
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('card-title')) {
+        e.preventDefault(); forward(); return;
+      }
+      if (e.key === 'ArrowRight') { e.preventDefault(); forward(); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); backward(); }
+      else if (e.key === 'Home') { e.preventDefault(); showCard(0); }
+      else if (e.key === 'End') { e.preventDefault(); showCard(cards.length - 1); }
+    });
+
+    // Keep touch/mouse copy current if the input type changes.
+    var mq = window.matchMedia('(hover: hover) and (pointer: fine)');
+    (mq.addEventListener ? mq.addEventListener.bind(mq, 'change') : mq.addListener.bind(mq))(function () {
+      location.reload();
+    });
+
+    // --- Share buttons ----------------------------------------------------
+    var shareBtn = document.getElementById('share-btn');
+    var canShareFiles = false;
+    try {
+      canShareFiles = !!(navigator.canShare && navigator.canShare({
+        files: [new File([new Blob(['x'], { type: 'image/png' })], 'cpsc100-wrapped.png', { type: 'image/png' })]
+      }));
+    } catch (err) { canShareFiles = false; }
+    if (canShareFiles) {
+      shareBtn.hidden = false;
+      shareBtn.addEventListener('click', function () {
+        if (!shareBlob) return;
+        var file = new File([shareBlob], 'cpsc100-wrapped.png', { type: 'image/png' });
+        navigator.share({ files: [file], title: 'My CPSC 100 Wrapped' }).catch(function () {});
+      });
+    }
+    document.getElementById('save-btn').addEventListener('click', function () {
+      if (!shareBlob) return;
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(shareBlob);
+      a.download = 'cpsc100-wrapped.png';
+      document.body.appendChild(a); a.click(); a.remove();
+    });
+
+    // --- Device-specific cover copy --------------------------------------
+    document.getElementById('cover-howto').textContent = hasMouse
+      ? 'About 5 minutes. Click the right side or press the right arrow key to keep going. Press ? for help.'
+      : 'About 5 minutes. Tap the right side of the screen to keep going, or tap ? for help.';
+
+    // --- Boot -------------------------------------------------------------
+    rebuildVisible();
+    buildProgress();
+    showCard(0, { focus: false });
+    drawShare();
+  })();
+  </script>
+</body>
+</html>

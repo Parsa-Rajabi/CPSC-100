@@ -22,7 +22,7 @@ test('the course site still opens on the syllabus, with the demo link after Sche
   await expect(page.locator('.markdown-section h1').first()).toHaveText('CPSC 100 - Course Syllabus');
   // docsify wraps the top-level sidebar links in <p> (the list has blank lines between groups)
   const items = await page.locator('.sidebar-nav > ul > li > p > a, .sidebar-nav > ul > li > a').allTextContents();
-  expect(items.slice(0, 4)).toEqual(['Syllabus', 'Schedule', 'Card Demos', 'AI Policy']);
+  expect(items.slice(0, 5)).toEqual(['Syllabus', 'Schedule', 'Card Demos', 'CPSC 100 Wrapped', 'AI Policy']);
   const link = page.locator('.sidebar-nav a', { hasText: 'Card Demos' });
   await expect(link).toHaveAttribute('href', 'demos/cards.html'); // not rewritten to #/...
   await expect(link).toHaveAttribute('target', '_self');
