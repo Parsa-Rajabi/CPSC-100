@@ -7,7 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
-| Dec 1 | Added each group's 15-minute slot for every session. Wait outside the room until the teaching team invites you in, and for a lab-time session arrive at the start of the hour. |
+| Dec 1 | Added each group's 15-minute slot for every session. In a lab-time session, check in at the start of the hour and wait outside until your time; in an office hours session, come at your time. |
 | Nov 30 | Moved the Wed Dec 2 5:00-6:00pm and Thu Dec 3 1:00-2:00pm sessions to ICCS 204. |
 | Nov 28 | Added the draft rubric. |
 | Nov 24 | Added the schedule, what to bring and the regrade rule. |
@@ -60,13 +60,16 @@ work.
 
 Find your group and its time in the schedule below. Each group presents in a 15-minute slot.
 
-In a lab-time session, arrive at the start of the hour, even if your slot is later. We see the three
-groups in the order shown, and timing can shift, so be ready to present from the start.
+> [!WARNING]
+> In a lab-time session, all the groups listed for that hour check in at the start of the hour, then
+> wait outside the room. We call each group in at its listed time, so do not come only for your own
+> slot.
 
-In an office hours session, come at the time shown next to your group.
+> [!TIP]
+> In an office hours session, come to the room at your listed time. Wait outside until we call you
+> in.
 
-Wait outside the room until the teaching team invites you in. Your session is confirmed even if your
-TA has not contacted you.
+Your session is confirmed even if your TA has not contacted you.
 
 Each group has 15 minutes:
 
