@@ -55,8 +55,10 @@ jobs:
           fi
           gh api "repos/$GITHUB_REPOSITORY/compare/$BASE...$HEAD" > compare.json
           # A sidebar file with no patch (too large to show) counts as a card change.
+          # The Wrapped page and its tests have their own workflow, so leave them out here.
           cards=$(jq 'any(.files[];
-            (.filename | startswith("docs/demos/") or startswith("tests/"))
+            (((.filename | startswith("docs/demos/")) and (.filename | startswith("docs/demos/wrapped") | not))
+             or ((.filename | startswith("tests/")) and (.filename | test("wrapped") | not)))
             or .filename == ".github/workflows/card-demos.yml"
             or (.filename == "docs/_sidebar.md"
                 and ((.patch // "demos/cards.html") | contains("demos/cards.html"))))' compare.json)
@@ -98,7 +100,7 @@ jobs:
         run: npm run test:unit
 
       - name: Browser tests
-        run: npx playwright test --project=${{ matrix.browser }}
+        run: npx playwright test --grep-invert "@wrapped" --project=${{ matrix.browser }}
         env:
           CI: 'true'
 

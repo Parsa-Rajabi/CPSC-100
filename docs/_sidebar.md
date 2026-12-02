@@ -1,6 +1,7 @@
 - [Syllabus](/)
 - [Schedule](schedule.md)
 - [Card Demos](demos/cards.html ':ignore :target=_self')
+- [CPSC 100 Wrapped](demos/wrapped.html ':ignore :target=_self')
 - [AI Policy](ai-policy.md)
 
 - **Assessment**
