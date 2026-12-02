@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 2C Viva Voce — TA notes copy</title>
+  <meta name="description" content="Internal TA copy of the Project 2C viva voce rubric, with a notes box under each criterion.">
+  <!--
+    Internal TA copy of the Project 2C viva voce rubric: the same rubric with a blank Notes box under
+    each criterion, for printing double-sided (4 pages = 2 sheets) and writing on during the viva. Not
+    shared with students and not linked from the site. The student rubric is rubrics/project-2c-rubric.html.
+    To change it: edit the Markdown in the rubric-source block below, open this file in a browser, choose
+    Print or save as PDF (Letter, headers and footers off, background graphics on), and replace
+    rubrics/project-2c-rubric-ta-notes.pdf.
+  -->
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = window.localStorage.getItem('cpsc100.theme'); } catch (e) { theme = null; }
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.style.colorScheme = theme;
+    })();
+  </script>
+  <style>
+    /* The desk around the sheet follows the site theme. The sheet itself is always paper. */
+    :root {
+      --desk: #e3e7ed;
+      --desk-ink: #1c2333;
+      --ink: #1a2232;
+      --muted: #4b5565;
+      --faint: #677081;
+      --line: #dde2ea;
+      --navy: #092042;
+      --gold: #E0AB3A;
+      --gutter: 28px;
+    }
+
+    :root[data-theme="dark"] {
+      --desk: #12161d;
+      --desk-ink: #e6e9ef;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+    body {
+      margin: 0;
+      background: var(--desk);
+      color: var(--desk-ink);
+      font-family: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .bar {
+      max-width: 8.5in;
+      margin: 0 auto;
+      padding: 16px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .bar a { color: inherit; }
+    .bar button {
+      font: inherit;
+      font-weight: 600;
+      background: var(--navy);
+      color: #fff;
+      border: 0;
+      border-radius: 6px;
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+    :root[data-theme="dark"] .bar button { background: var(--gold); color: var(--navy); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+    .paper {
+      background: #fff;
+      color: var(--ink);
+      max-width: 8.5in;
+      margin: 0 auto 40px;
+      padding: 0.55in 0.6in 0.45in;
+      border-radius: 2px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 10px 28px rgba(0, 0, 0, 0.10);
+    }
+
+    /* Header: the title and the blanks to fill in */
+    /* The top of the sheet sits on one 2-column grid: same columns, same gutter, edges lined up. */
+    .sheet-head, .summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--gutter); }
+    .sheet-head { row-gap: 12px; align-items: end; border-bottom: 3px solid var(--navy); padding-bottom: 10px; margin-bottom: 14px; }
+    h1 { margin: 0; font-size: 1.75rem; line-height: 1.15; font-weight: 700; color: var(--navy); }
+    .fields { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 10px; align-items: end; font-size: 0.92rem; color: var(--muted); }
+    .fields .value { display: flex; align-items: flex-end; gap: 6px; }
+    .fields .line { flex: 1; border-bottom: 1px solid var(--ink); height: 1.2em; }
+
+    /* Criteria and score bands, side by side, with matching headings and tables */
+    .summary { align-items: stretch; margin: 0 0 16px; }
+    .col { display: flex; flex-direction: column; min-width: 0; }
+    .col table.weights { flex: 1 1 auto; }
+    .summary h3 { margin: 0 0 4px; font-size: 1rem; font-weight: 700; color: var(--navy); }
+    table.weights, table.band { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    table.weights th, table.band th { text-align: left; font-size: 0.82rem; font-weight: 600; color: var(--faint); padding: 0 12px 3px 0; border-bottom: 1px solid var(--line); }
+    table.weights td, table.band td { padding: 3px 12px 3px 0; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+    table.weights .n { text-align: right; }
+    table.weights th:last-child, table.weights td:last-child, table.band th:last-child, table.band td:last-child { padding-right: 0; }
+    table.weights tfoot td { border-bottom: 0; border-top: 2px solid var(--navy); font-weight: 700; color: var(--navy); }
+    table.band td:first-child, table.band th:first-child { width: 8em; }
+    .note { margin-top: auto; border-left: 4px solid var(--navy); background: #eef2f8; border-radius: 0 4px 4px 0; padding: 10px 14px; }
+    .bands { margin-bottom: 14px; }
+    .note p { margin: 0; }
+    .note p + p { margin-top: 4px; }
+
+    /* One card per criterion */
+    .crit { border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px 10px; margin-bottom: 12px; break-inside: avoid; page-break-inside: avoid; }
+    .crit-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+    .num { flex: none; width: 1.7em; height: 1.7em; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 0.95rem; }
+    .crit h2 { margin: 0; flex: 1 1 auto; font-size: 1.15rem; font-weight: 700; color: var(--navy); }
+    .score-blank { display: inline-flex; align-items: flex-end; gap: 5px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .score-blank .line { width: 2.8em; border-bottom: 1px solid var(--ink); height: 1.1em; }
+    .eval { margin: 4px 0 8px; color: var(--muted); }
+
+    table.ded { width: 100%; border-collapse: collapse; }
+    table.ded th { text-align: left; font-size: 0.82rem; font-weight: 600; color: var(--faint); padding: 0 0 3px; border-bottom: 1px solid var(--line); }
+    table.ded td { padding: 5px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.ded tbody tr:last-child td { border-bottom: 0; }
+    table.ded .p { text-align: right; width: 4.4em; white-space: nowrap; }
+    table.ded td.item { position: relative; padding-left: 24px; padding-right: 12px; }
+    table.ded td.item::before { content: ""; position: absolute; left: 2px; top: 9px; width: 12px; height: 12px; border: 1.5px solid var(--ink); border-radius: 2px; }
+    .detail { color: var(--muted); }
+    .cond { display: block; font-size: 0.9em; font-style: italic; color: var(--faint); }
+
+    .chip {
+      display: inline-block;
+      min-width: 3.1em;
+      padding: 1px 7px;
+      border-radius: 999px;
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .steer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 4px; padding-top: 7px; border-top: 1px dashed var(--line); color: var(--muted); font-size: 0.92rem; }
+    .steer .label { margin-right: auto; }
+    .slot { display: inline-flex; align-items: center; gap: 5px; }
+    .box { display: inline-block; width: 12px; height: 12px; border: 1.5px solid var(--ink); border-radius: 2px; }
+
+    /* A blank box under each criterion for the TA to write what the group said */
+    .notes { margin-top: 8px; }
+    .notes-label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--faint); margin-bottom: 4px; }
+    .notes-box { border: 1px solid #c4ccd8; border-radius: 4px; min-height: 0.6in; }
+
+    /* Bands at the top, how marking works at the end */
+    .rules { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 18px 0 14px; font-size: 0.9rem; break-inside: avoid; page-break-inside: avoid; }
+    .rules h3 { margin: 0 0 4px; font-size: 1rem; font-weight: 700; color: var(--navy); }
+    .rules p { margin: 0 0 4px; }
+    .rules ul { margin: 0; padding-left: 18px; }
+    .rules li { margin-bottom: 2px; }
+
+
+    .error { background: #fbe4e4; color: #8a1c1c; padding: 12px 14px; border-radius: 6px; }
+
+    @media (max-width: 8.9in) {
+      .bar { padding: 12px 16px; }
+    }
+
+    @media (max-width: 640px) {
+      .paper { padding: 20px 16px; margin: 0 0 24px; border-radius: 0; }
+      .sheet-head, .summary { grid-template-columns: minmax(0, 1fr); }
+      .summary { row-gap: 16px; }
+      .rules { grid-template-columns: 1fr; gap: 14px; }
+    }
+
+    @page { size: letter; margin: 0.5in; }
+
+    @media print {
+      /* Always print on a white sheet, even if the screen is in dark mode. */
+      :root { color-scheme: light !important; }
+      html, body { background: #fff; }
+      body { font-size: 10.5pt; line-height: 1.4; }
+      .bar { display: none; }
+      .paper { max-width: none; margin: 0; padding: 0; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 18pt; }
+      .sheet-head { margin-bottom: 10px; }
+      .summary { margin-bottom: 10px; }
+      table.weights, table.band { font-size: 9.5pt; }
+      table.weights td, table.band td { padding: 1.5px 12px 1.5px 0; }
+      table.weights td:last-child, table.band td:last-child { padding-right: 0; }
+      .note { padding: 8px 12px; }
+      .crit { padding: 6px 10px 6px; margin-bottom: 8px; }
+      .crit h2 { font-size: 12pt; }
+      .eval { margin: 2px 0 5px; }
+      table.ded td { padding: 3.5px 0; }
+      table.ded td.item::before { top: 7px; }
+      .chip { font-size: 9pt; }
+      .steer { padding-top: 4px; font-size: 9.5pt; }
+      .crit.page-start { break-before: page; page-break-before: always; }
+      .notes { margin-top: 6px; }
+      .notes-label { font-size: 8.5pt; margin-bottom: 3px; }
+      .rules { margin: 12px 0 0; font-size: 9.5pt; }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="bar" aria-label="Sheet actions">
+    <span></span>
+    <button type="button" id="print">Print or save as PDF</button>
+  </nav>
+
+  <main class="paper">
+    <header class="sheet-head">
+      <h1 id="title">Project 2C: Viva Voce</h1>
+      <div class="fields" aria-hidden="true">
+        <span>Group</span><span class="value"><span class="line"></span></span>
+        <span>Date</span><span class="value"><span class="line"></span></span>
+        <span>Score</span><span class="value"><span class="line"></span><span id="max-blank">/ 90</span></span>
+      </div>
+    </header>
+
+    <div id="rubric"><p>Loading the rubric.</p></div>
+  </main>
+
+  <script type="text/markdown" id="rubric-source">
+# Project 2C: Viva Voce
+
+## Grading criteria
+
+The viva voce is scored out of 90 points, across 7 criteria:
+
+1. Ready and on time, 10 points. The group is ready when the TA says go, and the demo finishes
+   before 5:00.
+2. One connected demo, 10 points. Every member presents, in a clear order, without long gaps, and
+   the demo is clearly rehearsed.
+3. Design decisions, 15 points. The group explains why a feature was designed this way for the
+   user, what else was considered, and what changed from the sketch or design document.
+4. How it works, 15 points. A member who did not build a feature traces it from input to output,
+   and names the course concept at work.
+5. Testing and bugs, 10 points. The group explains how it decided what to test, 1 bug from finding
+   it to checking the fix, and what it would do differently.
+6. Working with Copilot, 15 points. The group shows that it judged Copilot's output: a changed
+   prompt, and a mistake Copilot made.
+7. Whole-group understanding, 15 points. Every member answers accurately, in their own words,
+   including about parts of the app they did not build.
+
+How each criterion is marked:
+
+- Each criterion starts at full points
+- For each possible item that applies, the points shown next to it are taken off
+- Some items have 2 levels, such as a reason that is missing or only partly there. Only 1 level is
+  taken off
+- A gap is taken off once, in 1 criterion
+- The TA may take off points for something the list does not cover, and names it in the feedback
+- A criterion cannot go below 0
+- The demo and the answers to questions count the same
+- No points are taken off for nervousness, accent, taking time to think, or technical problems
+  outside the group's control
+
+### Steering questions <!-- {docsify-ignore} -->
+
+A steering question asks again, more narrowly or with a hint, for part of a question that the first
+answer left out.
+
+- Each steering question costs 1 point from that criterion, up to 3 points per criterion
+- A steering question that still gets no answer costs nothing. The item is taken off instead
+- These cost nothing: a follow-up question listed under Details on the Project 2C page, a new question, a
+  question to another member, a request to repeat or rephrase a question, and time to think
+- About 2 minutes are spent on each of criteria 3 to 6. When the time is up, the TA moves on and
+  marks the criterion from what was said. Moving on is not a steering question
+
+## Grading scale
+
+Each criterion starts at full points. The table under each criterion lists possible items that lose
+points. It is not a complete list. The TA may also take off points for something the list does not
+cover, and names it in the feedback.
+
+### 1. Ready and on time (10 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Group not in the room, or app not on the screen, when the TA says go | 5 |
+| Demo stopped at 5:00 | 5 |
+
+### 2. One connected demo (10 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| A member in the room does not present | 3 |
+| No clear order: the demo jumps back and forth | 1.5 |
+| Gaps longer than 10 seconds | 1.5 |
+| No sign of rehearsal: unclear who speaks next, or speakers do not pick up from each other | 4 |
+
+### 3. Design decisions (15 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Reason is general ("it is easier to use") or handed off ("Copilot suggested it") | 5 |
+| Alternative named without saying why it was rejected | 2.5 |
+| No alternative named | 5 |
+| Change from the sketch or design document named without a reason | 2.5 |
+| No change from the sketch or design document named | 5 |
+
+### 4. How it works (15 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Concept explained correctly, but not shown in the app | 2.5 |
+| Concept explained incorrectly | 5 |
+| 1 step between input and output missing or wrong | 2.5 |
+| No explanation of what the app does with the input | 5 |
+| Input or output unclear | 2.5 |
+| Input and output both unclear | 5 |
+
+### 5. Testing and bugs (10 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Testing described only in general terms ("everything was tested") | 2.5 |
+| Bug described without how it was found or fixed | 1.5 |
+| Neither a bug nor the test most likely to find one is described | 2.5 |
+| No check that the fix worked. Not counted if no bug is described | 2.5 |
+| Nothing named to do differently next time | 2.5 |
+
+### 6. Working with Copilot (15 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| Changed prompt shown without a reason | 2.5 |
+| No changed prompt, and no account of how the first answer was judged | 5 |
+| No improvement named after the change. Not counted if no changed prompt is shown | 5 |
+| Copilot mistake named without saying how it was noticed | 2.5 |
+| No Copilot mistake named, and no account of how its code was checked | 5 |
+
+### 7. Whole-group understanding (15 points) <!-- {docsify-ignore} -->
+
+| Possible items | Points |
+| :-------------------------- | :----: |
+| 1 member cannot answer about a part they did not build | 2.5 |
+| 2 or more members cannot answer about a part they did not build | 5 |
+| 1 member reads a full answer from a script, notes or slides | 2.5 |
+| 2 or more members read full answers | 5 |
+| Fewer than half the members carry the session | 5 |
+
+### Score bands <!-- {docsify-ignore} -->
+
+The viva voce score out of 90 falls in 1 of the 4 bands described in
+[How this is graded](project-2.md#how-this-is-graded):
+
+| Viva voce score | Band |
+| :-------------- | :--- |
+| 81 to 90 | Exceeds Expectations (A+) |
+| 72 to 80.5 | Meets Expectations (A-, A) |
+| 61.5 to 71.5 | Approaches Expectations (B- to B+) |
+| 61 or less | Not Within Expectations (C+ and below) |
+</script>
+
+  <script>
+    (function () {
+      // Steering questions apply to the question criteria, 3 onward.
+      var STEER_COST = 1;
+      var STEER_CAP = 3;
+      var FIRST_QA = 3;
+
+      // Note-box height per criterion, in inches, tuned so each printed Letter page fills to the
+      // bottom edge. Criteria 3, 5 and 7 start a fresh printed page (see .page-start).
+      var NOTE_H = { 1: 0.9, 2: 0.9, 3: 1.71, 4: 1.71, 5: 1.7, 6: 1.7, 7: 4.02 };
+      var PAGE_START = { 3: true, 5: true, 7: true };
+
+      function el(tag, cls, text) {
+        var node = document.createElement(tag);
+        if (cls) node.className = cls;
+        if (text !== undefined) node.textContent = text;
+        return node;
+      }
+
+      // Strip comments and links but keep every word as written on the page.
+      function clean(s) {
+        return s.replace(/<!--.*?-->/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim();
+      }
+
+      function fmt(x) { return String(Math.round(x * 100) / 100); }
+
+      function section(lines, name) {
+        var start = -1;
+        for (var i = 0; i < lines.length; i++) { if (lines[i].trim() === '## ' + name) { start = i; break; } }
+        if (start < 0) return [];
+        var end = lines.length;
+        for (var j = start + 1; j < lines.length; j++) { if (/^## /.test(lines[j])) { end = j; break; } }
+        return lines.slice(start + 1, end);
+      }
+
+      // A small Markdown reader: headings, paragraphs, lists and tables, enough for this page.
+      function blocks(lines) {
+        var out = [];
+        var cur = null;
+        lines.forEach(function (raw) {
+          var line = raw.replace(/\s+$/, '');
+          var m;
+          if (!line.trim()) { cur = null; return; }
+          if (/^(<|>|---)/.test(line.trim())) { cur = null; return; }
+          if ((m = line.match(/^#{2,4}\s+(.*)$/))) { out.push({ type: 'h', text: clean(m[1]) }); cur = null; return; }
+          if (/^\|/.test(line.trim())) {
+            var cells = line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(function (c) { return c.trim(); });
+            if (!cur || cur.type !== 'table') { cur = { type: 'table', head: null, rows: [] }; out.push(cur); }
+            if (cells.every(function (c) { return /^:?-+:?$/.test(c); })) return;
+            if (!cur.head) cur.head = cells.map(clean); else cur.rows.push(cells.map(clean));
+            return;
+          }
+          if ((m = line.match(/^- (.*)$/))) {
+            if (!cur || cur.type !== 'ul') { cur = { type: 'ul', items: [] }; out.push(cur); }
+            cur.items.push(m[1]);
+            return;
+          }
+          if ((m = line.match(/^(\d+)\.\s+(.*)$/))) {
+            if (!cur || cur.type !== 'ol') { cur = { type: 'ol', items: [] }; out.push(cur); }
+            cur.items.push(m[2]);
+            return;
+          }
+          if (cur && (cur.type === 'ul' || cur.type === 'ol') && /^\s+\S/.test(line)) {
+            cur.items[cur.items.length - 1] += ' ' + line.trim();
+            return;
+          }
+          if (cur && cur.type === 'p') { cur.text += ' ' + line.trim(); return; }
+          cur = { type: 'p', text: line.trim() };
+          out.push(cur);
+        });
+        out.forEach(function (b) {
+          if (b.text !== undefined) b.text = clean(b.text);
+          if (b.items) b.items = b.items.map(clean);
+        });
+        return out;
+      }
+
+      function after(list, i, type) {
+        for (var k = i + 1; k < list.length && list[k].type !== 'h'; k++) { if (list[k].type === type) return list[k]; }
+        return null;
+      }
+
+      function parse(md) {
+        var lines = md.split(/\r?\n/);
+        var data = { title: null, intro: null, note: [], criteria: [], marking: null, steering: null, bands: null };
+
+        lines.some(function (l) { var m = l.match(/^# (.+)$/); if (m) { data.title = clean(m[1]); return true; } return false; });
+
+        var gc = blocks(section(lines, 'Grading criteria'));
+        var evals = {};
+        gc.forEach(function (b, i) {
+          if (b.type === 'p' && !data.intro) data.intro = b.text;
+          if (b.type === 'ol') {
+            b.items.forEach(function (t, k) { evals[k + 1] = t.replace(/^[^.]*?,\s*[\d.]+\s+points\.\s*/, ''); });
+          }
+          // The marking rules: the paragraph right after the criteria list that introduces a list.
+          if (b.type === 'p' && i > 0 && gc[i - 1].type === 'ol' && /:$/.test(b.text)) {
+            var ul = after(gc, i, 'ul');
+            data.marking = { title: b.text.replace(/:$/, ''), items: ul ? ul.items : [] };
+          }
+          if (b.type === 'h' && /^Steering questions$/.test(b.text)) {
+            var paras = [];
+            for (var k = i + 1; k < gc.length && gc[k].type === 'p'; k++) paras.push(gc[k].text);
+            var list = after(gc, i, 'ul');
+            data.steering = { title: b.text, paras: paras, items: list ? list.items : [] };
+          }
+        });
+
+        var gs = blocks(section(lines, 'Grading scale'));
+        var current = null;
+        var inBands = false;
+        var beforeFirst = true;
+        gs.forEach(function (b) {
+          // Paragraphs above the first criterion, except the one that points to this sheet.
+          if (beforeFirst && b.type === 'p' && !/practice sheet/i.test(b.text)) data.note.push(b.text);
+          if (b.type === 'h') {
+            beforeFirst = false;
+            var h = b.text.match(/^(\d+)\.\s+(.+?)\s+\(([\d.]+)\s+points\)$/);
+            if (h) {
+              current = { n: +h[1], title: h[2], pts: +h[3], head: null, items: [], evaluation: evals[+h[1]] || '' };
+              data.criteria.push(current);
+              inBands = false;
+            } else {
+              current = null;
+              inBands = /band/i.test(b.text);
+              if (inBands) data.bands = { title: b.text, intro: '', head: null, rows: [] };
+            }
+            return;
+          }
+          if (current && b.type === 'table') {
+            current.head = b.head;
+            b.rows.forEach(function (r) { var v = parseFloat(r[1]); if (!isNaN(v)) current.items.push({ text: r[0], pts: v }); });
+          } else if (inBands && b.type === 'p') {
+            data.bands.intro = b.text;
+          } else if (inBands && b.type === 'table') {
+            data.bands.head = b.head;
+            data.bands.rows = b.rows;
+          }
+        });
+        return data;
+      }
+
+      // Colour follows the size of the deduction: pale amber for small, deep red for large.
+      // The number is always printed too, so the colour is never the only cue.
+      function chip(v) {
+        var t = Math.max(0, Math.min(1, (v - 1) / 4));
+        var h = 46 - 41 * t;
+        var s = 92 - 22 * t;
+        var l = 87 - 45 * t;
+        var node = el('span', 'chip', '−' + fmt(v));
+        node.style.background = 'hsl(' + h.toFixed(1) + ', ' + s.toFixed(1) + '%, ' + l.toFixed(1) + '%)';
+        node.style.color = l > 52 ? '#2a0e00' : '#ffffff';
+        return node;
+      }
+
+      // Show the condition first and the example after it, without changing any words.
+      function itemCell(text) {
+        var td = el('td', 'item');
+        var cond = '';
+        var c = text.match(/^(.*?\.)\s+(Not counted if .*)$/);
+        if (c) { text = c[1]; cond = c[2]; }
+        var d = text.match(/^(.*?)(:\s.*|,\s(?:for example|such as)\s.*)$/);
+        if (d) {
+          td.appendChild(document.createTextNode(d[1]));
+          td.appendChild(el('span', 'detail', d[2]));
+        } else {
+          td.appendChild(document.createTextNode(text));
+        }
+        if (cond) {
+          td.appendChild(document.createTextNode(' '));
+          td.appendChild(el('span', 'cond', cond));
+        }
+        return td;
+      }
+
+      function renderList(container, items) {
+        var ul = el('ul');
+        items.forEach(function (t) { ul.appendChild(el('li', null, t)); });
+        container.appendChild(ul);
+      }
+
+      function render(data) {
+        var root = document.getElementById('rubric');
+        root.textContent = '';
+        var max = data.criteria.reduce(function (sum, c) { return sum + c.pts; }, 0);
+
+        if (data.title) document.getElementById('title').textContent = data.title;
+        document.getElementById('max-blank').textContent = '/ ' + fmt(max);
+
+        // Criteria on the left, score bands on the right, lined up under the title and the blanks.
+        var summary = el('div', 'summary');
+        var left = el('div', 'col');
+        var right = el('div', 'col');
+        summary.appendChild(left);
+        summary.appendChild(right);
+        root.appendChild(summary);
+        left.appendChild(el('h3', null, 'Criteria'));
+        // Points for each criterion, with a total row.
+        function weightRow(parent, cells, tag) {
+          var tr = el('tr');
+          cells.forEach(function (t, i) {
+            var cell = el(tag, i ? 'n' : null, t);
+            if (tag === 'th') cell.scope = 'col';
+            tr.appendChild(cell);
+          });
+          parent.appendChild(tr);
+        }
+        var weights = el('table', 'weights');
+        var wHead = el('thead');
+        weightRow(wHead, ['Criterion', 'Points'], 'th');
+        var wBody = el('tbody');
+        data.criteria.forEach(function (c) { weightRow(wBody, [c.n + '. ' + c.title, fmt(c.pts)], 'td'); });
+        var wFoot = el('tfoot');
+        weightRow(wFoot, ['Total', fmt(max)], 'td');
+        weights.appendChild(wHead);
+        weights.appendChild(wBody);
+        weights.appendChild(wFoot);
+        left.appendChild(weights);
+
+        // The tables list possible items, not every deduction. Shown under the bands, before the first criterion.
+        var note = null;
+        if (data.note.length) {
+          note = el('div', 'note');
+          data.note.forEach(function (p) { note.appendChild(el('p', null, p)); });
+        }
+
+        data.criteria.forEach(function (c) {
+          var card = el('section', 'crit');
+          if (PAGE_START[c.n]) card.className = 'crit page-start';
+          card.setAttribute('aria-labelledby', 'crit-' + c.n);
+
+          var head = el('div', 'crit-head');
+          head.appendChild(el('span', 'num', String(c.n)));
+          var h2 = el('h2', null, c.title);
+          h2.id = 'crit-' + c.n;
+          head.appendChild(h2);
+          // One place for the points: a blank to fill in, out of the criterion's total.
+          var blank = el('span', 'score-blank');
+          blank.setAttribute('aria-label', fmt(c.pts) + ' points');
+          blank.appendChild(el('span', 'line'));
+          blank.appendChild(document.createTextNode('/ ' + fmt(c.pts)));
+          head.appendChild(blank);
+          card.appendChild(head);
+
+          if (c.evaluation) card.appendChild(el('p', 'eval', c.evaluation));
+
+          var table = el('table', 'ded');
+          var thead = el('thead');
+          var hr = el('tr');
+          var head0 = el('th', null, (c.head && c.head[0]) || '');
+          head0.scope = 'col';
+          var head1 = el('th', 'p', (c.head && c.head[1]) || '');
+          head1.scope = 'col';
+          hr.appendChild(head0);
+          hr.appendChild(head1);
+          thead.appendChild(hr);
+          table.appendChild(thead);
+          var tbody = el('tbody');
+          c.items.forEach(function (it) {
+            var tr = el('tr');
+            tr.appendChild(itemCell(it.text));
+            var td = el('td', 'p');
+            td.appendChild(chip(it.pts));
+            tr.appendChild(td);
+            tbody.appendChild(tr);
+          });
+          table.appendChild(tbody);
+          card.appendChild(table);
+
+          if (c.n >= FIRST_QA && data.steering) {
+            var steer = el('div', 'steer');
+            steer.appendChild(el('span', 'label', data.steering.title));
+            for (var i = 0; i < STEER_CAP; i++) {
+              var slot = el('span', 'slot');
+              var box = el('span', 'box');
+              box.setAttribute('aria-hidden', 'true');
+              slot.appendChild(box);
+              slot.appendChild(chip(STEER_COST));
+              steer.appendChild(slot);
+            }
+            card.appendChild(steer);
+          }
+
+          // A blank box for the TA to note what the group said, to refer to when marking.
+          var notes = el('div', 'notes');
+          notes.appendChild(el('span', 'notes-label', 'Notes'));
+          var nb = el('div', 'notes-box');
+          if (NOTE_H[c.n]) nb.style.minHeight = NOTE_H[c.n] + 'in';
+          notes.appendChild(nb);
+          card.appendChild(notes);
+
+          root.appendChild(card);
+        });
+
+        if (data.marking || data.steering) {
+          var rules = el('div', 'rules');
+          if (data.marking) {
+            var a = el('section');
+            a.appendChild(el('h3', null, data.marking.title));
+            renderList(a, data.marking.items);
+            rules.appendChild(a);
+          }
+          if (data.steering) {
+            var b = el('section');
+            b.appendChild(el('h3', null, data.steering.title));
+            data.steering.paras.forEach(function (p) { b.appendChild(el('p', null, p)); });
+            renderList(b, data.steering.items);
+            rules.appendChild(b);
+          }
+          root.appendChild(rules);
+        }
+
+        if (data.bands && data.bands.rows.length) {
+          var bands = el('section', 'bands');
+          bands.appendChild(el('h3', null, data.bands.title));
+          var bt = el('table', 'band');
+          var bh = el('tr');
+          (data.bands.head || []).forEach(function (t) { var th = el('th', null, t); th.scope = 'col'; bh.appendChild(th); });
+          var bthead = el('thead');
+          bthead.appendChild(bh);
+          bt.appendChild(bthead);
+          var bb = el('tbody');
+          data.bands.rows.forEach(function (r) {
+            var tr = el('tr');
+            r.forEach(function (t) { tr.appendChild(el('td', null, t)); });
+            bb.appendChild(tr);
+          });
+          bt.appendChild(bb);
+          bands.appendChild(bt);
+          right.appendChild(bands);
+        }
+        if (note) right.appendChild(note);
+
+      }
+
+      document.getElementById('print').addEventListener('click', function () { window.print(); });
+
+      try {
+        var data = parse(document.getElementById('rubric-source').textContent);
+        if (!data.criteria.length) throw new Error('no criteria');
+        render(data);
+      } catch (e) {
+        var root = document.getElementById('rubric');
+        root.textContent = '';
+        root.appendChild(el('p', 'error', 'The rubric could not be read. Check the Markdown in the rubric-source block.'));
+      }
+    })();
+  </script>
+</body>
+
+</html>
