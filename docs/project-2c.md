@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 1 | Added each group's 15-minute slot for every session. In a lab-time session, check in at the start of the hour and wait outside until your time; in an office hours session, come at your time. |
 | Nov 30 | Moved the Wed Dec 2 5:00-6:00pm and Thu Dec 3 1:00-2:00pm sessions to ICCS 204. |
 | Nov 28 | Added the draft rubric. |
 | Nov 24 | Added the schedule, what to bring and the regrade rule. |
@@ -57,25 +58,34 @@ work.
 
 ### Your session <!-- {docsify-ignore} -->
 
-Find your group in the schedule below. If your group is listed in your regular lab time, your
-session is confirmed, even if your TA has not contacted you. You do not need to do anything. The
-groups in the three office hours sessions have already confirmed their times with their TA.
+Find your group and its time in the schedule below. Each group presents in a 15-minute slot.
+
+> [!WARNING]
+> In a lab-time session, all the groups listed for that hour check in at the start of the hour, then
+> wait outside the room. We call each group in at its listed time, so do not come only for your own
+> slot.
+
+> [!TIP]
+> In an office hours session, come to the room at your listed time. Wait outside until we call you
+> in.
+
+Your session is confirmed even if your TA has not contacted you.
 
 Each group has 15 minutes:
 
 - A 5-minute demo. Every member presents a part of it, and we stop the demo at 5:00
 - 10 minutes of questions from members of the teaching team
 
-| Day | Time | Session | Groups | Room |
-| :-- | :--- | :------ | :----- | :--- |
-| Wed Dec 2 | 10:00-11:00am | Lab time | A1, A2, A3 | ICCS X050 |
-| Wed Dec 2 | 11:00am-12:00pm | Lab time | B1, B3, B5 | ICCS X050 |
-| Wed Dec 2 | 12:00-1:00pm | Lab time | C1, C2, C4 | ICCS X050 |
-| Wed Dec 2 | 3:00-4:00pm | Office hours | C5, D4, D5 | [SWING 110](drop-in-hours.md#swing-110) |
-| Wed Dec 2 | 4:00-5:00pm | Lab time | D1, D2, D3 | ICCS X351 |
-| Wed Dec 2 | 5:00-6:00pm | Office hours | B2, B6, C6 | [ICCS 204](https://maps.ubc.ca/?code=ICCS) |
-| Thu Dec 3 | 1:00-2:00pm | Office hours | B4, C3, E3 | [ICCS 204](https://maps.ubc.ca/?code=ICCS) |
-| Thu Dec 3 | 2:00-3:00pm | Lab time | E1, E2, E4 | ICCS X050 |
+| Day | Time | Session | Groups and times | Room |
+| :-- | :--- | :------ | :--------------- | :--- |
+| Wed Dec 2 | 10:00-11:00am | Lab time | A1 10:00am<br>A2 10:15am<br>A3 10:30am | ICCS X050 |
+| Wed Dec 2 | 11:00am-12:00pm | Lab time | B1 11:00am<br>B3 11:15am<br>B5 11:30am | ICCS X050 |
+| Wed Dec 2 | 12:00-1:00pm | Lab time | C1 12:00pm<br>C2 12:15pm<br>C4 12:30pm | ICCS X050 |
+| Wed Dec 2 | 3:00-4:00pm | Office hours | D4 3:00pm<br>D5 3:15pm<br>C5 3:30pm | [SWING 110](drop-in-hours.md#swing-110) |
+| Wed Dec 2 | 4:00-5:00pm | Lab time | D1 4:00pm<br>D2 4:15pm<br>D3 4:30pm | ICCS X351 |
+| Wed Dec 2 | 5:00-6:00pm | Office hours | B2 5:25pm<br>C6 5:40pm<br>B6 6:00pm | [ICCS 204](https://maps.ubc.ca/?code=ICCS) |
+| Thu Dec 3 | 1:00-2:00pm | Office hours | C3 1:00pm<br>B4 1:15pm<br>E3 1:30pm | [ICCS 204](https://maps.ubc.ca/?code=ICCS) |
+| Thu Dec 3 | 2:00-3:00pm | Lab time | E1 2:00pm<br>E2 2:15pm<br>E4 2:30pm | ICCS X050 |
 
 You may bring notes, cue cards or slide notes. Slides are not required.
 
