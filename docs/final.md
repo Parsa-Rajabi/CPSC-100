@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 7 | Added the exam duration and the learning goals for Week 12 Lecture C and Week 13. |
 | Nov 25 | Added the learning goals for the whole course. |
 | Nov 24 | Added LockDown Browser setup steps and a required practice session. |
 | Nov 23 | Added the room and LockDown Browser details. |
@@ -22,6 +23,7 @@
 | :--- | :------ |
 | Date | Sat Dec 19, 2026 |
 | Time | 8:30am |
+| Duration | 120 minutes (2 hours) |
 | Room | [PHRM 1101](https://learningspaces.ubc.ca/classrooms/phrm-1101/), Pharmaceutical Sciences Building |
 | Format | In person, on PrairieLearn in LockDown Browser |
 | Weight | 20% of your course grade |
@@ -597,5 +599,29 @@ Take-home video:
 - Use AI feedback to improve your own explanation.
 - Check AI explanations against course materials.
 - Apply the course AI policy to your own learning.
+
+#### Lecture C
+
+- Summarize the main ideas of the AI unit.
+- Predict one way AI could change your future field.
+- Identify one positive change and one danger AI could bring.
+- Set one personal goal for how you will use AI.
+
+### Week 13 <!-- {docsify-ignore} -->
+
+#### Lecture B
+
+- Trace one everyday piece of data through Digital Birth, Adolescence and Adulthood.
+- Connect course topics to the six computational thinking skills.
+- Apply the three questions and the six skills to an unfamiliar system.
+- Describe one way you will use computational thinking in your program or career.
+
+#### Lecture C
+
+- Define data governance in your own words.
+- Describe what a local AI model needs to run.
+- Compare cloud AI tools and local models for privacy.
+- Explain what Open WebUI lets people control.
+- Justify choosing a local model or cloud AI for a task.
 
 </div>
