@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 9 | Added the learning goals for Week 11 Lecture A. |
 | Dec 7 | Added the exam duration and the learning goals for Week 12 Lecture C and Week 13. |
 | Nov 25 | Added the learning goals for the whole course. |
 | Nov 24 | Added LockDown Browser setup steps and a required practice session. |
@@ -571,6 +572,16 @@ Take-home video:
 - Explain why some systems learn their rules from data.
 
 ### Week 11 <!-- {docsify-ignore} -->
+
+#### Lecture A (AI: Inside the Machine)
+
+- Describe the conditions that made modern AI possible: large-scale data, computing power and
+  pattern-finding techniques.
+- Explain how a neural network processes information through layers.
+- Explain how backpropagation adjusts a model's weights based on its error.
+- Describe how attention makes a transformer different from earlier neural networks.
+- Distinguish generative AI, which produces new content, from AI that classifies or predicts.
+- Explain how a language model generates text one word at a time.
 
 #### Lecture B
 
