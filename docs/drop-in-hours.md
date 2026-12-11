@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 11 | Added final exam office hours. Removed Week 4-14 schedule.|
 | Oct 5 | Parsa S.'s Tuesday 1:30-2:30pm hours are cancelled for Tue Oct 6 only. |
 | Sep 24 | Reworded for readability. Fixed a room number (X241). |
 
@@ -17,35 +18,26 @@ Drop-in hours are extra time with the teaching team outside of lecture and lab. 
 > [!TIP]
 > Not sure whether your reason is good enough? It is. See [what drop-in hours are for](communication.md#drop-in-hours) for what students actually use them for.
 
-## Week 4 - 14 (Sept 28 - Dec 11)
+## Final Exam Office Hours (Dec 11 - 18)
 
 | Day | Time | Where | Who |
 | :-- | :--- | :---- | :-- |
-| Mon | 3:00-4:00pm | [SWING 110](#swing-110) | Sally, <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> |
-| Tue| 1:30-2:30pm | [ICICS X241](#icics-x241-and-x341) | <span class="who">Parsa S. <span class="role role-ta">TA</span></span> |
-| Tue| 3:00-3:30pm | [ICICS X241](#icics-x241-and-x341) | Jessica |
-| Wed | 3:00-4:00pm | [SWING 110](#swing-110) | Jessica, <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> |
-| Wed | 5:00-6:00pm | [ICICS X241](#icics-x241-and-x341) | Kate |
-| Thu | 1:00-2:00pm | [ICICS X241](#icics-x241-and-x341) | Tarvin |
-| Fri | 10:30-11:00am | [ICICS X341](#icics-x241-and-x341) | Sally |
-| Fri| 3:00-4:00pm | [SWING 110](#swing-110) | Tarvin, <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> until 3:20pm |
+| Fri, Dec 11 | 3:00-4:00pm | [ICICS 255](#where-to-go) | <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> |
+| Mon, Dec 14| 3:00-4:00pm | Zoom | Sally |
+| Tue, Dec 15| 2:00-3:00pm | [ICICS 255](#where-to-go) | <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> |
+| Wed, Dec 16 | 12:00-1:00pm | Zoom | Tarvin |
+| Fri, Dec 18 | 1:00-2:00pm | Zoom | Jessica, Kate |
 
 > [!NOTE]
 > Two people in this course are called Parsa, so those two names are flagged above. Parsa R. <span class="role role-instructor">Instructor</span> is Parsa Rajabi, your instructor. Parsa S. <span class="role role-ta">TA</span> is Parsa Seyfourian, one of your five TAs. Everyone else listed is a TA. Full names and who leads which lab are on the [Teaching Team](teaching-team.md) page.
 
 ## Where to Go
 
-### SWING 110
+### ICICS 255
 
-West Mall Swing Space Building, the same building as your Monday, Wednesday and Friday lecture, but not the same room. Lecture is in SWNG 222 upstairs. SWING 110 is on the first floor.
+ICICS 255 is Parsa R.'s office, located on the second floor of the main ICICS wing (not the X wing).
 
-[SWNG on the UBC map](https://maps.ubc.ca/?code=SWNG)
-
-### ICICS X241 and X341
-
-ICICS X241 and X341 are project rooms in the ICICS/CS building, located on the second and third floor of the ICICS X wing, respectively.
-
-[ICCS on the UBC map](https://maps.ubc.ca/?code=ICCS) · [X wing floor plan (PDF)](https://www.cs.ubc.ca/sites/default/files/pages/level1.pdf)
+[ICCS on the UBC map](https://maps.ubc.ca/?code=ICCS) · [Floor 2 West Wing floor plan (PDF)](https://www.cs.ubc.ca/sites/default/files/pages/2010/level3.pdf)
 
 > [!TIP]
 > The Demco Learning Centre/DLC (X150) is open to you as a study space even when nobody is holding hours there. It is a good place to work on a lab or the project with your group.
