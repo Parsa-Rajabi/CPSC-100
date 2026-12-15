@@ -7,7 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
-| Dec 11 | Added final exam office hours. Removed Week 4-14 schedule.|
+| Dec 14 | Added final exam office hours. Removed Week 4-14 schedule.|
 | Oct 5 | Parsa S.'s Tuesday 1:30-2:30pm hours are cancelled for Tue Oct 6 only. |
 | Sep 24 | Reworded for readability. Fixed a room number (X241). |
 
@@ -22,11 +22,12 @@ Drop-in hours are extra time with the teaching team outside of lecture and lab. 
 
 | Day | Time | Where | Who |
 | :-- | :--- | :---- | :-- |
-| Fri, Dec 11 | 3:00-4:00pm | [ICICS 255](#where-to-go) | <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> |
 | Mon, Dec 14| 3:00-4:00pm | Zoom | Sally |
 | Tue, Dec 15| 2:00-3:00pm | [ICICS 255](#where-to-go) | <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> |
 | Wed, Dec 16 | 12:00-1:00pm | Zoom | Tarvin |
 | Fri, Dec 18 | 1:00-2:00pm | Zoom | Jessica, Kate |
+
+Zoom Link: https://ubc.zoom.us/j/68173700432?pwd=v7K8E0jcRgJVNpieWbf0a9wiLoKcSd.1
 
 > [!NOTE]
 > Two people in this course are called Parsa, so those two names are flagged above. Parsa R. <span class="role role-instructor">Instructor</span> is Parsa Rajabi, your instructor. Parsa S. <span class="role role-ta">TA</span> is Parsa Seyfourian, one of your five TAs. Everyone else listed is a TA. Full names and who leads which lab are on the [Teaching Team](teaching-team.md) page.
