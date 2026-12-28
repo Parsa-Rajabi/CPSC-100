@@ -79,7 +79,7 @@ test('drop-in hours are above the calendar, and on every day that has them', asy
     expect((await on(day).boundingBox()).height).toBeLessThan(30); // One line.
   }
   await expect(on('2027-03-03')).toHaveAttribute('title', 'Drop-in 4-5pm at EOS 135');
-  await expect(on('2027-03-05')).toHaveCount(0); // Friday hours are not settled yet.
+  await expect(on('2027-03-05')).toHaveCount(0);
   await page.getByRole('button', { name: 'Previous month' }).click();
   await expect(page.locator('.calendar-items .kind-hours', { hasText: 'No drop-in' })).toHaveCount(2);
 });
@@ -164,4 +164,10 @@ test('quiz viewings, the add and drop deadlines and the exam period are on the s
   await expect(page.locator('td.traced')).toHaveCount(5); // Wed to Fri, Mon and Tue.
   await page.getByRole('button', { name: 'Busy weeks' }).click();
   await expect(page.locator('.busy')).not.toContainText(/(Add|Drop) deadline/);
+});
+
+test('on a phone at the weekend, the calendar opens on the next day with something on it', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 800 });
+  await openSchedule(page, '?view=calendar&today=2027-03-20');
+  await expect(page.locator('.calendar-detail-day')).toHaveText('Mon Mar 22');
 });

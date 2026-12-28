@@ -562,7 +562,9 @@
 
       var inMonth = dates.filter(function (date) { return date.slice(0, 7) === month; });
       var keep = selected && table.querySelector('.calendar-pick[data-date="' + selected + '"]');
-      select(keep ? selected : today.slice(0, 7) === month && weekday(today) < 5 ? today : inMonth[0]);
+      // On a weekend, the next day with something on it.
+      var coming = weekday(today) < 5 ? today : inMonth.find(function (date) { return date > today; });
+      select(keep ? selected : today.slice(0, 7) === month && coming ? coming : inMonth[0]);
     }
 
     function step(by) {
