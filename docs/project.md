@@ -36,6 +36,19 @@ These run alongside the project.
 
 Your group agrees on how you will work together and writes it down. Templates and advice are on [Group Work Resources](group-work-resources.md).
 
+- **Due:** Mon Jan 25 at 11:59pm. Your TA approves it or sends it back for changes.
+- **Revised contract:** due Mon Feb 1 at 11:59pm, if yours was sent back. Your first re-submission is free.
+
+> [!ATTENTION]
+> Your group can't move ahead with the project until your TA approves your contract, so you still have to submit it if it's late.
+
+Penalties come off your group's AI detector report mark, for every member. They add up, and the mark can't go below 0%.
+
+| What happens | Penalty |
+| :----------- | :------ |
+| Your submission is late | 25% for each 24 hours, or part of 24 hours, after its deadline |
+| You re-submit more than once | 10% for each re-submission after the first |
+
 ### Weekly stand-ups
 
 A stand-up is a short written update: what you did, what is next, and what is blocking you. You post one most weeks, on PrairieLearn.

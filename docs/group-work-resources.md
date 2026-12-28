@@ -7,9 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
-| Sep 28 | Added the retrospective template and how to use it. |
-| Sep 25 | Noted that a late contract and extra re-submissions cost marks on Part B. |
-| Sep 24 | Reworded for readability. |
+| Dec 28 | Updated for Spring 2027, with new dates in the contract and retrospective templates. |
 
 </details>
 
@@ -38,7 +36,7 @@ You complete the contract once, early in the term, and then use it all term. Wor
 - The template has a changelog, which is a dated list of changes. Start at Version 1.0 with the date. Add an entry whenever you revise the contract.
 
 > [!ATTENTION]
-> You cannot move ahead with the group project until your TA (teaching assistant) has approved your contract. Your group gets one free revision. A late contract costs marks on Project 1 Part B, and so does each re-submission after the free one. The penalties will be on the [Project](project.md#group-contract) page.
+> You cannot move ahead with the group project until your TA (teaching assistant) has approved your contract. Your group gets one free revision. A late contract costs marks, and so does each re-submission after the free one. See [Group contract](project.md#group-contract) for the dates and penalties.
 
 The template walks through these sections:
 
