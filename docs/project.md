@@ -34,10 +34,52 @@ You will:
 
 Together, the project is 23% of your course grade.
 
-Your [stand-ups](#weekly-stand-ups) and [retrospectives](#retrospectives) count toward your case study video and viva voce marks. We will post how much each one counts before the first graded one.
+Your [stand-ups](#weekly-stand-ups) and [retrospectives](#retrospectives) count toward your case study video and viva voce marks. See [How your marks are worked out](#how-your-marks-are-worked-out).
 
 > [!WARNING]
 > You need to pass the project to pass this course. See the [Passing Criteria](syllabus.md#passing-criteria).
+
+## How your marks are worked out
+
+The AI detector report and the web application each get one group mark. The case study video project and the viva voce presentation each have three parts:
+
+| Part | Share | Whose work |
+| :--- | :---- | :--------- |
+| The video, or the viva voce | 90% | Your group's |
+| Stand-ups | 5% | Your own |
+| Retrospective | 5% | Your group's |
+
+- **Case study video project:** counts Stand-ups 1 to 4 and Retrospective 1.
+- **Viva voce presentation:** counts Stand-ups 5 to 10 and Retrospective 2.
+
+Stand-up 0 and Retrospective 0 are practice. They are not marked, but you must still do them.
+
+Each stand-up and retrospective is marked complete (100%), partial (50%) or incomplete (0%):
+
+- **Complete:** it answers every question.
+- **Partial:** it is missing an answer.
+- **Incomplete:** it was not submitted.
+
+For the case study video and the viva voce, your own mark can be different from your teammates' marks. We work it out in this order:
+
+1. Add up the three parts.
+2. Subtract any [late retrospective](#retrospectives) penalty.
+3. Multiply by your [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula).
+4. For the case study video only, subtract any penalty for a [late Peer evaluation 0](project-peer-evaluation.md#late-peer-evaluations).
+
+<details>
+<summary>Worked example for the case study video</summary>
+
+Your group's video scores 85%, and Retrospective 1 is complete. You posted all four stand-ups, but one was missing an answer, so your stand-ups score (100 + 100 + 100 + 50) ÷ 4 = 87.5%. Your multiplier is 0.95, and nothing was late.
+
+| Step | Calculation | Result |
+| :--- | :---------- | :----- |
+| Add up the parts | (0.90 × 85) + (0.05 × 87.5) + (0.05 × 100) | 85.875% |
+| Multiplier | 85.875 × 0.95 | 81.58% |
+
+The case study video project is 5% of your course grade, so this adds 5 × 0.8158 = 4.08% to your course grade.
+
+</details>
 
 ## Group process
 

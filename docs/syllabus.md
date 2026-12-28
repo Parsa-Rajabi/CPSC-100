@@ -94,7 +94,7 @@ Click an item to open the page with its details.
 | [Quizzes](quizzes.md) | 50% | See the [Schedule](schedule.md) |
 | [Final exam](final.md) | 20% | Between Apr 16 and 27, date to be announced |
 
-The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions. Your stand-ups and retrospectives count toward your case study video and viva voce marks. We will post how much each one counts on the [Project](project.md) page before the first graded one.
+The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions. Your stand-ups and retrospectives count toward your case study video and viva voce marks, at 5% each. See [How your marks are worked out](project.md#how-your-marks-are-worked-out).
 
 There are six quizzes. Your lowest one is dropped, and the other five count for 10% each.
 

@@ -106,6 +106,8 @@ Where:
 
 Peer Evaluation Multiplier = Average Peer Evaluation Score / 30
 
+The milestone grade here already includes your stand-ups and retrospective. See [How your marks are worked out](project.md#how-your-marks-are-worked-out).
+
 ---
 
 ## Late Peer Evaluations
