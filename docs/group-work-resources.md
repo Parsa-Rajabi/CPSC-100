@@ -36,7 +36,7 @@ You complete the contract once, early in the term, and then use it all term. Wor
 - The template has a changelog, which is a dated list of changes. Start at Version 1.0 with the date. Add an entry whenever you revise the contract.
 
 > [!ATTENTION]
-> You cannot move past the AI detector report until your TA (teaching assistant) has approved your contract. Keep working on the report while you wait. Its due date does not change. Your group gets one free revision. A late contract costs marks, and so does each re-submission after the free one. See [Group contract](project.md#group-contract) for the dates and penalties.
+> Your group can't start the next part of the project until your TA (teaching assistant) approves your contract. Keep working on the AI detector report while you wait. The report is still due Tue Feb 2. Your group gets one free revision. A late contract costs marks, and so does each re-submission after the free one. See [Group contract](project.md#group-contract) for the dates and penalties.
 
 The template walks through these sections:
 
