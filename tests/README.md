@@ -94,6 +94,12 @@ When a run fails, its screenshots, traces and error details are attached to the 
   works with Space and Enter, shows keyboard focus, appears once, works with storage blocked,
   and redraws the Communication flowchart. These read computed styles, so they also catch a
   change to the docsify theme on its CDN. Like `site.spec.js`, they need the network.
+- `schedule.spec.js`: "This week" on the Schedule page is right through the term, follows
+  Vancouver time on any device, and moves on in a page left open. The calendar has a legend
+  even with the filter closed, and it leaves out what the filter hides. The No class tab
+  and Busy weeks have every day without a class.
+  Drop-in hours show on every day that has them, with the changed days outlined,
+  and every deadline says where to submit it. It needs the network too.
 - `visual.spec.js`: screenshots of 20 key states, including the tour, a tooltip and the
   first-visit banner, compared with the saved images in `browser/visual.spec.js-snapshots/`.
 
