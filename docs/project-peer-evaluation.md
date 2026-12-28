@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 28 | Added how late stand-ups change your score. |
 | Dec 28 | Updated the dates and rounds for Spring 2027. |
 
 </details>
@@ -158,6 +159,10 @@ If the group grade for that milestone was 90%, the student's individual grade fo
 90% × 0.8417 = 75.75%
 
 So after the late penalty, the student's individual grade for that milestone would be 75.75%.
+
+### Late stand-ups
+
+Late and missed [stand-ups](project.md#late-stand-ups) also take points off your peer evaluation score. Each one costs 0.5 to 2 points, depending on when you post. Stand-ups 1 to 4 count against Peer evaluation 1, and Stand-ups 5 to 10 count against Peer evaluation 2.
 
 ### Arriving late to the viva voce
 
