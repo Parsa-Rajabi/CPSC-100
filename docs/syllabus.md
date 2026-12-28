@@ -259,7 +259,7 @@ A more detailed description of academic integrity, including the University's po
 
 ### Artificial Intelligence (AI) Policy
 
-See the [Artificial Intelligence Use Policy](ai-policy.md) page for details on how AI tools may be used in this course.
+We will write the AI policy for this course together in class. You will then have 48 hours to review it. The [Artificial Intelligence Use Policy](ai-policy.md) page explains how this works, and what applies until the policy is ready.
 
 ### Course Waitlist <!-- {docsify-ignore} -->
 
