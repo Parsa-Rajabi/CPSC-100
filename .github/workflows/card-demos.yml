@@ -13,9 +13,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # The paths above cannot tell a sidebar edit near the Card Demos link from one elsewhere in
-  # the sidebar, so look at the diff. A sidebar change counts when its patch (the changed lines
-  # plus three lines of context) includes the link, which covers the order the tests check.
+  # Started by hand, every test runs. The comparison below is only for automatic runs, which are off.
   changes:
     name: Check for card changes
     runs-on: ubuntu-latest

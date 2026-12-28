@@ -13,9 +13,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # The paths above cannot tell a wrapped change from a Card Demos one, so look at the diff.
-  # A sidebar change counts when its patch (the changed lines plus three lines of context)
-  # includes the Wrapped link, which covers the order the tests check.
+  # Started by hand, every test runs. The comparison below is only for automatic runs, which are off.
   changes:
     name: Check for Wrapped changes
     runs-on: ubuntu-latest

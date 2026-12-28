@@ -119,7 +119,7 @@ after a deliberate change, either run the update inside the same image as GitHub
 docker run --rm -v "$PWD/..":/work -v /work/tests/node_modules -w /work/tests mcr.microsoft.com/playwright:v1.61.1-noble sh -c "npm ci && npm run test:update-screenshots"
 ```
 
-or push the change: the failed run attaches the new images under `test-results`, to look
+or push the change and start the workflow by hand: the failed run attaches the new images under `test-results`, to look
 at and then commit.
 
 ## Firefox and Safari
