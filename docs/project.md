@@ -49,6 +49,8 @@ Penalties come off your group's AI detector report mark, for every member. They 
 | Your submission is late | 25% for each 24 hours, or part of 24 hours, after its deadline |
 | You re-submit more than once | 10% for each re-submission after the first |
 
+These are percentage points. For example, your group scores 85% on the AI detector report. You submitted the contract 30 hours late, which counts as two 24-hour periods (50 points off), and you re-submitted twice (10 points off for the second time). Everyone in the group gets 85 − 50 − 10 = 25%.
+
 ### Weekly stand-ups
 
 A stand-up is a short written update: what you did, what is next, and what is blocking you. You post one most weeks, on PrairieLearn.

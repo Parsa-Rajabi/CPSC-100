@@ -13,11 +13,13 @@
 
 This course includes a lot of team project work. We will use project peer evaluation to account for each student's individual contribution to their team. In a peer evaluation, each student rates each of their group members. There are three rounds, each paired with a [project retrospective](project.md#group-process):
 
-| Round | Due | What you rate | Graded |
+| Round | Due | Teammates' work on | Graded |
 | :---- | :-- | :------------ | :----- |
 | Peer evaluation 0 | Thu Jan 28 | Forming your group and writing the contract | No. Practice round, but required |
 | Peer evaluation 1 | Thu Feb 25 | The AI detector report and the case study | Yes |
-| Peer evaluation 2 | Thu Apr 8 | The web app and the viva voce | Yes |
+| Peer evaluation 2 | Thu Apr 8 | The web app and the viva voce, including preparing for it | Yes |
+
+If your viva voce is after Thu Apr 8, rate the work your teammates have done so far. The due date does not change.
 
 All three are on iPeer, due at 11:59pm Vancouver time. The [Schedule](schedule.md) shows them with everything else due that week.
 
@@ -110,11 +112,13 @@ Peer Evaluation Multiplier = Average Peer Evaluation Score / 30
 
 You must submit every peer evaluation, including the practice round. You cannot skip one. A peer evaluation that has not been submitted keeps getting the late penalty until you submit it.
 
-| Round   | Penalty for every 12 hours late, or part of 12 hours | Taken off |
-| :------ | :--------------------------------------------------: | :-------- |
+The penalty is for every 12 hours late, or part of 12 hours.
+
+| Round | Penalty | Taken off |
+| :---- | :------ | :-------- |
 | Peer evaluation 0 | 0.25%   | Your own case study mark, after your multiplier is applied |
-| Peer evaluation 1 | 1 point | Your average score for Peer evaluation 1 |
-| Peer evaluation 2 | 1 point | Your average score for Peer evaluation 2 |
+| Peer evaluation 1 | 1 point | The average score your teammates gave you in Peer evaluation 1 |
+| Peer evaluation 2 | 1 point | The average score your teammates gave you in Peer evaluation 2 |
 
 <details>
 <summary>Worked example for a late Peer evaluation 0</summary>
