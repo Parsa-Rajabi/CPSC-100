@@ -40,7 +40,7 @@ Your group agrees on how you will work together and writes it down. Templates an
 - **Revised contract:** due Mon Feb 1 at 11:59pm, if yours was sent back. Your first re-submission is free.
 
 > [!ATTENTION]
-> Your group can't move ahead with the project until your TA approves your contract, so you still have to submit it if it's late.
+> Your group can't move past the AI detector report until your TA approves your contract, so you still have to submit it if it's late. Keep working on the AI detector report while you wait for approval. Its due date, Tue Feb 2, does not change.
 
 Penalties come off your group's AI detector report mark, for every member. They add up, and the mark can't go below 0%.
 
