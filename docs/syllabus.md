@@ -9,7 +9,7 @@ Fall 2026, Term 1 - CPSC 100 (Section 101) || Computational Thinking (3)
 - Parsa Rajabi (he/him)
   - Email: refer to [Course Communication](communication.md) for details.
   - Office: ICCS 255 
-- Office Hours/Drop-in Hours:
+- Drop-in Hours:
   - Mondays 2:50-3:50pm SWING 110
   - Wednesdays 2:50-3:50pm SWING 110
   - Fridays 2:50-3:20pm SWING 110

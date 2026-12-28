@@ -7,7 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
-| Dec 14 | Added final exam office hours. Removed Week 4-14 schedule.|
+| Dec 14 | Added final exam drop-in hours. Removed Week 4-14 schedule.|
 | Oct 5 | Parsa S.'s Tuesday 1:30-2:30pm hours are cancelled for Tue Oct 6 only. |
 | Sep 24 | Reworded for readability. Fixed a room number (X241). |
 
@@ -18,7 +18,7 @@ Drop-in hours are extra time with the teaching team outside of lecture and lab. 
 > [!TIP]
 > Not sure whether your reason is good enough? It is. See [what drop-in hours are for](communication.md#drop-in-hours) for what students actually use them for.
 
-## Final Exam Office Hours (Dec 11 - 18)
+## Final Exam Drop-in Hours (Dec 11 - 18)
 
 | Day | Time | Where | Who |
 | :-- | :--- | :---- | :-- |
