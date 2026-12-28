@@ -7,9 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
-| Dec 14 | Added final exam drop-in hours. Removed Week 4-14 schedule.|
-| Oct 5 | Parsa S.'s Tuesday 1:30-2:30pm hours are cancelled for Tue Oct 6 only. |
-| Sep 24 | Reworded for readability. Fixed a room number (X241). |
+| Dec 28 | Added the Monday and Wednesday drop-in hours for Spring 2027. |
 
 </details>
 
@@ -18,30 +16,20 @@ Drop-in hours are extra time with the teaching team outside of lecture and lab. 
 > [!TIP]
 > Not sure whether your reason is good enough? It is. See [what drop-in hours are for](communication.md#drop-in-hours) for what students actually use them for.
 
-## Final Exam Drop-in Hours (Dec 11 - 18)
+## When and Where
 
 | Day | Time | Where | Who |
 | :-- | :--- | :---- | :-- |
-| Mon, Dec 14| 3:00-4:00pm | Zoom | Sally |
-| Tue, Dec 15| 2:00-3:00pm | [ICICS 255](#where-to-go) | <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> |
-| Wed, Dec 16 | 12:00-1:00pm | Zoom | Tarvin |
-| Fri, Dec 18 | 1:00-2:00pm | Zoom | Jessica, Kate |
+| Mon and Wed | 4:00-5:00pm | EOS 135 ([UBC Map](https://maps.ubc.ca/)) | <span class="who">Parsa R. <span class="role role-instructor">Instructor</span></span> |
+| Fri | To be announced | To be announced | To be announced |
 
-Zoom Link: https://ubc.zoom.us/j/68173700432?pwd=v7K8E0jcRgJVNpieWbf0a9wiLoKcSd.1
+Some weeks are different. The [Schedule](schedule.md?view=calendar) shows every day that is on Zoom or cancelled. We will share the Zoom link before the first Zoom session.
 
 > [!NOTE]
-> Two people in this course are called Parsa, so those two names are flagged above. Parsa R. <span class="role role-instructor">Instructor</span> is Parsa Rajabi, your instructor. Parsa S. <span class="role role-ta">TA</span> is Parsa Seyfourian, one of your five TAs. Everyone else listed is a TA. Full names and who leads which lab are on the [Teaching Team](teaching-team.md) page.
-
-## Where to Go
-
-### ICICS 255
-
-ICICS 255 is Parsa R.'s office, located on the second floor of the main ICICS wing (not the X wing).
-
-[ICCS on the UBC map](https://maps.ubc.ca/?code=ICCS) · [Floor 2 West Wing floor plan (PDF)](https://www.cs.ubc.ca/sites/default/files/pages/2010/level3.pdf)
+> Two people in this course are called Parsa. Parsa R. <span class="role role-instructor">Instructor</span> is Parsa Rajabi, your instructor. Parsa S. <span class="role role-ta">TA</span> is Parsa Seyfourian, one of your five TAs. Who leads which lab is on the [Teaching Team](teaching-team.md) page.
 
 > [!TIP]
-> The Demco Learning Centre/DLC (X150) is open to you as a study space even when nobody is holding hours there. It is a good place to work on a lab or the project with your group.
+> The Demco Learning Centre/DLC (ICICS X150) is open to you as a study space even when nobody is holding hours there. It is a good place to work on a lab or the project with your group.
 
 ## If Drop-in Hours Do Not Work for You
 

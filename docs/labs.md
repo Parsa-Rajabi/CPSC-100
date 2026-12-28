@@ -39,12 +39,14 @@ All times are Vancouver time.
 
 All sections meet in ICCS X050, in the basement ([map](https://maps.ubc.ca/?code=ICCS)).
 
-| Section | Wednesday | TAs |
-| :-----: | :-------- | :-- |
-| L2B | 10:00-11:00am | To be announced |
-| L2C | 11:00am-12:00pm | To be announced |
-| L2D | 12:00-1:00pm | To be announced |
-| L2E | 5:00-6:00pm | To be announced |
+| Section | Wednesday | Lead TA | Support TA |
+| :-----: | :-------- | :------ | :--------- |
+| L2B | 10:00-11:00am | Parsa Seyfourian | Tarvin Arora |
+| L2C | 11:00am-12:00pm | Kate Manskaia | Sally Han |
+| L2D | 12:00-1:00pm | Parsa Seyfourian | Tarvin Arora |
+| L2E | 5:00-6:00pm | Kate Manskaia | Jessica He |
+
+The TA assignments are tentative and can still change.
 
 ### Labs by week
 
