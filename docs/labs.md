@@ -28,7 +28,7 @@ The three parts of a lab:
 | :--- | :---- | :---- | :--- |
 | Pre-lab | 0.25 points | PrairieLearn | Due 11:59pm the night before your lab ([Pre-lab 1](#the-pre-lab) is different) |
 | Attendance | 0.5 points | In person, ICCS X050 | Wednesday, in your section |
-| Takeaway | 0.25 points | PrairieLearn | Due Thursday at 11:59pm, the day after your lab |
+| Reflection | 0.25 points | PrairieLearn | Due Thursday at 11:59pm, the day after your lab |
 
 All times are Vancouver time.
 
@@ -45,7 +45,7 @@ All sections meet in ICCS X050, in the basement ([map](https://maps.ubc.ca/?code
 
 ### Labs by week
 
-| Week | Lab | Wednesday | Focus | Takeaway due |
+| Week | Lab | Wednesday | Focus | Reflection due |
 | :--: | :-: | :-------- | :---- | :----------- |
 | 2 | 1 | Jan 13 | Group formation | Jan 14 |
 | 3 | 2 | Jan 20 | Snap assignment | Jan 21 |
@@ -71,11 +71,11 @@ It is due at 11:59pm on the Tuesday before your lab. If you miss that, you can s
 > [!NOTE]
 > Pre-lab 1 is different, because it is the first one. It is due Wednesday, Jan 13 at 11:59pm. You can hand it in late until Thursday, Jan 14 at 11:59pm for 25% off its points, or until Friday, Jan 15 at 11:59pm for 50% off. After that, it is worth 0.
 
-## The takeaway
+## The reflection
 
-Every lab ends with a takeaway, a short reflection you submit on PrairieLearn. It is due Thursday at 11:59pm, the day after your lab, for every section. It is worth 0.25 of the lab's 1 point. It reflects on the session, so you can only submit it if you attended.
+Every lab ends with a short reflection you submit on PrairieLearn. It is due Thursday at 11:59pm, the day after your lab, for every section. It is worth 0.25 of the lab's 1 point. It is about the session, so you can only submit it if you attended.
 
-The Snap assignment and the Python assignment are separate from the takeaways. In Weeks 3 and 9, you hand in both.
+The Snap assignment and the Python assignment are separate from the reflections. In Weeks 3 and 9, you hand in both.
 
 ## What to bring
 
@@ -100,7 +100,7 @@ If your account does not work:
 
 ## Attendance and late arrival
 
-If you miss a lab, you lose its attendance and takeaway points, 0.75 in total. You can still earn the 0.25 for its pre-lab.
+If you miss a lab, you lose its attendance and reflection points, 0.75 in total. You can still earn the 0.25 for its pre-lab.
 
 Your lowest lab is dropped, so missing one lab costs you nothing. You don't need to email us or ask first.
 

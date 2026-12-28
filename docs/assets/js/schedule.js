@@ -13,14 +13,15 @@
   // list is finer: an assignment and a group contract are both brown project work. A retrospective
   // and the peer evaluation after it are one round, so this list pairs them. Nothing else does.
   var TYPES = [
-    ['Quizzes', /^Quiz \d+ closes/], ['Quiz viewings', /viewing/], ['Pre-labs', /^Pre-lab/], ['Lab takeaways', /takeaway$/], ['Assignments', /assignment$/], ['Stand-ups', /^Stand-up/],
+    ['Quizzes', /^Quiz \d+ closes/], ['Quiz viewings', /viewing/], ['Pre-labs', /^Pre-lab/], ['Lab reflections', /^Lab \d+ reflection$/], ['Assignments', /assignment$/], ['Stand-ups', /^Stand-up/],
     ['Retrospectives and peer evaluations', /^(Retrospective|Peer evaluation)/], ['Project', /^(?!(Add|Drop) deadline|Exam period)/],
     ['UBC registration', /^(Add|Drop) deadline/], ['Final exam', /^Exam period/]
   ];
   // For the Busy weeks view. Big things count three times as much as quick ones, such as a
-  // stand-up or a pre-lab. A week is busy from 7 and medium from 4.
+  // stand-up or a pre-lab. A late deadline is not more work, so it counts for nothing. A week is busy
+  // from 7 and medium from 4.
   var BIG = /^Quiz|assignment$|report$|video$|application$|^Viva voce/;
-  function effort(entry) { return BIG.test(entry.text) ? 3 : 1; }
+  function effort(entry) { return / late deadline$/.test(entry.text) ? 0 : BIG.test(entry.text) ? 3 : 1; }
   function busyness(load) { return load >= 7 ? 'Busy' : load >= 4 ? 'Medium' : load ? 'Light' : 'None due'; }
 
   var KINDS = { quiz: 'Quizzes', viewing: 'Quiz viewings', lab: 'Labs', project: 'Project', standup: 'Stand-ups',
@@ -81,7 +82,7 @@
   }
 
   function dueKind(text) {
-    return /^Quiz/.test(text) ? 'quiz' : /^Pre-lab|takeaway$/.test(text) ? 'lab' : /^Stand-up/.test(text) ? 'standup'
+    return /^Quiz/.test(text) ? 'quiz' : /^Pre-lab|^Lab \d+ reflection$/.test(text) ? 'lab' : /^Stand-up/.test(text) ? 'standup'
       : /^Retrospective/.test(text) ? 'retrospective' : /^Peer evaluation/.test(text) ? 'peer' : /^(Add|Drop) deadline/.test(text) ? 'registration' : 'project';
   }
 
@@ -381,7 +382,7 @@
     where.appendChild(element('b', '', 'Where to submit'));
     var names = {};
     Object.keys(PLACES).forEach(function (kind) {
-      (names[PLACES[kind]] = names[PLACES[kind]] || []).push(kind === 'lab' ? 'pre-labs, lab takeaways' : KINDS[kind].toLowerCase());
+      (names[PLACES[kind]] = names[PLACES[kind]] || []).push(kind === 'lab' ? 'pre-labs, lab reflections' : KINDS[kind].toLowerCase());
     });
     Object.keys(names).forEach(function (name) {
       var place = element('span');
