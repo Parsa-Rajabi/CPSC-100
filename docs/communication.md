@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 28 | Updated the instructor's drop-in hours for Spring 2027. |
 | Sep 24 | Reworded for readability. |
 
 </details>

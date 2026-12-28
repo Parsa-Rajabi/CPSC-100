@@ -26,7 +26,7 @@ Delivery Method: In-person
 
 - Monday, Wednesday, Friday 3:00-4:00pm
 - Earth Sciences Building (ESB), Room 1012. [UBC Map](https://maps.ubc.ca/?code=ESB)
-- Course site for submissions: [Canvas](https://canvas.ubc.ca/courses/199939)
+- Canvas: [CPSC 100 on Canvas](https://canvas.ubc.ca/courses/199939). You submit project work here. Labs and stand-ups are on PrairieLearn.
 
 > [!WARNING]
 > This course requires significant commitment for both the teaching team and the students! See below:
@@ -94,7 +94,7 @@ Click an item to open the page with its details.
 | [Quizzes](quizzes.md) | 50% | See the [Schedule](schedule.md) |
 | [Final exam](final.md) | 20% | Between Apr 16 and 27, date to be announced |
 
-The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions. Your stand-ups and retrospectives count toward your case study video and viva voce marks.
+The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions. Your stand-ups and retrospectives count toward your case study video and viva voce marks. We will post how much each one counts on the [Project](project.md) page before the first graded one.
 
 There are six quizzes. Your lowest one is dropped, and the other five count for 10% each.
 
