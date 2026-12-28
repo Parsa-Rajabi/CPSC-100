@@ -45,14 +45,14 @@ All sections meet in ICCS X050, in the basement ([map](https://maps.ubc.ca/?code
 
 ### Labs by week
 
-| Week | Lab | Wednesday | Focus | Takeaway due (Thursday) |
-| :--: | :-: | :-------- | :---- | :---------------------- |
+| Week | Lab | Wednesday | Focus | Takeaway due |
+| :--: | :-: | :-------- | :---- | :----------- |
 | 2 | 1 | Jan 13 | Group formation | Jan 14 |
 | 3 | 2 | Jan 20 | Snap assignment | Jan 21 |
 | 4 | 3 | Jan 27 | AI detector experiment | Jan 28 |
 | 5 | 4 | Feb 3 | Case study approval | Feb 4 |
 | 6 | 5 | Feb 10 | Case study work time | Feb 11 |
-| 7 | *none* | *Feb 17* | *No lab, Reading Break* | |
+| 7 | *none* | *Feb 17* | *No lab, Reading Break* | *None* |
 | 8 | 6 | Feb 24 | Converting Snap to Python | Feb 25 |
 | 9 | 7 | Mar 3 | Python assignment | Mar 4 |
 | 10 | 8 | Mar 10 | Web app ideas | Mar 11 |
@@ -66,14 +66,7 @@ Pre-lab dates and every other deadline are on the [Schedule](schedule.md) page.
 
 The pre-lab is a short set of questions on PrairieLearn that gets you ready to work with your group. It is part of your lab grade, worth 0.25 of the lab's 1 point. It is marked for completion, so any answers you submit count.
 
-It is due at 11:59pm on the Tuesday before your lab. If you miss that, you can still do it until your own section starts, for 25% off. Once your section starts, it closes.
-
-| Your section | A late pre-lab closes on Wednesday at |
-| :----------: | :------------------------------------ |
-| L2B | 10:00am |
-| L2C | 11:00am |
-| L2D | 12:00pm |
-| L2E | 5:00pm |
+It is due at 11:59pm on the Tuesday before your lab. If you miss that, you can still do it until your own section starts, for 25% off. Once your section starts, it closes. That is 10:00am for L2B, 11:00am for L2C, 12:00pm for L2D and 5:00pm for L2E.
 
 > [!NOTE]
 > Pre-lab 1 is different, because it is the first one. It is due Wednesday, Jan 13 at 11:59pm. You can hand it in late until Thursday, Jan 14 at 11:59pm for 25% off, or until Friday, Jan 15 at 11:59pm for 50% off. After that, it is worth 0.
