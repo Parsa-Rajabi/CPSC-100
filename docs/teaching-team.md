@@ -7,7 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
-| Sep 24 | Added team photos and TA pronouns. |
+| Dec 28 | Added the lab assignments for Spring 2027. They are tentative. |
 
 </details>
 
@@ -29,7 +29,7 @@ Office and email are on the [syllabus](syllabus.md#course-instructor) and [Cours
 
 ## Teaching Assistants
 
-Each lab has a lead TA who runs the session and a support TA who assists. Every TA leads one lab and supports another, so you will see two familiar faces each week.
+Each lab has a lead TA who runs the session and a support TA who assists, so you will see the same two faces each week. These assignments are tentative and can still change.
 
 For questions about your own lab, contact its lead TA first.
 
@@ -38,31 +38,31 @@ For questions about your own lab, contact its lead TA first.
     <img class="team-photo" src="assets/teaching-team/parsa-seyfourian.jpg" alt="Photo of Parsa Seyfourian">
     <p class="team-name">Parsa Seyfourian</p>
     <p class="team-pronouns">he/him</p>
-    <p class="team-labs"><span class="team-lab">Leads L1A</span> <span class="team-lab team-lab-support">Supports L1B</span></p>
+    <p class="team-labs"><span class="team-lab">Leads L2B</span> <span class="team-lab">Leads L2D</span></p>
   </div>
   <div class="team-card">
     <img class="team-photo" src="assets/teaching-team/kate-manskaia.jpg" alt="Photo of Kate Manskaia">
     <p class="team-name">Kate Manskaia</p>
     <p class="team-pronouns">she/her</p>
-    <p class="team-labs"><span class="team-lab">Leads L1B</span> <span class="team-lab team-lab-support">Supports L1C</span></p>
+    <p class="team-labs"><span class="team-lab">Leads L2C</span> <span class="team-lab">Leads L2E</span></p>
   </div>
   <div class="team-card">
     <img class="team-photo" src="assets/teaching-team/tarvin-arora.jpg" alt="Photo of Tarvin Arora">
     <p class="team-name">Tarvin Arora</p>
     <p class="team-pronouns">she/her</p>
-    <p class="team-labs"><span class="team-lab">Leads L1C</span> <span class="team-lab team-lab-support">Supports L1D</span></p>
+    <p class="team-labs"><span class="team-lab team-lab-support">Supports L2B</span> <span class="team-lab team-lab-support">Supports L2D</span></p>
   </div>
   <div class="team-card">
     <img class="team-photo" src="assets/teaching-team/sally-han.jpg" alt="Photo of Sally Han">
     <p class="team-name">Sally Han</p>
     <p class="team-pronouns">she/her</p>
-    <p class="team-labs"><span class="team-lab">Leads L1D</span> <span class="team-lab team-lab-support">Supports L1E</span></p>
+    <p class="team-labs"><span class="team-lab team-lab-support">Supports L2C</span></p>
   </div>
   <div class="team-card">
     <img class="team-photo" src="assets/teaching-team/jessica-he.jpg" alt="Photo of Jessica He">
     <p class="team-name">Jessica He</p>
     <p class="team-pronouns">she/her</p>
-    <p class="team-labs"><span class="team-lab">Leads L1E</span> <span class="team-lab team-lab-support">Supports L1A</span></p>
+    <p class="team-labs"><span class="team-lab team-lab-support">Supports L2E</span></p>
   </div>
 </div>
 

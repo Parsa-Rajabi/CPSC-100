@@ -7,15 +7,14 @@
 
 | Date | Update |
 | :--: | :----- |
-| Dec 28 | Updated the instructor's drop-in hours for Spring 2027. |
-| Sep 24 | Reworded for readability. |
+| Dec 28 | Updated the Ed Discussion link and the instructor's drop-in hours for Spring 2027. |
 
 </details>
 
 Everything about how to reach the teaching team lives on this page. When in doubt, start with Ed Discussion.
 
 > [!TIP]
-> Join the course discussion board: [edstem.org/us/join/SbFf63](https://edstem.org/us/join/SbFf63)
+> Open the course discussion board: [edstem.org/us/courses/109513](https://edstem.org/us/courses/109513/)
 >
 > Sign up with your UBC email address so you are matched to the course roster.
 
@@ -130,7 +129,7 @@ Please avoid emailing TAs unless absolutely necessary; use Ed Discussion first. 
 | Jessica He | xhe42 [at] `DELETEthisTEXT` student.ubc.ca |
 | Sally Han | shan31 [at] `DELETEthisTEXT` student.ubc.ca |
 
-Which lab each TA leads and supports is on the [Teaching Team](teaching-team.md) page, and their drop-in hours are on the [Drop-in Hours](drop-in-hours.md) page. For questions about your own lab, contact its lead TA first.
+Which lab each TA leads and supports is on the [Teaching Team](teaching-team.md) page, and their drop-in hours will be on the [Drop-in Hours](drop-in-hours.md) page. For questions about your own lab, contact its lead TA first.
 
 > [!NOTE]
 > There are two people named Parsa in this course: your instructor (Parsa Rajabi) and one of your TAs (Parsa Seyfourian). Please use full names in messages so we can route them correctly.
@@ -138,7 +137,7 @@ Which lab each TA leads and supports is on the [Teaching Team](teaching-team.md)
 ## Drop-in Hours
 
 > [!TIP]
-> Looking for the times? This week's sessions, who is holding them, and how to find the rooms are all on the [Drop-in Hours](drop-in-hours.md) page.
+> Looking for the times and rooms? They are on the [Drop-in Hours](drop-in-hours.md) page.
 
 They are called drop-in hours because you can drop in without booking. No appointment, no sign-up, and no need to arrive with a question.
 
@@ -157,7 +156,7 @@ A half-formed question is normal and useful. So is sitting quietly and working w
 
 Some things need privacy or more time, such as a grade question. For those, use a private Ed Discussion post to arrange a separate meeting rather than emailing. Private posts are visible only to course staff. Genuinely sensitive or confidential matters, including personal circumstances and academic concessions, are the exception and still follow the routing chart above.
 
-Every session, for both the instructor and the TAs, is listed on the [Drop-in Hours](drop-in-hours.md) page, along with directions to each room.
+The regular times are on the [Drop-in Hours](drop-in-hours.md) page, and changes are on the [Schedule](schedule.md).
 
 ## Writing an Email That Gets a Fast Reply
 

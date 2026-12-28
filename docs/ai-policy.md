@@ -1,8 +1,5 @@
 # Artificial Intelligence Use Policy
 
-Initial policy release: September 14, 2026  
-Finalized: September 16, 2026
-
 <details class="changelog">
 <summary>Changelog</summary>
 
@@ -10,11 +7,7 @@ Finalized: September 16, 2026
 
 | Date | Update |
 | :--: | :----- |
-| Oct 20 | Added the AI disclosure rule for Project 1 Part C. Part B does not need a disclosure. |
-| Oct 6 | Added the AI use rule for Project 1 Part A. |
-| Sep 24 | Removed draft wording. Requirements unchanged. |
-| Sep 16 | Policy finalized. No changes to the requirements after the feedback period. |
-| Sep 14 | Initial policy release. Open for feedback before finalization on September 16. |
+| Dec 28 | Updated for the Spring 2027 project. The rules for quizzes, the final exam and peer evaluations have not changed. |
 
 </details>
 
@@ -24,11 +17,11 @@ Finalized: September 16, 2026
 
 In CPSC 100, we will work closely with AI tools to use them, learn from them, and understand their limitations and societal implications. AI is integrated throughout the course, including lectures, labs, and project work.
 
-Some project components will be built around using AI throughout the task, including AI image generation, AI detection experiments, and AI-assisted Python development. In these activities, AI may generate images, an entire program, or substantial portions of other project materials. Your work includes directing the tools, checking their outputs, evaluating detection results, testing and improving your work, and explaining the decisions behind it.
+Some project components will be built around using AI throughout the task, including AI image generation, AI detection experiments, and building a web application with AI. In these activities, AI may generate images, an entire program, or substantial portions of other project materials. Your work includes directing the tools, checking their outputs, evaluating detection results, testing and improving your work, and explaining the decisions behind it.
 
 We approach AI with an open mind. We will explore what it makes possible and examine questions about accuracy, bias, privacy, authorship, environmental costs, and its effects on people and society. Critical perspectives and disagreement are welcome. Your grade depends on the quality of your work, participation, and demonstrated understanding.
 
-This policy also draws on the class AI activity and the concerns your groups raised about learning, accuracy, privacy, and trust.
+This policy also draws on a class AI activity in Fall 2026 and the concerns student groups raised about learning, accuracy, privacy, and trust.
 
 ### Participation is a course requirement
 
@@ -46,21 +39,20 @@ Outside the independent assessments and restrictions below, you may use AI to ex
 | :--- | :--- |
 | Studying and practice | Use AI for explanations, practice questions, feedback, translations of your own notes, and rehearsal. Check important points and practise without the tool as well. |
 | Lectures, pre-labs, and labs | We will use AI in designated activities. Follow the instructions for each task, including any requirement to work independently or demonstrate your understanding to a TA without AI. |
-| Project development | Some components require extensive AI use, including AI image generation, evaluating AI detection tools, and generating, testing, and refining Python code. Others assess particular skills independently. The assignment instructions define the boundaries. |
-| Project 1 Part A | We strongly encourage you to write your annotations and reflection without AI. Start your PDF with a green, yellow or red AI use line, as described in the project instructions. |
-| Project 1 AI detector experiment | Create AI-generated image samples and evaluate AI detection tools as instructed. Record actual results and examine accuracy, errors, and limitations. |
-| Preparation for Project 1C and 2C | AI may support preparation as the project instructions permit, including developing permitted materials and generating practice questions. You must understand everything you present. |
-| Project 1 Part C report and video | Every member writes two AI disclosures on the report's cover page, one for the report and one for the video, as described in the project instructions. Each missing disclosure takes 2 points off your group's report and video score, and a Yellow or Red without its note takes 1 point off. |
+| Project development | Some components require extensive AI use, including AI image generation, evaluating AI detection tools, and generating, testing, and refining the code for your web application. Others assess particular skills independently. The assignment instructions define the boundaries. |
+| AI detector report | Create AI-generated image samples and evaluate AI detection tools as instructed. Record actual results and examine accuracy, errors, and limitations. |
+| Preparation for the viva voce | AI may support preparation as the project instructions permit, including developing permitted materials and generating practice questions. You must understand everything you present. |
+| Case study video | Follow the AI rules in the project instructions, including any disclosure they ask for. |
 | Peer evaluations | AI must not generate or rewrite ratings or comments, including in the practice round. Use your own observations and judgment. Ordinary spellcheck is permitted. |
 | Stand-ups, retrospectives, and reflections | Report your actual work and experiences. Follow any AI limits in the instructions. Never invent progress, contributions, meetings, or lessons learned. |
 
-For example, using AI to generate an initial Python implementation can be an expected part of an assigned activity. You must then investigate how it works, test it, identify limitations, and be ready to explain it. A working program alone does not demonstrate all of that learning.
+For example, using AI to generate the first version of a web application can be an expected part of an assigned activity. You must then investigate how it works, test it, identify limitations, and be ready to explain it. A working program alone does not demonstrate all of that learning.
 
 ### Independent assessments have strict boundaries
 
 AI is not allowed during quizzes or the final exam. Use only the resources expressly provided or approved for the assessment, including approved accommodations.
 
-The presentation sessions for Project 1C and Project 2C assess your understanding. Each carries the highest weighting within its respective project. You must present, explain your work and decisions, and answer any follow-up questions yourself. Do not access AI or receive AI-generated assistance during these sessions. Any prepared materials must follow the presentation instructions.
+The viva voce assesses your understanding. It carries the highest weighting within the project. You must present, explain your work and decisions, and answer any follow-up questions yourself. Do not access AI or receive AI-generated assistance during the viva voce. Any prepared materials must follow the presentation instructions.
 
 AI is also not permitted for individual iClicker responses unless the instructor explicitly includes it in that activity. Permission to discuss a question with classmates does not automatically permit AI.
 
@@ -78,13 +70,9 @@ Using AI as instructed is legitimate course work. Submitting content you cannot 
 
 ### Be transparent about AI use
 
-You will be required to disclose your AI use in course work. We are finalizing the process to make it straightforward for students to submit and for the teaching team to review.
+You will be required to disclose your AI use in course work. The instructions for each assignment will say what to disclose and how.
 
-For Project 1, the disclosure is part of what you hand in. Part A starts with an AI use line, Part B does not need a disclosure, and the Part C report has two disclosures from every member on its cover page.
-
-This will likely involve a short Qualtrics survey, but the format is not yet confirmed. We will share the instructions, including what to submit and when, and update the policy changelog once the process is finalized.
-
-In the meantime, keep track of which tools you use, what they contribute, and how you check or revise their output. Follow any recording instructions provided for individual activities, particularly AI experiments and programming work. Keep relevant records until grading and review are complete; you do not need to publish unrelated personal conversations.
+Keep track of which tools you use, what they contribute, and how you check or revise their output. Follow any recording instructions provided for individual activities, particularly AI experiments and programming work. Keep relevant records until grading and review are complete; you do not need to publish unrelated personal conversations.
 
 Disclose your use honestly, including substantial AI contributions where these are permitted or required. Disclosure does not authorize otherwise prohibited assistance, and choosing not to use AI does not satisfy an activity that requires it. Private study does not require disclosure.
 
@@ -98,7 +86,7 @@ Everyone must review and understand the shared submission and be able to explain
 
 ### Protect privacy and course material
 
-Use the tools and materials authorized for the activity. Do not upload personal or confidential information, including peer evaluations, private messages, identifiable project data, or recordings, to AI tools. Use fictional examples when seeking help with your personal digital-footprint analysis.
+Use the tools and materials authorized for the activity. Do not upload personal or confidential information, including peer evaluations, private messages, identifiable project data, or recordings, to AI tools.
 
 Sharing another person's work requires their explicit permission and permission under the task rules. Do not upload course slides, assignment sheets, assessment questions, solutions, or staff-provided code without instructor authorization. These restrictions also apply to AI detection services.
 
@@ -106,9 +94,9 @@ Sharing another person's work requires their explicit permission and permission 
 
 We take misuse seriously. Prohibited conduct includes using AI during an independent assessment, concealing assistance that must be disclosed, fabricating sources or results, misrepresenting contributions, and using AI outside an assignment's stated permissions.
 
-We assess understanding through quizzes, presentation sessions, lab discussions, and the evidence required in your submissions. TAs refer suspected misconduct to the instructor. Confirmed violations may result in grade penalties or referral through departmental or university disciplinary procedures, in accordance with the [syllabus and academic integrity requirements](syllabus.md#academic-integrity).
+We assess understanding through quizzes, the viva voce, lab discussions, and the evidence required in your submissions. TAs refer suspected misconduct to the instructor. Confirmed violations may result in grade penalties or referral through departmental or university disciplinary procedures, in accordance with the [syllabus and academic integrity requirements](syllabus.md#academic-integrity).
 
-The teaching team remains responsible for grades, feedback, and integrity decisions. We will not upload student submissions to AI detectors to judge authorship. Studying detectors in Project 1 does not authorize using them to accuse classmates.
+The teaching team remains responsible for grades, feedback, and integrity decisions. We will not upload student submissions to AI detectors to judge authorship. Studying detectors in the project does not authorize using them to accuse classmates.
 
 ### Access and questions
 

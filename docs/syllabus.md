@@ -16,9 +16,9 @@ Spring 2027, Term 2 - CPSC 100 (Section 201) || Computational Thinking (3)
 Not sure where ICCS 255 or EOS 135 is? Check the [UBC Map](https://maps.ubc.ca/).
 
 > [!TIP]
-> Read [Course Communication](communication.md) first. It has the Ed Discussion sign-up link, a flowchart showing where each kind of question should go, and every email address for the teaching team.
+> Read [Course Communication](communication.md) first. It has the Ed Discussion link, a flowchart showing where each kind of question should go, and every email address for the teaching team.
 
-For teaching team profiles, lab section assignments, and TA drop-in hours, see the [Teaching Team](teaching-team.md) page.
+For teaching team profiles and lab section assignments, see the [Teaching Team](teaching-team.md) page. For drop-in hours, see the [Drop-in Hours](drop-in-hours.md) page.
 
 ## Lectures
 
@@ -119,7 +119,7 @@ In this course, quizzes will be held in UBC's ORCA (Open Resource Centre for Ass
 
 Your assessments in this course will be self-scheduled in the ORCA. This means that for each assessment, students will be able to schedule a time to write in the ORCA in an available session within an assessment window (typically a few days). Sessions are typically available from around 11 AM until roughly 6 PM, Monday to Sunday, with reduced availability on Saturdays and Sundays. These hours are set by ORCA according to its operational needs and may change without notice, so check what is actually on offer when you book.
 
-Reservations for quizzes open at 10 AM on a Tuesday, about two weeks before the quiz window opens. Reservations for exam viewings open at 10 AM on the Sunday before the viewing window. The exact date for every quiz and viewing is on the [Quizzes](quizzes.md#schedule) page. If you miss your reservation, see [this section of the ORCA website](https://orca.ubc.ca/students/policies/#missed-reservations) for next steps.
+We will post the date reservations open for each quiz and each viewing (a session where you see your results) on the [Quizzes](quizzes.md#schedule) page. If you miss your reservation, see [this section of the ORCA website](https://orca.ubc.ca/students/policies/#missed-reservations) for next steps.
 
 How to enrol in PrairieTest and book a quiz, step by step, is on the [Quizzes](quizzes.md#booking-your-seat) page.
 
@@ -228,7 +228,7 @@ We will read articles, watch videos, and explore other resources as a class. The
 
 ## Course Communication Conventions
 
-All of it lives on one page: [Course Communication](communication.md). That page has the Ed Discussion sign-up link, a flowchart showing where each kind of question belongs, every teaching team email address, and what to include in an email.
+All of it lives on one page: [Course Communication](communication.md). That page has the Ed Discussion link, a flowchart showing where each kind of question belongs, every teaching team email address, and what to include in an email.
 
 ### Professionalism <!-- {docsify-ignore} -->
 
