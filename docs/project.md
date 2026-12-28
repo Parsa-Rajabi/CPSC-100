@@ -52,7 +52,7 @@ The case study video and the viva voce also get a group mark, made of two parts:
 
 A retrospective gets 100% if it answers every question, 50% if an answer is missing, and 0% if your group does not submit it. A late retrospective is still marked this way, and the [late penalty](#retrospectives) is taken off as well. Retrospective 0 is practice. It is not marked, but your group must still submit it, and there is a small penalty if it is late.
 
-Your group mark is then multiplied by your own [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula). This is why teammates can get different marks for the video and the viva voce.
+Your group mark is then multiplied by your own [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula). This is why teammates can get different marks for the video and the viva voce. [Late stand-ups](#late-stand-ups) lower your multiplier.
 
 <details>
 <summary>Worked example for the case study video</summary>
@@ -111,11 +111,13 @@ Your group needs your stand-up while it is still current. If you post late, you 
 | Late, by 5pm on the next Friday | Yes | 1.5 |
 | After that, or never | No | 2 |
 
+"Yes" means we mark it as usual: full marks, or half marks if an answer is missing. The points still come off.
+
 - **Stand-ups 1 to 4** affect your Peer evaluation 1 score, which changes your case study video mark.
 - **Stand-ups 5 to 10** affect your Peer evaluation 2 score, which changes your viva voce mark.
 - **Stand-up 0** is practice, so nothing comes off if it is late.
 
-The points add up. The 24-hour limit in [Late Deliverables](syllabus.md#late-deliverables) does not apply to stand-ups.
+The points add up. For Stand-up 8, the next Friday is Apr 2, not Mar 26. These times stay the same during holidays and Reading Break. The 24-hour limit in [Late Deliverables](syllabus.md#late-deliverables) does not apply to stand-ups.
 
 <details>
 <summary>Worked example for late stand-ups</summary>
