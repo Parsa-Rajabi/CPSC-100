@@ -26,11 +26,11 @@ You will:
 - **Present your work** in the viva voce, a short live presentation where your group answers questions.
 
 | Part | Weight | Due |
-| :--- | :----: | :-- |
+| :--- | :----- | :-- |
 | AI detector report | 3% | Tue Feb 2 |
 | Case study video project | 5% | Mon Feb 22 |
 | Web application project | 5% | Tue Mar 23 |
-| Viva voce presentation | 10% | Apr 5, 7 and 9 |
+| Viva voce presentation | 10% | One of Apr 5, 7 or 9 |
 
 Together, the project is 23% of your course grade.
 

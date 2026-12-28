@@ -79,7 +79,7 @@ It is due at 11:59pm on the Tuesday before your lab. If you miss that, you can s
 
 Every lab ends with a short reflection you submit on PrairieLearn. It is due Thursday at 11:59pm, the day after your lab, for every section. It is worth 0.25 of the lab's 1 point. It is about the session, so you can only submit it if you attended.
 
-The Snap assignment and the Python assignment are separate from the reflections. In Weeks 3 and 9, you hand in both.
+The Snap assignment and the Python assignment are separate from the reflections and from your lab grade. Each one is worth 1% of your course grade. In Weeks 3 and 9, you hand in both.
 
 ## What to bring
 

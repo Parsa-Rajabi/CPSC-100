@@ -78,10 +78,10 @@ Each of these is practiced in class and in lab, and assessed through the quizzes
 
 ## Course Evaluation
 
-Each component has its own page with the full details. Click through for format, grading, and what to do if you miss something.
+Click an item to open the page with its details.
 
 | Item | Weight | When |
-| :--- | :----: | :--- |
+| :--- | :----- | :--- |
 | [Lecture participation](participation.md) | 2.5% | In class |
 | [Lab](labs.md) | 2.5% | Wednesdays |
 | [Snap assignment](labs.md) | 1% | Due Thu Jan 21 |
@@ -89,11 +89,11 @@ Each component has its own page with the full details. Click through for format,
 | [AI detector report](project.md) | 3% | Due Tue Feb 2 |
 | [Case study video project](project.md) | 5% | Due Mon Feb 22 |
 | [Web application project](project.md) | 5% | Due Tue Mar 23 |
-| [Viva voce presentation](project.md) | 10% | Apr 5, 7 and 9 |
+| [Viva voce presentation](project.md) | 10% | One of Apr 5, 7 or 9 |
 | [Quizzes](quizzes.md) | 50% | See the [Schedule](schedule.md) |
 | [Final exam](final.md) | 20% | Between Apr 16 and 27, date to be announced |
 
-The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade.
+The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions.
 
 *Note: the course evaluation is subject to change until the end of the first week of classes. After this date, the evaluation will be considered final. Any changes will be communicated using a changelog.*
 
@@ -214,7 +214,7 @@ For practical guidance on completing the group contract, setting team expectatio
 
 In addition to all university rules, regulations, and academic guidelines, the following policies will hold in CPSC 100:
 
-- Attendance and prompt arrival is expected at all classes and labs. In addition, there will be participation marks for in-class and lab activities.
+- Attendance and prompt arrival is expected at all classes and labs. Lecture participation and labs are marked separately.
 - If you submit it, you should be able to explain it. This applies no matter where the work came from: a teammate, a classmate, documentation, a tutorial, or an AI tool. Being able to explain your own submitted work is the baseline expectation in this course.
 - Make-up assessments are not offered for ordinary absences. Built-in flexibility covers short-term disruption; serious circumstances go through the [academic concession](#academic-concessions) process.
 

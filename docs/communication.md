@@ -115,7 +115,7 @@ Why public first? Most questions are not unique. Posting publicly means you get 
 
 | Name             | Email                                   | Drop-in Hours                                       | Location  |
 | :--------------- | :-------------------------------------- | :-------------------------------------------------- | :-------- |
-| Parsa Rajabi | prajabi [at] `DELETEthisTEXT` cs.ubc.ca | Mon 2:50-3:50pm · Wed 2:50-3:50pm · Fri 2:50-3:20pm | SWING 110 |
+| Parsa Rajabi | prajabi [at] `DELETEthisTEXT` cs.ubc.ca | Mon and Wed 4:00-5:00pm | EOS 135 |
 
 ### Teaching Assistants
 
