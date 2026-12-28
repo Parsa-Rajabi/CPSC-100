@@ -186,7 +186,7 @@ test('on a phone at the weekend, the calendar opens on the next day with somethi
 });
 
 test('a stand-up shows its 5pm due time in the calendar', async ({ page }) => {
-  await page.goto('/#/schedule');
+  await openSchedule(page, '?view=calendar&today=2027-01-20');
   await expect(page.locator('.kind-standup', { hasText: 'Stand-up 1 due 5pm' }).first()).toBeVisible();
   await expect(page.getByText('at 5pm due')).toHaveCount(0);
 });
