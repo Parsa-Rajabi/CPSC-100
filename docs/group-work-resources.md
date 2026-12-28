@@ -49,7 +49,7 @@ The template walks through these sections:
 | Group AI Usage Policy | Which tools are allowed, how output is checked, and consequences for not disclosing AI use |
 | Group Participation and Accountability | Attendance, contribution, response time, meeting deadlines |
 | Group Conflict Resolution | Your internal process, consequences, and repeat infractions |
-| Team Retrospective and Peer Evaluation | Dates for the two required retrospectives (meetings where the team looks back at how it is working), and how feedback stays constructive |
+| Team Retrospective and Peer Evaluation | Dates for the two graded-round retrospectives (meetings where the team looks back at how it is working), and how feedback stays constructive |
 | Signatures | Every member signs to accept the terms and consequences |
 
 ## Start Here
@@ -417,7 +417,7 @@ Rotate the meeting roles each round. Start each retrospective by reviewing the t
 <details open>
 <summary>Team Retrospectives</summary>
 
-Your contract must name dates and times for two required retrospective meetings, one before each graded peer evaluation. Book them when you write the contract, not when the deadline arrives. Use the template in those meetings.
+Your contract must name dates and times for two retrospective meetings, one before each graded peer evaluation. Book them when you write the contract, not when the deadline arrives. Use the template in those meetings.
 
 Run a shorter one any time the team feels stuck. It does not need the template. Suggested agenda:
 

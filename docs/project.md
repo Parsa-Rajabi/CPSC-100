@@ -57,7 +57,31 @@ A stand-up is a short written update: what you did, what is next, and what is bl
 
 ### Retrospectives
 
-A retrospective is a group conversation about how you worked together and what to improve. There are three, and your group submits each one on Canvas.
+A retrospective is a group conversation about how you worked together and what to improve. There are three, and your group submits each one on Canvas. The template and advice are on [Group Work Resources](group-work-resources.md#retrospectives-and-peer-evaluation).
+
+| Round | Due | Late penalty | Taken off |
+| :---- | :-- | :----------- | :-------- |
+| Retrospective 0, practice | Wed Jan 27 | 0.25% per 12 hours | Your group's case study mark |
+| Retrospective 1 | Wed Feb 24 | 1% per 12 hours | Your group's case study mark |
+| Retrospective 2 | Wed Apr 7 | 1% per 12 hours | Your group's viva voce mark |
+
+All three are due at 11:59pm Vancouver time. Part of 12 hours counts as a full 12 hours. Penalties add up, and they are percentage points: 1% off a mark of 85% gives 84%.
+
+Your group must submit every retrospective, including the practice round, even if it is late. The 24-hour limit in [Late Deliverables](syllabus.md#late-deliverables) does not apply to retrospectives. The penalty keeps growing until your group submits it. It comes off your group's mark before your [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula) is applied.
+
+<details>
+<summary>Worked example for late retrospectives</summary>
+
+Your group scores 85% on the case study. Retrospective 0 was 5 hours late, which counts as one 12-hour period. Retrospective 1 was 20 hours late, which counts as two.
+
+| Step | Calculation | Group mark |
+| :--- | :---------- | :--------- |
+| Retrospective 0, one period late | 85 − (1 × 0.25) | 84.75% |
+| Retrospective 1, two periods late | 84.75 − (2 × 1) | 82.75% |
+
+Each member's own multiplier is then applied to 82.75%.
+
+</details>
 
 ### Peer evaluation
 
