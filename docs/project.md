@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 28 | Added what happens when a stand-up is late. |
 | Dec 28 | Added the due time for stand-ups: Fridays at 5pm. |
 | Dec 28 | Posted the Spring 2027 project overview. |
 
@@ -97,6 +98,38 @@ Stand-ups are due **Fridays at 5pm** Vancouver time. Stand-up 8 is due one day e
 Stand-ups are 5% of your course grade, and they are your own mark, not your group's. Stand-ups 1 to 10 count for 0.5% each. Stand-up 0 is practice. It is not marked, but you must still post it.
 
 A stand-up gets full marks if it answers every question, half marks if an answer is missing, and 0 if you do not post it. Every due date is on the [Schedule](schedule.md?view=deadlines&sort=type).
+
+#### Late stand-ups
+
+Your group needs your stand-up while it is still current. If you post late, you still get the marks, but points come off your [peer evaluation](project-peer-evaluation.md) score, which is out of 30.
+
+| When you post | Stand-up marks | Points off |
+| :------------ | :------------- | :--------- |
+| By the due time | Yes | None |
+| Late, by Sunday 11:59pm | Yes | 0.5 |
+| Late, by Tuesday 11:59pm | Yes | 1 |
+| Late, by 5pm on the next Friday | Yes | 1.5 |
+| After that, or never | No | 2 |
+
+- **Stand-ups 1 to 4** affect your Peer evaluation 1 score, which changes your case study video mark.
+- **Stand-ups 5 to 10** affect your Peer evaluation 2 score, which changes your viva voce mark.
+- **Stand-up 0** is practice, so nothing comes off if it is late.
+
+The points add up. The 24-hour limit in [Late Deliverables](syllabus.md#late-deliverables) does not apply to stand-ups.
+
+<details>
+<summary>Worked example for late stand-ups</summary>
+
+Your teammates give you an average of 27 out of 30 in Peer evaluation 2. You posted one stand-up on Saturday (0.5 points off) and one on Monday (1 point off). The others were on time.
+
+| Step | Calculation | Result |
+| :--- | :---------- | :----- |
+| Your score | 27 − 0.5 − 1 | 25.5 out of 30 |
+| Your multiplier | 25.5 ÷ 30 | 0.85, instead of 0.90 |
+
+If your group's viva voce mark is 80%, your own mark is 80 × 0.85 = 68%, instead of 72%.
+
+</details>
 
 ### Retrospectives
 
