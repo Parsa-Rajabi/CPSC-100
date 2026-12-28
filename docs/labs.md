@@ -16,19 +16,19 @@
 Labs are 50 minutes, in person, every Wednesday in ICCS X050. You work alongside your project group and build something your [project](project.md) needs later.
 
 - There are 11 labs, and your best 10 count.
-- Each lab is worth 1 point. You are marked individually, even when you work as a group.
+- Each lab is worth 1 point, in three parts. You are marked individually, even when you work as a group.
 - Attend the section you are registered in.
 
 > [!WARNING]
 > You must attend at least 9 of the 11 labs to pass this course.
 
-Every lab has three parts:
+The three parts of a lab:
 
-| Part | Where | When |
-| :--- | :---- | :--- |
-| Pre-lab | PrairieLearn | Due 11:59pm the night before your lab ([Pre-lab 1](#the-pre-lab) is different) |
-| Lab session | In person, ICCS X050 | Wednesday, in your section |
-| Takeaway | PrairieLearn | Due Thursday at 11:59pm, the day after your lab |
+| Part | Worth | Where | When |
+| :--- | :---- | :---- | :--- |
+| Pre-lab | 0.25 points | PrairieLearn | Due 11:59pm the night before your lab ([Pre-lab 1](#the-pre-lab) is different) |
+| Attendance | 0.5 points | In person, ICCS X050 | Wednesday, in your section |
+| Takeaway | 0.25 points | PrairieLearn | Due Thursday at 11:59pm, the day after your lab |
 
 All times are Vancouver time.
 
@@ -73,7 +73,7 @@ It is due at 11:59pm on the Tuesday before your lab. If you miss that, you can s
 
 ## The takeaway
 
-Every lab ends with a takeaway, a short submission on PrairieLearn. It is due Thursday at 11:59pm, the day after your lab, for every section. It counts toward that lab's grade.
+Every lab ends with a takeaway, a short reflection you submit on PrairieLearn. It is due Thursday at 11:59pm, the day after your lab, for every section. It is worth 0.25 of the lab's 1 point.
 
 The Snap assignment and the Python assignment are separate from the takeaways. In Weeks 3 and 9, you hand in both.
 
