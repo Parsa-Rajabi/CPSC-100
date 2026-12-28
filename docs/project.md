@@ -34,6 +34,8 @@ You will:
 
 Together, the project is 23% of your course grade.
 
+Your [stand-ups](#weekly-stand-ups) and [retrospectives](#retrospectives) count toward your case study video and viva voce marks. We will post how much each one counts before the first graded one.
+
 > [!WARNING]
 > You need to pass the project to pass this course. See the [Passing Criteria](syllabus.md#passing-criteria).
 
