@@ -26,7 +26,7 @@ Every lab has three parts:
 
 | Part | Where | When |
 | :--- | :---- | :--- |
-| Pre-lab | PrairieLearn | Due 11:59pm the night before your lab |
+| Pre-lab | PrairieLearn | Due 11:59pm the night before your lab ([Pre-lab 1](#the-pre-lab) is different) |
 | Lab session | In person, ICCS X050 | Wednesday, in your section |
 | Takeaway | PrairieLearn | Due Thursday at 11:59pm, the day after your lab |
 
@@ -74,6 +74,8 @@ It is due at 11:59pm on the Tuesday before your lab. If you miss that, you can s
 ## The takeaway
 
 Every lab ends with a takeaway, a short submission on PrairieLearn. It is due Thursday at 11:59pm, the day after your lab, for every section. It counts toward that lab's grade.
+
+The Snap assignment and the Python assignment are separate from the takeaways. In Weeks 3 and 9, you hand in both.
 
 ## What to bring
 
