@@ -2,7 +2,7 @@
 
 Department of Computer Science, University of British Columbia (Vancouver, Point Grey Campus)
 
-Fall 2026, Term 1 - CPSC 100 (Section 101) || Computational Thinking (3)
+Spring 2027, Term 2 - CPSC 100 (Section 201) || Computational Thinking (3)
 
 ## Course Instructor
 
@@ -10,11 +10,10 @@ Fall 2026, Term 1 - CPSC 100 (Section 101) || Computational Thinking (3)
   - Email: refer to [Course Communication](communication.md) for details.
   - Office: ICCS 255 
 - Drop-in Hours:
-  - Mondays 2:50-3:50pm SWING 110
-  - Wednesdays 2:50-3:50pm SWING 110
-  - Fridays 2:50-3:20pm SWING 110
+  - Mondays and Wednesdays 4:00-5:00pm in EOS 135
+  - Some weeks are different. The [Schedule](schedule.md) shows every change.
 
-Not sure where ICCS 255 or SWING 110 is? Check the [UBC Map](https://maps.ubc.ca/).
+Not sure where ICCS 255 or EOS 135 is? Check the [UBC Map](https://maps.ubc.ca/).
 
 > [!TIP]
 > Read [Course Communication](communication.md) first. It has the Ed Discussion sign-up link, a flowchart showing where each kind of question should go, and every email address for the teaching team.
@@ -25,8 +24,9 @@ For teaching team profiles, lab section assignments, and TA drop-in hours, see t
 
 Delivery Method: In-person
 
-- Monday, Wednesday, Friday 2:00-3:00pm
-- West Mall Swing Space Building (SWNG), Floor 2, Room 222. [UBC Map](https://maps.ubc.ca/?code=SWNG)
+- Monday, Wednesday, Friday 3:00-4:00pm
+- Earth Sciences Building (ESB), Room 1012. [UBC Map](https://maps.ubc.ca/?code=ESB)
+- Canvas: [CPSC 100 on Canvas](https://canvas.ubc.ca/courses/199939). You submit project work here. Labs and stand-ups are on PrairieLearn.
 
 > [!WARNING]
 > This course requires significant commitment for both the teaching team and the students! See below:
@@ -79,15 +79,24 @@ Each of these is practiced in class and in lab, and assessed through the quizzes
 
 ## Course Evaluation
 
-Each component has its own page with the full details. Click through for format, grading, and what to do if you miss something.
+Click an item to open the page with its details.
 
-| Item                                 | Weight |      Schedule      |
-| :--------------------------------------- | :--------: | :--------------------: |
-| [Course Participation](participation.md) |     2%     |        In-class        |
-| [Labs](labs.md)                          |     8%     | Wednesdays + Thursdays |
-| [Project](project.md)                    |    30%     |  Throughout Semester   |
-| [Quizzes](quizzes.md)                    |    40%     | Wednesdays + Thursdays |
-| [Final Exam](final.md)                   |    20%     |  Sat Dec 19, 8:30am   |
+| Item | Weight | When |
+| :--- | :----- | :--- |
+| [Lecture participation](participation.md) | 2.5% | In class |
+| [Lab](labs.md) | 2.5% | Wednesdays |
+| [Snap assignment](labs.md) | 1% | Due Thu Jan 21 |
+| [Python assignment](labs.md) | 1% | Due Thu Mar 4 |
+| [AI detector report](project.md) | 3% | Due Tue Feb 2 |
+| [Case study video project](project.md) | 5% | Due Mon Feb 22 |
+| [Web application project](project.md) | 5% | Due Tue Mar 23 |
+| [Viva voce presentation](project.md) | 10% | One of Apr 5, 7 or 9 |
+| [Quizzes](quizzes.md) | 50% | See the [Schedule](schedule.md) |
+| [Final exam](final.md) | 20% | Between Apr 16 and 27, date to be announced |
+
+The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions. Your stand-ups and retrospectives count toward your case study video and viva voce marks. We will post how much each one counts on the [Project](project.md) page before the first graded one.
+
+There are six quizzes. Your lowest one is dropped, and the other five count for 10% each.
 
 *Note: the course evaluation is subject to change until the end of the first week of classes. After this date, the evaluation will be considered final. Any changes will be communicated using a changelog.*
 
@@ -121,7 +130,7 @@ The project is a semester-long group assignment. Full details are on the [Projec
 
 To pass this course, you must:
 
-- attend at least 7 of the 9 graded labs in person
+- attend at least 9 of the 11 labs in person
 - achieve a passing grade (>50%) on the final exam
 - achieve a passing grade (>50%) on the course project
 - attend and participate in the project viva voce in person
@@ -154,15 +163,19 @@ More details here: https://students.ubc.ca/enrolment/courses/grades/
 
 Source: https://vancouver.calendar.ubc.ca/dates-and-deadlines
 
-|            Event             |           Date            |
-| :--------------------------: | :-----------------------: |
-|     First day of classes     |  Wednesday, Sept 9, 2026  |
-| Last day to drop without a W |   Monday, Sept 21, 2026   |
-|        Midterm Break         |     Nov 9 – 11, 2026      |
-|           Last lab           | Dec 2 (Wed) / Dec 3 (Thu) |
-|         Last lecture         |    Monday, Dec 7, 2026    |
-|      Final exam period       |      Dec 11-22, 2026      |
-|   [Final exam](final.md)     | Saturday, Dec 19, 2026, 8:30am |
+| Event | Date |
+| :---- | :--- |
+| First day of classes | Wed Jan 6, 2027 |
+| Last day to add the course | Fri Jan 8, 2027 |
+| First lab | Wed Jan 13, 2027 |
+| Last day to drop without a W | Mon Jan 18, 2027 |
+| Family Day and Reading Break, no classes | Feb 15 to 19, 2027 |
+| Good Friday, no class | Fri Mar 26, 2027 |
+| Easter Monday, no class | Mon Mar 29, 2027 |
+| Last lab | Wed Mar 31, 2027 |
+| Last day of classes | Mon Apr 12, 2027 |
+| Final exam period | Apr 16 to 27, 2027 |
+| [Final exam](final.md) | To be announced |
 
 A week-by-week view of lecture topics, labs, and deliverables is on the [Schedule](schedule.md) page.
 
@@ -204,7 +217,7 @@ For practical guidance on completing the group contract, setting team expectatio
 
 In addition to all university rules, regulations, and academic guidelines, the following policies will hold in CPSC 100:
 
-- Attendance and prompt arrival is expected at all classes and labs. In addition, there will be participation marks for in-class and lab activities.
+- Attendance and prompt arrival is expected at all classes and labs. Lecture participation and labs are marked separately.
 - If you submit it, you should be able to explain it. This applies no matter where the work came from: a teammate, a classmate, documentation, a tutorial, or an AI tool. Being able to explain your own submitted work is the baseline expectation in this course.
 - Make-up assessments are not offered for ordinary absences. Built-in flexibility covers short-term disruption; serious circumstances go through the [academic concession](#academic-concessions) process.
 
@@ -275,7 +288,7 @@ Start early. Registration with the Centre is a multi-step process and can take s
 
 1. Register with the Centre for Accessibility. You must be registered before you can request accommodations.
 2. Send your Letter of Accommodation (LOA). Once registered, you send your LOA to your instructors through [Clockwork](https://students.ubc.ca/about-student-services/centre-for-accessibility/after-registering-with-the-centre-for-accessibility), the Centre's online portal. Do this as soon as possible, and preferably within the first two weeks of class. Sending your LOA is also what unlocks exam booking and note-taker services.
-3. Upload a copy of your LOA to Canvas, using [this assignment](https://canvas.ubc.ca/courses/190791/assignments/2578823). Clockwork delivers your letter to the instructor, but a copy on Canvas keeps it on file for the teaching team, who arrange the day-to-day accommodations in lab.
+3. Upload a copy of your LOA to the Letter of Accommodation assignment on [Canvas](https://canvas.ubc.ca/courses/199939/assignments). Clockwork delivers your letter to the instructor, but a copy on Canvas keeps it on file for the teaching team, who arrange the day-to-day accommodations in lab.
 4. Book your own accommodated sittings. For quizzes this happens in ORCA, described below. For the final exam, the steps will be announced with its format on the [Final Exam](final.md) page.
 
 #### Accommodated sittings in ORCA
@@ -340,7 +353,7 @@ UBC Faculty of Science recognizes that experiencing a challenging emergency or u
 
 If you experience an emergency or unanticipated event that is impacting your ability to meet academic commitments, please refer to the [Science Academic Concessions Process](https://students.ubc.ca/enrolment/academic-learning-resources/academic-concessions/) for guidance on how to proceed. This resource provides information on the types of support available, the process for requesting concessions, and the documentation required.
 
-For in-term concessions, please complete this [Student Declaration of Academic Concession Form](https://parsa-rajabi.github.io/CPSC-100/assets/academic-concession.pdf) and submit it, alongside any supporting documentation, using [this Canvas assignment](https://canvas.ubc.ca/courses/190791/assignments/2578828).
+For in-term concessions, please complete this [Student Declaration of Academic Concession Form](https://parsa-rajabi.github.io/CPSC-100/assets/academic-concession.pdf) and submit it, alongside any supporting documentation, using the Academic Concession assignment on [Canvas](https://canvas.ubc.ca/courses/199939/assignments).
 
 ### Remarking Policy
 
