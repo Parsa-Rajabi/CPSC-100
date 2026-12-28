@@ -87,7 +87,7 @@ test('drop-in hours are above the calendar, and on every day that has them', asy
 test('every deadline says where to submit it', async ({ page }) => {
   await openSchedule(page, '?view=deadlines&sort=date&today=2027-01-01');
   const row = (text) => page.locator('.deadlines .deadline-item', { hasText: text }).first().locator('.place');
-  for (const [text, place] of [['Pre-lab 2', 'PrairieLearn'], ['Case study video', 'Canvas'], ['Stand-up 1', 'Ed Discussion'], ['Peer evaluation 1', 'iPeer']]) {
+  for (const [text, place] of [['Pre-lab 2', 'PrairieLearn'], ['Case study video', 'Canvas'], ['Stand-up 1', 'PrairieLearn'], ['Peer evaluation 1', 'iPeer']]) {
     await expect(row(text)).toHaveText(place);
   }
   await expect(page.locator('.deadlines .deadline-item:not(.kind-exam):not(:has(.place))')).toHaveCount(0);

@@ -154,12 +154,12 @@ for (const device of ['light', 'dark']) {
       problems.push(...report.problems.map((p) => route + ': ' + p));
     }
     expect(problems).toEqual([]);
-    expect(checked, 'links checked').toBeGreaterThan(300);
+    expect(checked, 'links checked').toBeGreaterThan(150);
     expect(errors).toEqual([]);
   });
 
   test(device + ' theme: sidebar and top menu links are 4.5:1', async ({ page }) => {
-    await openSite(page, { device, hash: '#/project-2' });
+    await openSite(page, { device, hash: '#/project' });
     const report = await page.evaluate(auditLinks, { selector: '.sidebar-nav a, .app-nav a', underline: false, blue: false });
     expect(report.problems).toEqual([]);
     expect(report.checked).toBeGreaterThan(20);
@@ -167,7 +167,7 @@ for (const device of ['light', 'dark']) {
 }
 
 test('the body link colour is the one custom.css sets, in both themes', async ({ page }) => {
-  await openSite(page, { hash: '#/project-2' });
+  await openSite(page, { hash: '#/project' });
   const first = page.locator('.markdown-section > ul a').first();
   await expect(first).toHaveCSS('color', LINK.light);
   await expect(first).toHaveCSS('text-decoration-line', 'underline');
@@ -177,7 +177,7 @@ test('the body link colour is the one custom.css sets, in both themes', async ({
 });
 
 test('the Dark mode switch sits under the search box and changes the theme at once', async ({ page }) => {
-  const errors = await openSite(page, { hash: '#/project-2' });
+  const errors = await openSite(page, { hash: '#/project' });
   const toggle = dark(page);
   await expect(toggle).toBeVisible();
   await expect(toggle).toHaveAttribute('aria-checked', 'false');
@@ -248,7 +248,7 @@ test('a saved choice outlasts a change in the device setting', async ({ page }) 
 
 test('the switch is added once, and stays as students move between pages', async ({ page }) => {
   await openSite(page);
-  for (const route of ['#/schedule', '#/project-2', '#/communication', '#/syllabus']) {
+  for (const route of ['#/schedule', '#/project', '#/communication', '#/syllabus']) {
     await goTo(page, route);
   }
   await expect(page.locator('.theme-switch')).toHaveCount(1);

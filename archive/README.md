@@ -18,7 +18,19 @@ temporarily and is **expected to go back**, not retired.
 | ---- | ---------------- |
 | `pending/project-academic-integrity.md` | The project page's fabrication and AI section. Reinstate once the AI policy is finalised. |
 
-## Fall 2026 project detail pages
+## 2026W1 (Fall 2026)
+
+Every page of the site as it was at the end of the term, in `2026w1/`, copied from the `fall-2026`
+tag. The full site, with its styles, images and Card Demos, is on that tag. Links between the pages
+work here, but links to images and PDFs may not. The project photos and the viva voce rubric are in
+`2026w1/project-resources/`.
+
+The project pages were taken off the site for Spring 2027 and replaced with one overview page:
+`project-1.md`, `project-2.md`, `project-2a.md`, `project-2b.md`, `project-2c.md` and
+`html-and-javascript.md`.
+
+## Fall 2026 early project drafts
+
 
 `project-1.md` and `project-2.md` were pulled from `docs/` in September 2026 and replaced by a
 single high-level [`docs/project.md`](../docs/project.md), because the part-by-part

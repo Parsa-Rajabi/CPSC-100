@@ -28,7 +28,7 @@
     registration: 'Add/drop', hours: 'Drop-in hours' };
   // Where each kind is handed in, or taken. Change a place here and every view follows.
   var PLACES = { quiz: 'ORCA', viewing: 'ORCA', lab: 'PrairieLearn', project: 'Canvas', retrospective: 'Canvas',
-    standup: 'Ed Discussion', peer: 'iPeer', registration: 'Workday' };
+    standup: 'PrairieLearn', peer: 'iPeer', registration: 'Workday' };
   var HINT = 'Point at a pre-lab or a quiz viewing to see the days it is open.';
   var VIEW_KEY = 'cpsc100.schedule-view';
   var SORT_KEY = 'cpsc100.schedule-sort';
