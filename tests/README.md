@@ -23,17 +23,11 @@ Run `npm test` before merging any change to `docs/demos/`. After a change to
 
 ## On GitHub
 
-`.github/workflows/card-demos.yml` runs every test on pull requests and pushes to `main`,
-but only when one of these changes: `docs/demos/`, `tests/`, the workflow itself, or the
-Card Demos line in `docs/_sidebar.md` and the lines around it. Edits to other course pages
-and the rest of the sidebar do not run it. To run it anyway, for example after updating
-docsify, start it by hand from the Actions tab.
+No tests start on GitHub by themselves. Run the tests on your own computer before merging. The two
+workflows, `card-demos.yml` and `wrapped.yml` in `.github/workflows/`, start only by hand, from
+the Actions tab.
 
-A pull request that changes `docs/index.html` or `docs/assets/css/` (and nothing above) runs
-one smaller job instead: the unit tests, then `site.spec.js` and `theme.spec.js` in Chromium.
-It never runs on a push to `main`.
-
-It runs inside Playwright's own Linux image, the same version as `package.json`, with one
+They run inside Playwright's own Linux image, the same version as `package.json`, with one
 job each for Chromium, Firefox and WebKit (the engine behind Safari on iPhones).
 When a run fails, its screenshots, traces and error details are attached to the run as
 `test-results`.
@@ -125,7 +119,7 @@ after a deliberate change, either run the update inside the same image as GitHub
 docker run --rm -v "$PWD/..":/work -v /work/tests/node_modules -w /work/tests mcr.microsoft.com/playwright:v1.61.1-noble sh -c "npm ci && npm run test:update-screenshots"
 ```
 
-or push the change: the failed run attaches the new images under `test-results`, to look
+or push the change and start the workflow by hand: the failed run attaches the new images under `test-results`, to look
 at and then commit.
 
 ## Firefox and Safari
