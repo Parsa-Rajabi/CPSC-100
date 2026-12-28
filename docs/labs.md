@@ -15,6 +15,9 @@
 
 Labs are 50 minutes, in person, every Wednesday in ICCS X050. You work alongside your project group and build something your [project](project.md) needs later.
 
+> [!NOTE]
+> There is no lab on Wednesday, Jan 6. Labs start on Wednesday, Jan 13.
+
 - There are 11 labs, and your best 10 count.
 - Each lab is worth 1 point, in three parts. You are marked individually, even when you work as a group.
 - Attend the section you are registered in.
@@ -47,6 +50,7 @@ All sections meet in ICCS X050, in the basement ([map](https://maps.ubc.ca/?code
 
 | Week | Lab | Wednesday | Focus | Reflection due |
 | :--: | :-: | :-------- | :---- | :----------- |
+| 1 | *none* | *Jan 6* | *No lab, labs start Jan 13* | *None* |
 | 2 | 1 | Jan 13 | Group formation | Jan 14 |
 | 3 | 2 | Jan 20 | Snap assignment | Jan 21 |
 | 4 | 3 | Jan 27 | AI detector experiment | Jan 28 |

@@ -1465,6 +1465,12 @@ body .markdown-section {
     box-shadow: inset 0 0 0 1px var(--rule);
 }
 
+/* "No lab" has an outline and no fill, so it does not look like a lab day. */
+.markdown-section .schedule .calendar-items .kind.kind-lab.changed {
+    background: none;
+    box-shadow: inset 0 0 0 1px var(--ink);
+}
+
 /* Days that are over go grey and keep only their coloured shape, so what is left stands out. */
 .markdown-section .schedule .past .calendar-items li {
     color: var(--quiet);

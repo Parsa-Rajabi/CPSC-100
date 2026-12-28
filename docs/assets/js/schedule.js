@@ -149,7 +149,8 @@
           spans.push({ start: dateOf(days[0]), end: dateOf(days[1]), kind: kind, text: text.split(',')[0] });
         } else if (label === 'Lab') {
           kind = 'lab';
-          add(addDays(monday, 2), kind, text); // Every lab section meets on Wednesday.
+          var lab = add(addDays(monday, 2), kind, text); // Every lab section meets on Wednesday.
+          lab.none = lab.changed = /^No lab/.test(text); // An outline, and no lab mark on a phone.
         } else if (label === 'Drop-in hours') {
           // "Mon and Wed 4-5pm in EOS 135", "Mon 4-5pm on Zoom" or "None on Mon and Wed".
           kind = 'hours';
@@ -518,7 +519,7 @@
       pick.addEventListener('click', function () { select(date); });
       var marks = element('div', 'calendar-marks');
       items.forEach(function (entry) {
-        if (KINDS[entry.kind]) marks.appendChild(element('span', 'kind kind-' + entry.kind));
+        if (KINDS[entry.kind] && !entry.none) marks.appendChild(element('span', 'kind kind-' + entry.kind));
       });
 
       var lecture = items.find(function (entry) { return entry.inClass; });

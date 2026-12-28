@@ -84,6 +84,17 @@ test('drop-in hours are above the calendar, and on every day that has them', asy
   await expect(page.locator('.calendar-items .kind-hours', { hasText: 'No drop-in' })).toHaveCount(2);
 });
 
+test('Wed Jan 6 says there is no lab, and has no lab mark on a phone', async ({ page }) => {
+  await openSchedule(page, '?view=calendar&today=2027-01-04');
+  const day = page.locator('td[data-day="2027-01-06"]');
+  await expect(day.locator('.calendar-items .kind-lab')).toHaveText('No lab, labs start Wed Jan 13');
+  await expect(day.locator('.calendar-marks .kind-lab')).toHaveCount(0);
+  await expect(page.locator('td[data-day="2027-01-13"] .calendar-marks .kind-lab')).toHaveCount(2); // Lab 1 and its pre-lab.
+  await page.setViewportSize({ width: 375, height: 800 });
+  await day.getByRole('button').first().click();
+  await expect(page.locator('.calendar-detail')).toContainText('No lab, labs start Wed Jan 13');
+});
+
 test('every deadline says where to submit it', async ({ page }) => {
   await openSchedule(page, '?view=deadlines&sort=date&today=2027-01-01');
   const row = (text) => page.locator('.deadlines .deadline-item', { hasText: text }).first().locator('.place');
