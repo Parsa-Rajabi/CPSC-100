@@ -1466,7 +1466,7 @@ body .markdown-section {
 }
 
 /* "No lab" has an outline and no fill, so it does not look like a lab day. */
-.markdown-section .schedule .calendar-items .kind.kind-lab.changed {
+.markdown-section .schedule td:not(.past) .calendar-items .kind-lab.changed {
     background: none;
     box-shadow: inset 0 0 0 1px var(--ink);
 }
