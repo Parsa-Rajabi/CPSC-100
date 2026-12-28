@@ -16,19 +16,19 @@
 Labs are 50 minutes, in person, every Wednesday in ICCS X050. You work alongside your project group and build something your [project](project.md) needs later.
 
 - There are 11 labs, and your best 10 count.
-- Each lab is worth 1 point. You are marked individually, even when you work as a group.
+- Each lab is worth 1 point, in three parts. You are marked individually, even when you work as a group.
 - Attend the section you are registered in.
 
 > [!WARNING]
 > You must attend at least 9 of the 11 labs to pass this course.
 
-Every lab has three parts:
+The three parts of a lab:
 
-| Part | Where | When |
-| :--- | :---- | :--- |
-| Pre-lab | PrairieLearn | Due 11:59pm the night before your lab ([Pre-lab 1](#the-pre-lab) is different) |
-| Lab session | In person, ICCS X050 | Wednesday, in your section |
-| Takeaway | PrairieLearn | Due Thursday at 11:59pm, the day after your lab |
+| Part | Worth | Where | When |
+| :--- | :---- | :---- | :--- |
+| Pre-lab | 0.25 points | PrairieLearn | Due 11:59pm the night before your lab ([Pre-lab 1](#the-pre-lab) is different) |
+| Attendance | 0.5 points | In person, ICCS X050 | Wednesday, in your section |
+| Takeaway | 0.25 points | PrairieLearn | Due Thursday at 11:59pm, the day after your lab |
 
 All times are Vancouver time.
 
@@ -66,14 +66,14 @@ Pre-lab dates and every other deadline are on the [Schedule](schedule.md) page.
 
 The pre-lab is a short set of questions on PrairieLearn that gets you ready to work with your group. It is part of your lab grade, worth 0.25 of the lab's 1 point. It is marked for completion, so any answers you submit count.
 
-It is due at 11:59pm on the Tuesday before your lab. If you miss that, you can still do it until your own section starts, for 25% off. Once your section starts, it closes. That is 10:00am for L2B, 11:00am for L2C, 12:00pm for L2D and 5:00pm for L2E.
+It is due at 11:59pm on the Tuesday before your lab. If you miss that, you can still do it until your own section starts, for 25% off the pre-lab's points. Once your section starts, it closes. That is 10:00am for L2B, 11:00am for L2C, 12:00pm for L2D and 5:00pm for L2E.
 
 > [!NOTE]
-> Pre-lab 1 is different, because it is the first one. It is due Wednesday, Jan 13 at 11:59pm. You can hand it in late until Thursday, Jan 14 at 11:59pm for 25% off, or until Friday, Jan 15 at 11:59pm for 50% off. After that, it is worth 0.
+> Pre-lab 1 is different, because it is the first one. It is due Wednesday, Jan 13 at 11:59pm. You can hand it in late until Thursday, Jan 14 at 11:59pm for 25% off its points, or until Friday, Jan 15 at 11:59pm for 50% off. After that, it is worth 0.
 
 ## The takeaway
 
-Every lab ends with a takeaway, a short submission on PrairieLearn. It is due Thursday at 11:59pm, the day after your lab, for every section. It counts toward that lab's grade.
+Every lab ends with a takeaway, a short reflection you submit on PrairieLearn. It is due Thursday at 11:59pm, the day after your lab, for every section. It is worth 0.25 of the lab's 1 point. It reflects on the session, so you can only submit it if you attended.
 
 The Snap assignment and the Python assignment are separate from the takeaways. In Weeks 3 and 9, you hand in both.
 
@@ -100,19 +100,21 @@ If your account does not work:
 
 ## Attendance and late arrival
 
+If you miss a lab, you lose its attendance and takeaway points, 0.75 in total. You can still earn the 0.25 for its pre-lab.
+
 Your lowest lab is dropped, so missing one lab costs you nothing. You don't need to email us or ask first.
 
-- **Miss a second lab:** you still meet the attendance requirement, but that lab counts as 0.
+- **Miss a second lab:** you still meet the attendance requirement, but the lost points count.
 - **Miss a third lab:** you have attended fewer than 9, so your final grade is 45% or less.
 
-You have 3 minutes to settle in before you count as late. After that, arriving late costs you points, because your group is waiting for you. You also get one free late arrival for the whole term, and you don't need to explain it.
+You have 3 minutes to settle in before you count as late. After that, arriving late costs you points, because your group is waiting for you. You also get one free late arrival for the whole term, up to 25 minutes after the start, and you don't need to explain it.
 
 | When you arrive | Cost |
 | :-------------- | :--- |
 | Up to 3 minutes after the start | None |
-| 3 to 10 minutes late | 0.25 points |
-| 10 to 25 minutes late | 0.5 points |
-| More than 25 minutes late | 1 point, the whole lab |
+| More than 3, up to 10 minutes after the start | 0.25 points |
+| More than 10, up to 25 minutes after the start | 0.5 points |
+| More than 25 minutes after the start | Counts as missing the lab |
 
 Lab attendance does not affect [Course Participation](participation.md), which is only about lectures.
 
