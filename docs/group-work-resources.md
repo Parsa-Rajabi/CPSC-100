@@ -38,7 +38,7 @@ You complete the contract once, early in the term, and then use it all term. Wor
 - The template has a changelog, which is a dated list of changes. Start at Version 1.0 with the date. Add an entry whenever you revise the contract.
 
 > [!ATTENTION]
-> You cannot move ahead with the group project until your TA (teaching assistant) has approved your contract. Your group gets one free revision. A late contract costs marks on Project 1 Part B, and so does each re-submission after the free one. See [Project](project.md#group-contract) for the penalties.
+> You cannot move ahead with the group project until your TA (teaching assistant) has approved your contract. Your group gets one free revision. A late contract costs marks on Project 1 Part B, and so does each re-submission after the free one. The penalties will be on the [Project](project.md#group-contract) page.
 
 The template walks through these sections:
 
@@ -388,7 +388,7 @@ Useful message template:
 
 ## Retrospectives and Peer Evaluation
 
-A retrospective is a group conversation about how you worked together and what to improve next time. Your group submits three, each on the same day as a round of peer evaluation. The first is a practice round about completing the group contract. The due dates are on [Project](project.md#retrospectives).
+A retrospective is a group conversation about how you worked together and what to improve next time. Your group submits three, each due the day before a round of peer evaluation. The first is a practice round about completing the group contract. The due dates are on the [Schedule](schedule.md).
 
 - Plan for 30 to 45 minutes. Take longer if you need to. No step has a time limit.
 - Fill in one shared copy of the template. Short bullet points are enough.

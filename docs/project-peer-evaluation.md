@@ -23,13 +23,13 @@ This course includes a lot of team project work. We will use project peer evalua
 | :------ | :--------- | :------------------------------------- | :-------------- |
 | iPeer 0 | Thu Oct 1  | Group formation and the group contract | No. Practice round, but required |
 | iPeer 1 | Thu Oct 29 | [Project 1](project.md), Parts B and C | Yes             |
-| iPeer 2 | Thu Dec 3  | [Project 2](project-2.md), Parts B and C | Yes             |
+| iPeer 2 | Thu Dec 3  | [Project 2](project.md), Parts B and C | Yes             |
 
 All three are due at 11:59pm Pacific. The [Schedule](schedule.md) page shows them alongside everything else due that week.
 
 The graded rounds count for marks. They apply a peer evaluation multiplier to each student's milestone grade. A multiplier is a number that your grade gets multiplied by.
 
-In iPeer 1 and iPeer 2, rate each teammate's contribution across Parts B and C of that project, since both are group work. The multiplier applies to your whole Part C mark: the report and video or viva voce, your stand-ups, and the retrospective. Parts A and B are not multiplied. The steps are on the Project page, under [Your individual Part C mark](project.md#your-individual-part-c-mark).
+In iPeer 1 and iPeer 2, rate each teammate's contribution across Parts B and C of that project, since both are group work. The multiplier applies to your whole Part C mark: the report and video or viva voce, your stand-ups, and the retrospective. Parts A and B are not multiplied. The steps will be on the [Project](project.md) page.
 
 The purpose of this policy is to recognize meaningful contribution, reliability, collaboration, and professionalism in team-based work. Peer evaluation is not meant to reward popularity or penalize personality differences. It is meant to help the teaching team work out how the work was actually shared within the group.
 
@@ -160,7 +160,7 @@ So after the late penalty, the student's individual grade for that milestone wou
 
 ### Arriving late to the viva voce
 
-If you arrive at your [Project 2 viva voce](project-2c.md#late-policy) after we say go, you lose
+If you arrive at your Project 2 viva voce after we say go, you lose
 1.5 points from your iPeer 2 score. That lowers your peer evaluation multiplier by 0.05.
 
 Using the same scenario above, an average score of 26.25/30 becomes 24.75/30, and the multiplier

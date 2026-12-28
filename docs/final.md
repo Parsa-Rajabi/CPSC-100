@@ -81,7 +81,7 @@ the final exam.
 | Practice session | When |
 | :--------------- | :--- |
 | [Pre-lab 9 LockDown Browser check](labs.md#the-pre-lab) | Online, on your own, until Thu Nov 26, 2:00pm |
-| [Lab 9 best project vote](project-2c.md#best-project-bonus) | In your Lab 9, Nov 25 / 26 |
+| Lab 9 best project vote | In your Lab 9, Nov 25 / 26 |
 
 1. Restart your laptop.
 2. Open your usual web browser, and nothing else.
