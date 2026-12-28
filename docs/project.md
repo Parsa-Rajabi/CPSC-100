@@ -61,18 +61,18 @@ A retrospective is a group conversation about how you worked together and what t
 
 | Round | Due | Late penalty | Taken off |
 | :---- | :-- | :----------- | :-------- |
-| Retrospective 0, practice | Wed Jan 27 | 0.25% | Your group's case study mark |
-| Retrospective 1 | Wed Feb 24 | 1% | Your group's case study mark |
-| Retrospective 2 | Wed Apr 7 | 1% | Your group's viva voce mark |
+| Retrospective 0, practice | Wed Jan 27 | 0.25% per 12 hours | Your group's case study mark |
+| Retrospective 1 | Wed Feb 24 | 1% per 12 hours | Your group's case study mark |
+| Retrospective 2 | Wed Apr 7 | 1% per 12 hours | Your group's viva voce mark |
 
-All three are due at 11:59pm Vancouver time. The late penalty is for every 12 hours late, or part of 12 hours, and it is in percentage points.
+All three are due at 11:59pm Vancouver time. Part of 12 hours counts as a full 12 hours. Penalties add up, and they are percentage points: 1% off a mark of 85% gives 84%.
 
-Your group must submit every retrospective, including the practice round, even if it is late. The penalty keeps growing until your group submits it. It comes off your group's mark before your [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula) is applied.
+Your group must submit every retrospective, including the practice round, even if it is late. The 24-hour limit in [Late Deliverables](syllabus.md#late-deliverables) does not apply to retrospectives. The penalty keeps growing until your group submits it. It comes off your group's mark before your [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula) is applied.
 
 <details>
 <summary>Worked example for late retrospectives</summary>
 
-Your group scores 85% on the case study. You submitted Retrospective 0 5 hours late, which counts as one 12-hour period. You submitted Retrospective 1 20 hours late, which counts as two.
+Your group scores 85% on the case study. Retrospective 0 was 5 hours late, which counts as one 12-hour period. Retrospective 1 was 20 hours late, which counts as two.
 
 | Step | Calculation | Group mark |
 | :--- | :---------- | :--------- |
