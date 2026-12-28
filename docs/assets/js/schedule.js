@@ -223,7 +223,9 @@
   }
 
   function calendarText(entry) {
-    return entry.due && !/(closes|deadline)$/.test(entry.text) ? entry.text + ' due' : entry.text;
+    if (!entry.due || /(closes|deadline)$/.test(entry.text)) return entry.text;
+    // "Stand-up 1 at 5pm" reads "Stand-up 1 due 5pm".
+    return / at [\d:]+[ap]m$/.test(entry.text) ? entry.text.replace(/ at (?=[\d:]+[ap]m$)/, ' due ') : entry.text + ' due';
   }
 
   function lastWord(span) {
