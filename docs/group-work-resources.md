@@ -388,7 +388,7 @@ Useful message template:
 
 ## Retrospectives and Peer Evaluation
 
-A retrospective is a group conversation about how you worked together and what to improve next time. Your group submits three, each on the same day as a round of peer evaluation. The first is a practice round about completing the group contract. The due dates are on the [Schedule](schedule.md).
+A retrospective is a group conversation about how you worked together and what to improve next time. Your group submits three, each due the day before a round of peer evaluation. The first is a practice round about completing the group contract. The due dates are on the [Schedule](schedule.md).
 
 - Plan for 30 to 45 minutes. Take longer if you need to. No step has a time limit.
 - Fill in one shared copy of the template. Short bullet points are enough.
