@@ -26,7 +26,7 @@ Ask yourself, “What am I trying to achieve by sending this email?” Emails fl
 
 - Course logistics? Consult the syllabus.
 - Missed class? Connect with a friend for what you missed.
-- Homework help? Try resources (like Piazza) first. If you still need help, consider waiting until your instructor’s office hours.
+- Homework help? Try resources (like Piazza) first. If you still need help, consider waiting until your instructor’s drop-in hours.
 - In-depth questions or a long discussion? Schedule a meeting instead.
 
 Pro Tip: Run your email inquiry by a trusted friend for feedback.
