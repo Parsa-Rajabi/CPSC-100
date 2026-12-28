@@ -41,14 +41,14 @@ Your [weekly stand-ups](#weekly-stand-ups) are a separate 5% of your course grad
 
 ## How your marks are worked out
 
-The AI detector report and the web application each get one group mark.
+The AI detector report and the web application each get one group mark. Everyone in the group gets that same mark.
 
 The case study video and the viva voce also get a group mark, made of two parts:
 
 - **95%** is the video or the viva voce itself.
 - **5%** is your group's retrospective: Retrospective 1 for the video, Retrospective 2 for the viva voce.
 
-A retrospective gets 100% if it answers every question, 50% if an answer is missing, and 0% if your group does not submit it. Retrospective 0 is practice. It is not marked, but your group must still submit it, and there is a penalty if it is [late](#retrospectives).
+A retrospective gets 100% if it answers every question, 50% if an answer is missing, and 0% if your group does not submit it. A late retrospective is still marked this way, and the [late penalty](#retrospectives) is taken off as well. Retrospective 0 is practice. It is not marked, but your group must still submit it, and there is a small penalty if it is late.
 
 Your group mark is then multiplied by your own [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula). This is why teammates can get different marks for the video and the viva voce.
 
@@ -112,7 +112,7 @@ Your group must submit every retrospective, including the practice round, even i
 <details>
 <summary>Worked example for late retrospectives</summary>
 
-Your group's case study mark is 85%. Retrospective 0 was 5 hours late, which counts as one 12-hour period. Retrospective 1 was 20 hours late, which counts as two.
+Your group's case study mark is 85%, with Retrospective 1 already counted in it. Retrospective 0 was 5 hours late, which counts as one 12-hour period. Retrospective 1 was 20 hours late, which counts as two.
 
 | Step | Calculation | Group mark |
 | :--- | :---------- | :--------- |
