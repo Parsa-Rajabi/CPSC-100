@@ -34,50 +34,33 @@ You will:
 
 Together, the project is 23% of your course grade.
 
-Your [stand-ups](#weekly-stand-ups) and [retrospectives](#retrospectives) count toward your case study video and viva voce marks. See [How your marks are worked out](#how-your-marks-are-worked-out).
+Your [weekly stand-ups](#weekly-stand-ups) are a separate 5% of your course grade.
 
 > [!WARNING]
 > You need to pass the project to pass this course. See the [Passing Criteria](syllabus.md#passing-criteria).
 
 ## How your marks are worked out
 
-The AI detector report and the web application each get one group mark. The case study video project and the viva voce presentation each have three parts:
+The AI detector report and the web application each get one group mark.
 
-| Part | Share | Whose work |
-| :--- | :---- | :--------- |
-| The video, or the viva voce | 90% | Your group's |
-| Stand-ups | 5% | Your own |
-| Retrospective | 5% | Your group's |
+The case study video and the viva voce also get a group mark, made of two parts:
 
-- **Case study video project:** counts Stand-ups 1 to 4 and Retrospective 1.
-- **Viva voce presentation:** counts Stand-ups 5 to 10 and Retrospective 2.
+- **95%** is the video or the viva voce itself.
+- **5%** is your group's retrospective: Retrospective 1 for the video, Retrospective 2 for the viva voce.
 
-Stand-up 0 and Retrospective 0 are practice. They are not marked, but you must still do them.
+A retrospective gets 100% if it answers every question, 50% if an answer is missing, and 0% if your group does not submit it. Retrospective 0 is practice. It is not marked, but your group must still submit it, and there is a penalty if it is [late](#retrospectives).
 
-Each stand-up and retrospective is marked complete (100%), partial (50%) or incomplete (0%):
-
-- **Complete:** it answers every question.
-- **Partial:** it is missing an answer.
-- **Incomplete:** it was not submitted.
-
-For the case study video and the viva voce, your own mark can be different from your teammates' marks. We work it out in this order:
-
-1. Add up the three parts.
-2. Subtract any [late retrospective](#retrospectives) penalty.
-3. Multiply by your [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula).
-4. For the case study video only, subtract any penalty for a [late Peer evaluation 0](project-peer-evaluation.md#late-peer-evaluations).
+Your group mark is then multiplied by your own [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula). This is why teammates can get different marks for the video and the viva voce.
 
 <details>
 <summary>Worked example for the case study video</summary>
 
-Your group's video scores 85%, and Retrospective 1 is complete. You posted all four stand-ups, but one was missing an answer, so your stand-ups score (100 + 100 + 100 + 50) ÷ 4 = 87.5%. Your multiplier is 0.95, and nothing was late.
+Your group's video scores 85%, and Retrospective 1 answers every question. Nothing was late, and your multiplier is 0.95.
 
 | Step | Calculation | Result |
 | :--- | :---------- | :----- |
-| Add up the parts | (0.90 × 85) + (0.05 × 87.5) + (0.05 × 100) | 85.875% |
-| Multiplier | 85.875 × 0.95 | 81.58% |
-
-The case study video project is 5% of your course grade, so this adds 5 × 0.8158 = 4.08% to your course grade.
+| Group mark | (0.95 × 85) + (0.05 × 100) | 85.75% |
+| Your own mark | 85.75 × 0.95 | 81.46% |
 
 </details>
 
@@ -108,6 +91,10 @@ These are percentage points. For example, your group scores 85% on the AI detect
 
 A stand-up is a short written update: what you did, what is next, and what is blocking you. You post one most weeks, on PrairieLearn.
 
+Stand-ups are 5% of your course grade, and they are your own mark, not your group's. Stand-ups 1 to 10 count for 0.5% each. Stand-up 0 is practice. It is not marked, but you must still post it.
+
+A stand-up gets full marks if it answers every question, half marks if an answer is missing, and 0 if you do not post it. Every due date is on the [Schedule](schedule.md?view=deadlines&sort=type).
+
 ### Retrospectives
 
 A retrospective is a group conversation about how you worked together and what to improve. There are three, and your group submits each one on Canvas. The template and advice are on [Group Work Resources](group-work-resources.md#retrospectives-and-peer-evaluation).
@@ -125,7 +112,7 @@ Your group must submit every retrospective, including the practice round, even i
 <details>
 <summary>Worked example for late retrospectives</summary>
 
-Your group scores 85% on the case study. Retrospective 0 was 5 hours late, which counts as one 12-hour period. Retrospective 1 was 20 hours late, which counts as two.
+Your group's case study mark is 85%. Retrospective 0 was 5 hours late, which counts as one 12-hour period. Retrospective 1 was 20 hours late, which counts as two.
 
 | Step | Calculation | Group mark |
 | :--- | :---------- | :--------- |

@@ -91,12 +91,13 @@ Click an item to open the page with its details.
 | [Case study video project](project.md) | 5% | Due Mon Feb 22 |
 | [Web application project](project.md) | 5% | Due Tue Mar 23 |
 | [Viva voce presentation](project.md) | 10% | One of Apr 5, 7 or 9 |
-| [Quizzes](quizzes.md) | 50% | See the [Schedule](schedule.md) |
+| [Weekly stand-ups](project.md#weekly-stand-ups) | 5% | Most weeks, see the [Schedule](schedule.md) |
+| [Quizzes](quizzes.md) | 45% | See the [Schedule](schedule.md) |
 | [Final exam](final.md) | 20% | Between Apr 16 and 27, date to be announced |
 
-The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions. Your stand-ups and retrospectives count toward your case study video and viva voce marks, at 5% each. See [How your marks are worked out](project.md#how-your-marks-are-worked-out).
+The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions. Your stand-ups are marked separately.
 
-There are six quizzes. Your lowest one is dropped, and the other five count for 10% each.
+There are six quizzes. Your lowest one is dropped, and the other five count for 9% each.
 
 *Note: the course evaluation is subject to change until the end of the first week of classes. After this date, the evaluation will be considered final. Any changes will be communicated using a changelog.*
 
