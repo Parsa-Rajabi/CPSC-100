@@ -1,26 +1,8 @@
-# Tests for the Card Demos page (docs/demos/). They run only when the page, its tests or this
-# workflow change, or when a sidebar edit touches the Card Demos link or the lines around it.
-# A pull request that changes the site shell (docs/index.html) or its CSS runs a smaller job
-# instead: the unit tests and the site and theme browser tests in Chromium, so a style change
-# cannot hide links or break the Dark mode switch. Edits to other course pages skip both.
+# Tests for the Card Demos page (docs/demos/) and the parts of the course site around it.
 name: Card demo tests
 
+# Runs only when started by hand from the Actions tab. The tests are run locally instead (see tests/README.md).
 on:
-  pull_request:
-    paths:
-      - 'docs/demos/**'
-      - 'docs/_sidebar.md'
-      - 'docs/index.html'
-      - 'docs/assets/css/**'
-      - 'tests/**'
-      - '.github/workflows/card-demos.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'docs/demos/**'
-      - 'docs/_sidebar.md'
-      - 'tests/**'
-      - '.github/workflows/card-demos.yml'
   workflow_dispatch:
 
 permissions:

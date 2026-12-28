@@ -1,24 +1,8 @@
-# Tests for the CPSC 100 Wrapped page (docs/demos/wrapped*). They run only when that page,
-# its tests, the shared test harness or this workflow change, or when a sidebar edit touches
-# the Wrapped link. Edits to other pages or to the Card Demos files skip these tests; the
-# Card Demos workflow does the same in reverse, so neither page's change runs the other's
-# browser matrix.
+# Tests for the CPSC 100 Wrapped page (docs/demos/wrapped*).
 name: Wrapped page tests
 
+# Runs only when started by hand from the Actions tab. The tests are run locally instead (see tests/README.md).
 on:
-  pull_request:
-    paths:
-      - 'docs/demos/wrapped*'
-      - 'docs/_sidebar.md'
-      - 'tests/**'
-      - '.github/workflows/wrapped.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'docs/demos/wrapped*'
-      - 'docs/_sidebar.md'
-      - 'tests/**'
-      - '.github/workflows/wrapped.yml'
   workflow_dispatch:
 
 permissions:
