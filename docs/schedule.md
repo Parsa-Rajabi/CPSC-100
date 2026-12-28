@@ -42,6 +42,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Drop-in hours** Mon and Wed 4-5pm in EOS 135
 - **Lab** Lab 1
 - **Due Wed Jan 13** Pre-lab 1, opens Wed Jan 6
+- **Due Thu Jan 14** Lab 1 takeaway
 - **Due Fri Jan 15** Group formation survey, opens Fri Jan 8
 
 </details>
@@ -60,6 +61,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Jan 19** Pre-lab 2, opens Fri Jan 15
 - **Due Tue Jan 19** Quiz 0 closes
 - **Due Thu Jan 21** Snap assignment
+- **Due Thu Jan 21** Lab 2 takeaway
 - **Due Fri Jan 22** Stand-up 0
 
 </details>
@@ -78,6 +80,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Jan 26** Quiz 1 closes
 - **Due Wed Jan 27** Retrospective 0
 - **Due Thu Jan 28** Peer evaluation 0
+- **Due Thu Jan 28** Lab 3 takeaway
 - **Due Fri Jan 29** Stand-up 1
 
 </details>
@@ -94,6 +97,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Mon Feb 1** Revised group contract
 - **Due Tue Feb 2** Pre-lab 4, opens Fri Jan 29
 - **Due Tue Feb 2** AI detector report
+- **Due Thu Feb 4** Lab 4 takeaway
 - **Due Fri Feb 5** Stand-up 2
 
 </details>
@@ -109,6 +113,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Viewing** Quiz 2, Wed Feb 10 to Tue Feb 23
 - **Due Tue Feb 9** Pre-lab 5, opens Fri Feb 5
 - **Due Tue Feb 9** Quiz 2 closes
+- **Due Thu Feb 11** Lab 5 takeaway
 - **Due Fri Feb 12** Stand-up 3
 
 </details>
@@ -135,6 +140,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Feb 23** Pre-lab 6, opens Fri Feb 12
 - **Due Wed Feb 24** Retrospective 1
 - **Due Thu Feb 25** Peer evaluation 1
+- **Due Thu Feb 25** Lab 6 takeaway
 - **Due Fri Feb 26** Stand-up 4
 
 </details>
@@ -150,6 +156,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Quiz** Quiz 3 opens Wed Mar 3
 - **Due Tue Mar 2** Pre-lab 7, opens Fri Feb 26
 - **Due Thu Mar 4** Python assignment
+- **Due Thu Mar 4** Lab 7 takeaway
 - **Due Fri Mar 5** Stand-up 5
 
 </details>
@@ -166,6 +173,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Viewing** Quiz 3, Wed Mar 10 to Tue Mar 16
 - **Due Tue Mar 9** Pre-lab 8, opens Fri Mar 5
 - **Due Tue Mar 9** Quiz 3 closes
+- **Due Thu Mar 11** Lab 8 takeaway
 - **Due Fri Mar 12** Stand-up 6
 
 </details>
@@ -181,6 +189,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Lab** Lab 9
 - **Quiz** Quiz 4 opens Wed Mar 17
 - **Due Tue Mar 16** Pre-lab 9, opens Fri Mar 12
+- **Due Thu Mar 18** Lab 9 takeaway
 - **Due Fri Mar 19** Stand-up 7
 
 </details>
@@ -198,6 +207,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Mar 23** Web application
 - **Due Tue Mar 23** Quiz 4 closes
 - **Due Thu Mar 25** Stand-up 8
+- **Due Thu Mar 25** Lab 10 takeaway
 
 </details>
 
@@ -212,6 +222,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Lab** Lab 11
 - **Quiz** Quiz 5 opens Wed Mar 31
 - **Due Tue Mar 30** Pre-lab 11, opens Thu Mar 25
+- **Due Thu Apr 1** Lab 11 takeaway
 - **Due Fri Apr 2** Stand-up 9
 
 </details>

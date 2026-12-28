@@ -13,7 +13,7 @@
   // list is finer: an assignment and a group contract are both brown project work. A retrospective
   // and the peer evaluation after it are one round, so this list pairs them. Nothing else does.
   var TYPES = [
-    ['Quizzes', /^Quiz \d+ closes/], ['Quiz viewings', /viewing/], ['Pre-labs', /^Pre-lab/], ['Assignments', /assignment$/], ['Stand-ups', /^Stand-up/],
+    ['Quizzes', /^Quiz \d+ closes/], ['Quiz viewings', /viewing/], ['Pre-labs', /^Pre-lab/], ['Lab takeaways', /takeaway$/], ['Assignments', /assignment$/], ['Stand-ups', /^Stand-up/],
     ['Retrospectives and peer evaluations', /^(Retrospective|Peer evaluation)/], ['Project', /^(?!(Add|Drop) deadline|Exam period)/],
     ['UBC registration', /^(Add|Drop) deadline/], ['Final exam', /^Exam period/]
   ];
@@ -81,7 +81,7 @@
   }
 
   function dueKind(text) {
-    return /^Quiz/.test(text) ? 'quiz' : /^Pre-lab/.test(text) ? 'lab' : /^Stand-up/.test(text) ? 'standup'
+    return /^Quiz/.test(text) ? 'quiz' : /^Pre-lab|takeaway$/.test(text) ? 'lab' : /^Stand-up/.test(text) ? 'standup'
       : /^Retrospective/.test(text) ? 'retrospective' : /^Peer evaluation/.test(text) ? 'peer' : /^(Add|Drop) deadline/.test(text) ? 'registration' : 'project';
   }
 
@@ -381,7 +381,7 @@
     where.appendChild(element('b', '', 'Where to submit'));
     var names = {};
     Object.keys(PLACES).forEach(function (kind) {
-      (names[PLACES[kind]] = names[PLACES[kind]] || []).push(kind === 'lab' ? 'pre-labs' : KINDS[kind].toLowerCase());
+      (names[PLACES[kind]] = names[PLACES[kind]] || []).push(kind === 'lab' ? 'pre-labs, lab takeaways' : KINDS[kind].toLowerCase());
     });
     Object.keys(names).forEach(function (name) {
       var place = element('span');

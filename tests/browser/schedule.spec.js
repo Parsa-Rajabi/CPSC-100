@@ -134,7 +134,8 @@ for (const width of [375, 1280]) {
 
 test('deadlines by type shows every type without a click', async ({ page }) => {
   await openSchedule(page, '?view=deadlines&sort=type&today=2027-02-01');
-  await expect(page.locator('.type-group h3')).toHaveCount(9);
+  await expect(page.locator('.type-group h3')).toHaveCount(10);
+  await expect(page.getByRole('region', { name: 'Lab takeaways' }).locator('li')).toHaveCount(11);
   await expect(page.locator('.deadlines details')).toHaveCount(0);
   await expect(page.locator('.type-group').getByText('Stand-up 10', { exact: true })).toBeVisible();
 
