@@ -10,11 +10,10 @@ Fall 2026, Term 1 - CPSC 100 (Section 101) || Computational Thinking (3)
   - Email: refer to [Course Communication](communication.md) for details.
   - Office: ICCS 255 
 - Drop-in Hours:
-  - Mondays 2:50-3:50pm SWING 110
-  - Wednesdays 2:50-3:50pm SWING 110
-  - Fridays 2:50-3:20pm SWING 110
+  - Mondays and Wednesdays 4:00-5:00pm in EOS 135
+  - Some weeks are different. The [Schedule](schedule.md) shows every change.
 
-Not sure where ICCS 255 or SWING 110 is? Check the [UBC Map](https://maps.ubc.ca/).
+Not sure where ICCS 255 or EOS 135 is? Check the [UBC Map](https://maps.ubc.ca/).
 
 > [!TIP]
 > Read [Course Communication](communication.md) first. It has the Ed Discussion sign-up link, a flowchart showing where each kind of question should go, and every email address for the teaching team.
@@ -81,13 +80,20 @@ Each of these is practiced in class and in lab, and assessed through the quizzes
 
 Each component has its own page with the full details. Click through for format, grading, and what to do if you miss something.
 
-| Item                                 | Weight |      Schedule      |
-| :--------------------------------------- | :--------: | :--------------------: |
-| [Course Participation](participation.md) |     2%     |        In-class        |
-| [Labs](labs.md)                          |     8%     | Wednesdays + Thursdays |
-| [Project](project.md)                    |    30%     |  Throughout Semester   |
-| [Quizzes](quizzes.md)                    |    40%     | Wednesdays + Thursdays |
-| [Final Exam](final.md)                   |    20%     |  Sat Dec 19, 8:30am   |
+| Item | Weight | When |
+| :--- | :----: | :--- |
+| [Lecture participation](participation.md) | 2.5% | In class |
+| [Lab](labs.md) | 2.5% | Wednesdays |
+| [Snap assignment](labs.md) | 1% | Due Thu Jan 21 |
+| [Python assignment](labs.md) | 1% | Due Thu Mar 4 |
+| [AI detector report](project.md) | 3% | Due Tue Feb 2 |
+| [Case study video project](project.md) | 5% | Due Mon Feb 22 |
+| [Web application project](project.md) | 5% | Due Tue Mar 23 |
+| [Viva voce presentation](project.md) | 10% | Apr 5, 7 and 9 |
+| [Quizzes](quizzes.md) | 50% | See the [Schedule](schedule.md) |
+| [Final exam](final.md) | 20% | Between Apr 16 and 27, date to be announced |
+
+The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade.
 
 *Note: the course evaluation is subject to change until the end of the first week of classes. After this date, the evaluation will be considered final. Any changes will be communicated using a changelog.*
 
@@ -121,7 +127,7 @@ The project is a semester-long group assignment. Full details are on the [Projec
 
 To pass this course, you must:
 
-- attend at least 7 of the 9 graded labs in person
+- attend at least 9 of the 11 labs in person
 - achieve a passing grade (>50%) on the final exam
 - achieve a passing grade (>50%) on the course project
 - attend and participate in the project viva voce in person
@@ -154,15 +160,19 @@ More details here: https://students.ubc.ca/enrolment/courses/grades/
 
 Source: https://vancouver.calendar.ubc.ca/dates-and-deadlines
 
-|            Event             |           Date            |
-| :--------------------------: | :-----------------------: |
-|     First day of classes     |  Wednesday, Sept 9, 2026  |
-| Last day to drop without a W |   Monday, Sept 21, 2026   |
-|        Midterm Break         |     Nov 9 – 11, 2026      |
-|           Last lab           | Dec 2 (Wed) / Dec 3 (Thu) |
-|         Last lecture         |    Monday, Dec 7, 2026    |
-|      Final exam period       |      Dec 11-22, 2026      |
-|   [Final exam](final.md)     | Saturday, Dec 19, 2026, 8:30am |
+| Event | Date |
+| :---- | :--- |
+| First day of classes | Wed Jan 6, 2027 |
+| Last day to add the course | Fri Jan 8, 2027 |
+| First lab | Wed Jan 13, 2027 |
+| Last day to drop without a W | Mon Jan 18, 2027 |
+| Family Day and Reading Break, no classes | Feb 15 to 19, 2027 |
+| Good Friday, no class | Fri Mar 26, 2027 |
+| Easter Monday, no class | Mon Mar 29, 2027 |
+| Last lab | Wed Mar 31, 2027 |
+| Last day of classes | Mon Apr 12, 2027 |
+| Final exam period | Apr 16 to 27, 2027 |
+| [Final exam](final.md) | To be announced |
 
 A week-by-week view of lecture topics, labs, and deliverables is on the [Schedule](schedule.md) page.
 

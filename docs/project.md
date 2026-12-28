@@ -25,6 +25,15 @@ You will:
 - **Build a web app** with your group, and test it with other students.
 - **Present your work** in the viva voce, a short live presentation where your group answers questions.
 
+| Part | Weight | Due |
+| :--- | :----: | :-- |
+| AI detector report | 3% | Tue Feb 2 |
+| Case study video project | 5% | Mon Feb 22 |
+| Web application project | 5% | Tue Mar 23 |
+| Viva voce presentation | 10% | Apr 5, 7 and 9 |
+
+Together, the project is 23% of your course grade.
+
 > [!WARNING]
 > You need to pass the project to pass this course. See the [Passing Criteria](syllabus.md#passing-criteria).
 
