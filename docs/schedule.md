@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 28 | Made it clear that there is no lab on Wed Jan 6. Labs start Wed Jan 13. |
 | Dec 28 | Added the 11 lab reflections, and the late deadline for Pre-lab 1. |
 | Dec 27 | Posted the Spring 2027 schedule. |
 
@@ -29,6 +30,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Wed** Intro (syllabus)
 - **Fri** Data Rep 1 (binary and decimal)
 - **Drop-in hours** Wed 4-5pm in EOS 135
+- **Lab** No lab, labs start Wed Jan 13
 - **Quiz** Quiz 0 opens Wed Jan 6
 - **Due Fri Jan 8** Add deadline (last day to add the course)
 
