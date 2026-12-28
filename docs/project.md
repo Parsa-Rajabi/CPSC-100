@@ -91,6 +91,8 @@ These are percentage points. For example, your group scores 85% on the AI detect
 
 A stand-up is a short written update: what you did, what is next, and what is blocking you. You post one most weeks, on PrairieLearn.
 
+Stand-ups are due **Fridays at 5pm** Vancouver time. Stand-up 8 is due Thu Mar 25 at 5pm, because Friday is Good Friday.
+
 Stand-ups are 5% of your course grade, and they are your own mark, not your group's. Stand-ups 1 to 10 count for 0.5% each. Stand-up 0 is practice. It is not marked, but you must still post it.
 
 A stand-up gets full marks if it answers every question, half marks if an answer is missing, and 0 if you do not post it. Every due date is on the [Schedule](schedule.md?view=deadlines&sort=type).

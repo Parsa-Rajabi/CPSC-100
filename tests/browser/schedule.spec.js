@@ -149,7 +149,7 @@ test('deadlines by type shows every type without a click', async ({ page }) => {
   await expect(page.getByRole('region', { name: 'Lab reflections' }).locator('li')).toHaveCount(11);
   await expect(page.getByRole('region', { name: 'Pre-labs' }).locator('li')).toHaveCount(12); // 11, and the late deadline for the first.
   await expect(page.locator('.deadlines details')).toHaveCount(0);
-  await expect(page.locator('.type-group').getByText('Stand-up 10', { exact: true })).toBeVisible();
+  await expect(page.locator('.type-group').getByText('Stand-up 10 at 5pm', { exact: true })).toBeVisible();
 
   const left = async (index) => (await page.locator('.type-group').nth(index).boundingBox()).x;
   await page.setViewportSize({ width: 1280, height: 900 });
@@ -183,4 +183,10 @@ test('on a phone at the weekend, the calendar opens on the next day with somethi
   await page.setViewportSize({ width: 375, height: 800 });
   await openSchedule(page, '?view=calendar&today=2027-03-20');
   await expect(page.locator('.calendar-detail-day')).toHaveText('Mon Mar 22');
+});
+
+test('a stand-up shows its 5pm due time in the calendar', async ({ page }) => {
+  await page.goto('/#/schedule');
+  await expect(page.locator('.kind-standup', { hasText: 'Stand-up 1 due 5pm' }).first()).toBeVisible();
+  await expect(page.getByText('at 5pm due')).toHaveCount(0);
 });

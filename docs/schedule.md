@@ -7,13 +7,14 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 28 | Stand-ups are now due at 5pm, not 11:59pm. |
 | Dec 28 | Made it clear that there is no lab on Wed Jan 6. Labs start Wed Jan 13. |
 | Dec 28 | Added the 11 lab reflections, and the late deadline for Pre-lab 1. |
 | Dec 27 | Posted the Spring 2027 schedule. |
 
 </details>
 
-Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them in ORCA, at the time you book. Dates can still change.
+Everything is due at 11:59pm Vancouver time, except stand-ups and quizzes. Stand-ups are due at 5pm. You sit quizzes in ORCA, at the time you book. Dates can still change.
 
 <!-- Each week is a plain list, and the calendar and the deadline list are built from it by
      assets/js/schedule.js, so write every date once, here. A deadline starts with a day, as in
@@ -66,7 +67,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Jan 19** Quiz 0 closes
 - **Due Thu Jan 21** Snap assignment
 - **Due Thu Jan 21** Lab 2 reflection
-- **Due Fri Jan 22** Stand-up 0
+- **Due Fri Jan 22** Stand-up 0 at 5pm
 
 </details>
 
@@ -85,7 +86,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Wed Jan 27** Retrospective 0
 - **Due Thu Jan 28** Peer evaluation 0
 - **Due Thu Jan 28** Lab 3 reflection
-- **Due Fri Jan 29** Stand-up 1
+- **Due Fri Jan 29** Stand-up 1 at 5pm
 
 </details>
 
@@ -102,7 +103,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Feb 2** Pre-lab 4, opens Fri Jan 29
 - **Due Tue Feb 2** AI detector report
 - **Due Thu Feb 4** Lab 4 reflection
-- **Due Fri Feb 5** Stand-up 2
+- **Due Fri Feb 5** Stand-up 2 at 5pm
 
 </details>
 
@@ -118,7 +119,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Feb 9** Pre-lab 5, opens Fri Feb 5
 - **Due Tue Feb 9** Quiz 2 closes
 - **Due Thu Feb 11** Lab 5 reflection
-- **Due Fri Feb 12** Stand-up 3
+- **Due Fri Feb 12** Stand-up 3 at 5pm
 
 </details>
 
@@ -145,7 +146,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Wed Feb 24** Retrospective 1
 - **Due Thu Feb 25** Peer evaluation 1
 - **Due Thu Feb 25** Lab 6 reflection
-- **Due Fri Feb 26** Stand-up 4
+- **Due Fri Feb 26** Stand-up 4 at 5pm
 
 </details>
 
@@ -161,7 +162,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Mar 2** Pre-lab 7, opens Fri Feb 26
 - **Due Thu Mar 4** Python assignment
 - **Due Thu Mar 4** Lab 7 reflection
-- **Due Fri Mar 5** Stand-up 5
+- **Due Fri Mar 5** Stand-up 5 at 5pm
 
 </details>
 
@@ -178,7 +179,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Mar 9** Pre-lab 8, opens Fri Mar 5
 - **Due Tue Mar 9** Quiz 3 closes
 - **Due Thu Mar 11** Lab 8 reflection
-- **Due Fri Mar 12** Stand-up 6
+- **Due Fri Mar 12** Stand-up 6 at 5pm
 
 </details>
 
@@ -194,7 +195,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Quiz** Quiz 4 opens Wed Mar 17
 - **Due Tue Mar 16** Pre-lab 9, opens Fri Mar 12
 - **Due Thu Mar 18** Lab 9 reflection
-- **Due Fri Mar 19** Stand-up 7
+- **Due Fri Mar 19** Stand-up 7 at 5pm
 
 </details>
 
@@ -210,7 +211,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Mar 23** Pre-lab 10, opens Fri Mar 19
 - **Due Tue Mar 23** Web application
 - **Due Tue Mar 23** Quiz 4 closes
-- **Due Thu Mar 25** Stand-up 8
+- **Due Thu Mar 25** Stand-up 8 at 5pm
 - **Due Thu Mar 25** Lab 10 reflection
 
 </details>
@@ -227,7 +228,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Quiz** Quiz 5 opens Wed Mar 31
 - **Due Tue Mar 30** Pre-lab 11, opens Thu Mar 25
 - **Due Thu Apr 1** Lab 11 reflection
-- **Due Fri Apr 2** Stand-up 9
+- **Due Fri Apr 2** Stand-up 9 at 5pm
 
 </details>
 
@@ -242,7 +243,7 @@ Everything is due at 11:59pm Vancouver time. Quizzes are different: you sit them
 - **Due Tue Apr 6** Quiz 5 closes
 - **Due Wed Apr 7** Retrospective 2
 - **Due Thu Apr 8** Peer evaluation 2
-- **Due Fri Apr 9** Stand-up 10
+- **Due Fri Apr 9** Stand-up 10 at 5pm
 
 </details>
 
