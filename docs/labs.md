@@ -107,14 +107,14 @@ Your lowest lab is dropped, so missing one lab costs you nothing. You don't need
 - **Miss a second lab:** you still meet the attendance requirement, but the lost points count.
 - **Miss a third lab:** you have attended fewer than 9, so your final grade is 45% or less.
 
-You have 3 minutes to settle in before you count as late. After that, arriving late costs you points, because your group is waiting for you. You also get one free late arrival for the whole term, and you don't need to explain it.
+You have 3 minutes to settle in before you count as late. After that, arriving late costs you points, because your group is waiting for you. You also get one free late arrival for the whole term, up to 25 minutes after the start, and you don't need to explain it.
 
 | When you arrive | Cost |
 | :-------------- | :--- |
 | Up to 3 minutes after the start | None |
-| 3 to 10 minutes late | 0.25 points |
-| 10 to 25 minutes late | 0.5 points |
-| More than 25 minutes late | Counts as missing the lab |
+| More than 3, up to 10 minutes after the start | 0.25 points |
+| More than 10, up to 25 minutes after the start | 0.5 points |
+| More than 25 minutes after the start | Counts as missing the lab |
 
 Lab attendance does not affect [Course Participation](participation.md), which is only about lectures.
 
