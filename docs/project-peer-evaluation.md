@@ -7,29 +7,28 @@
 
 | Date | Update |
 | :--: | :----- |
-| Oct 23 | Linked iPeer 2 to the Project 2 page. |
-| Oct 13 | iPeer now covers Parts B and C, and the multiplier applies to all of Part C. Corrected the late-penalty example. |
-| Sep 30 | iPeer 0 is now required, with a small late penalty and no quality deductions. Every round must be submitted, even late. |
-| Sep 24 | Reworded for readability. |
+| Dec 28 | Updated the dates and rounds for Spring 2027. |
 
 </details>
 
-> [!NOTE]
-> The peer evaluation mechanism below is final for Fall 2026.
-
 This course includes a lot of team project work. We will use project peer evaluation to account for each student's individual contribution to their team. In a peer evaluation, each student rates each of their group members. There are three rounds, each paired with a [project retrospective](project.md#group-process):
 
-| Round   | Due        | Follows                                | Graded          |
-| :------ | :--------- | :------------------------------------- | :-------------- |
-| iPeer 0 | Thu Oct 1  | Group formation and the group contract | No. Practice round, but required |
-| iPeer 1 | Thu Oct 29 | [Project 1](project.md), Parts B and C | Yes             |
-| iPeer 2 | Thu Dec 3  | [Project 2](project.md), Parts B and C | Yes             |
+| Round | Due | Teammates' work on | Graded |
+| :---- | :-- | :------------ | :----- |
+| Peer evaluation 0 | Thu Jan 28 | Forming your group and writing the contract | No. Practice round, but required |
+| Peer evaluation 1 | Thu Feb 25 | The AI detector report and the case study | Yes |
+| Peer evaluation 2 | Thu Apr 8 | The web app and the viva voce, including preparing for it | Yes |
 
-All three are due at 11:59pm Pacific. The [Schedule](schedule.md) page shows them alongside everything else due that week.
+If your viva voce is after Thu Apr 8, rate the work your teammates have done so far. The due date does not change.
 
-The graded rounds count for marks. They apply a peer evaluation multiplier to each student's milestone grade. A multiplier is a number that your grade gets multiplied by.
+All three are on iPeer, due at 11:59pm Vancouver time. The [Schedule](schedule.md) shows them with everything else due that week.
 
-In iPeer 1 and iPeer 2, rate each teammate's contribution across Parts B and C of that project, since both are group work. The multiplier applies to your whole Part C mark: the report and video or viva voce, your stand-ups, and the retrospective. Parts A and B are not multiplied. The steps will be on the [Project](project.md) page.
+The graded rounds change your own mark through a multiplier, which is a number your mark gets multiplied by.
+
+- **Peer evaluation 1** changes your case study mark.
+- **Peer evaluation 2** changes your viva voce mark.
+
+Your AI detector report and web app marks are not multiplied, but the work you do on them counts when your teammates rate you.
 
 The purpose of this policy is to recognize meaningful contribution, reliability, collaboration, and professionalism in team-based work. Peer evaluation is not meant to reward popularity or penalize personality differences. It is meant to help the teaching team work out how the work was actually shared within the group.
 
@@ -44,11 +43,11 @@ Peer evaluation scores and written comments may be shared with group members. If
 Because of system limits, students cannot opt out of having peer evaluation feedback shared with group members. So all comments must be written professionally, respectfully, and constructively. Comments should focus on specific behaviours, contributions, communication patterns, and project work, not on personal characteristics.
 
 <details>
-<summary>The practice round, iPeer 0, from October 1</summary>
+<summary>The practice round, Peer evaluation 0</summary>
 
-We used peer evaluation for an early milestone as a practice round. It checked that the peer evaluation tools work as expected, and that everyone understood the process before peer evaluations count for marks.
+The first round is practice. It checks that the tools work as expected, and that everyone understands the process before peer evaluations count for marks.
 
-Students will use the same general criteria as the graded peer evaluations. This gives everyone a chance to get familiar with:
+You will use the same general criteria as the graded peer evaluations. This gives everyone a chance to get familiar with:
 
 - the peer evaluation system;
 - the evaluation criteria;
@@ -113,28 +112,28 @@ Peer Evaluation Multiplier = Average Peer Evaluation Score / 30
 
 You must submit every peer evaluation, including the practice round. You cannot skip one. A peer evaluation that has not been submitted keeps getting the late penalty until you submit it.
 
-| Round   | Penalty for every 12 hours late, or part of 12 hours | Taken off |
-| :------ | :--------------------------------------------------: | :-------- |
-| iPeer 0 | 0.25%   | Your individual Project 1, Part C mark, after your peer evaluation multiplier is applied |
-| iPeer 1 | 1 point | Your average peer evaluation score for Project 1, Part C |
-| iPeer 2 | 1 point | Your average peer evaluation score for Project 2, Part C |
+The penalty is for every 12 hours late, or part of 12 hours.
 
-The free late stand-up does not apply to peer evaluations.
+| Round | Penalty | Taken off |
+| :---- | :------ | :-------- |
+| Peer evaluation 0 | 0.25%   | Your own case study mark, after your multiplier is applied |
+| Peer evaluation 1 | 1 point | The average score your teammates gave you in Peer evaluation 1 |
+| Peer evaluation 2 | 1 point | The average score your teammates gave you in Peer evaluation 2 |
 
 <details>
-<summary>Worked example for a late iPeer 0</summary>
+<summary>Worked example for a late Peer evaluation 0</summary>
 
-Suppose your group scores 90% on Project 1 Part C, and your peer evaluation multiplier is 0.875. Your mark before any iPeer 0 penalty is 90 × 0.875 = 78.75%.
+Suppose your group scores 90% on the case study, and your peer evaluation multiplier is 0.875. Your mark before any Peer evaluation 0 penalty is 90 × 0.875 = 78.75%.
 
 | Situation | Calculation | Your mark |
 | :-------- | :---------- | :-------: |
-| You submitted iPeer 0 on time | 90 × 0.875 = 78.75 | 78.75% |
-| You submitted iPeer 0 3 hours late. Part of a 12-hour period counts as a full one, so this is 1 period | 78.75 − (1 × 0.25) = 78.75 − 0.25 | 78.50% |
-| You submitted iPeer 0 20 hours late. That is 2 periods | 78.75 − (2 × 0.25) = 78.75 − 0.5 | 78.25% |
+| You submitted Peer evaluation 0 on time | 90 × 0.875 = 78.75 | 78.75% |
+| You submitted Peer evaluation 0 3 hours late. Part of a 12-hour period counts as a full one, so this is 1 period | 78.75 − (1 × 0.25) = 78.75 − 0.25 | 78.50% |
+| You submitted Peer evaluation 0 20 hours late. That is 2 periods | 78.75 − (2 × 0.25) = 78.75 − 0.5 | 78.25% |
 
 </details>
 
-### iPeer 1 and iPeer 2
+### The graded rounds
 
 A late graded peer evaluation loses 1 point for every 12-hour period that has started. The penalty is deducted from the student's average peer evaluation score.
 
@@ -160,11 +159,11 @@ So after the late penalty, the student's individual grade for that milestone wou
 
 ### Arriving late to the viva voce
 
-If you arrive at your Project 2 viva voce after we say go, you lose
-1.5 points from your iPeer 2 score. That lowers your peer evaluation multiplier by 0.05.
+If you arrive at your viva voce after we say go, you lose
+1.5 points from your Peer evaluation 2 score. That lowers your peer evaluation multiplier by 0.05.
 
 Using the same scenario above, an average score of 26.25/30 becomes 24.75/30, and the multiplier
-goes from 0.875 to 0.825. This penalty is separate from the penalty for submitting iPeer 2 late.
+goes from 0.875 to 0.825. This penalty is separate from the penalty for submitting Peer evaluation 2 late.
 
 ---
 
