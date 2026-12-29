@@ -60,7 +60,7 @@ Missing lectures will not fail you outright, unlike [missing labs](labs.md#atten
 
 There is no free late arrival for lectures. [Labs](labs.md) grant one for the whole semester, because arriving late there holds up your teammates rather than only yourself.
 
-If something serious or ongoing is happening, use the [academic concession](syllabus.md#academic-concessions) process rather than spending your drops on it. See [Course Communication](communication.md) for the right address.
+If something serious or ongoing is happening, use the [academic concession](syllabus.md#academic-concessions) process rather than spending your drops on it. You submit the form on Canvas.
 
 <details>
 <summary>Exact deductions</summary>

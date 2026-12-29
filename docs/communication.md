@@ -88,6 +88,8 @@ flowchart TD
 <span style="color:#A97400">&#9632;</span> Amber is personal to you. &nbsp;
 <span style="color:#B0202C">&#9632;</span> Red is confidential.
 
+Academic concessions are different: submit the form on Canvas first, not by email. See [Academic Concessions](syllabus.md#academic-concessions).
+
 Why public first? Most questions are not unique. Posting publicly means you get an answer faster, and the next person with the same question finds it already answered.
 
 <details>

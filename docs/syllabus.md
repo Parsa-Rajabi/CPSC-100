@@ -271,7 +271,7 @@ We will write the AI policy for this course together in class. You will then hav
 
 All course items (e.g. labs, projects, etc.) have a specific due date and time. Your work is late if it is not turned in by the deadline. Labs and projects can be submitted up to 24 hours after the due date with a 25% penalty (unless explicitly stated otherwise). After 24 hours, the submission will not be accepted and a score of zero will be assigned. 
 
-Exams including quizzes and the final exam must be taken at the scheduled time. No make-up exams will be given except in cases of documented medical or compassionate reasons.
+Exams including quizzes and the final exam must be taken at the scheduled time. No make-up exams will be given except for medical or compassionate reasons, through an [academic concession](#academic-concessions).
 
 Make-up assessments (including participation, labs, quizzes, project, exams) will not be given. Sometimes life gets in the way of schedules. Sickness or other unplanned or extraordinary events happen and will be dealt with individually. It is your responsibility to ensure your situation is known to the instructor as soon as reasonably possible. You are accountable for being heard, which means you need to ensure that the instructor heard you.
  
@@ -291,11 +291,11 @@ Start early. Registration with the Centre is a multi-step process and can take s
 2. Send your Letter of Accommodation (LOA). Once registered, you send your LOA to your instructors through [Clockwork](https://students.ubc.ca/about-student-services/centre-for-accessibility/after-registering-with-the-centre-for-accessibility), the Centre's online portal. Do this as soon as possible, and preferably within the first two weeks of class. Sending your LOA is also what unlocks exam booking and note-taker services.
 3. Upload a copy of your LOA as a PDF to the CfA Letters and Accommodations assignment on [Canvas](https://canvas.ubc.ca/courses/199939/assignments). Clockwork delivers your letter to the instructor, but a copy on Canvas keeps it on file for the teaching team, who arrange the day-to-day accommodations in lab.
 4. Email the course admin address on [Course Communication](communication.md#email-addresses) to confirm that your accommodations are in place. Please be patient, because the first 2 to 3 weeks of term are busy for email.
-5. Book your own accommodated sittings. For quizzes this happens in ORCA, described below. For the final exam, the steps will be announced with its format on the [Final Exam](final.md) page.
+5. Book your own accommodated sittings. For quizzes this happens in ORCA, described below. For the final exam, the steps will be announced with its format on the [Final Exam](final.md) page. If you write the final with the Centre for Accessibility, you must also confirm it with us by email 10 days before the exam.
 
 #### Accommodated sittings in ORCA
 
-Our quizzes run in [ORCA](#self-scheduled-assessments-in-orca), and ORCA hosts most accommodations itself. If your accommodations are on ORCA's supported list, you book an ORCA session the same way everyone else does, and your accommodations are applied there.
+Our quizzes run in [ORCA](#self-scheduled-assessments-in-orca), and ORCA hosts most accommodations itself. If your accommodations are on ORCA's supported list, you must write in ORCA. You book a session the same way everyone else does, and your accommodations are applied there.
 
 The guidance below is quoted from ORCA's [CfA Accommodations page](https://orca.ubc.ca/students/cfa-accommodations/), last updated November 9, 2026. Check that page for any changes since.
 
@@ -342,7 +342,7 @@ If anything about your own accommodations is unclear, contact us early rather th
 
 #### If your accommodations allow occasional extensions
 
-Talk to the course instructor at least 5 business days before the due date. Extensions are not automatic, and without this notice an extension will not be possible.
+Talk to the course instructor at least 5 business days before the due date, at [drop-in hours](drop-in-hours.md) or by email to the course admin address on [Course Communication](communication.md#email-addresses). Extensions are not automatic, and without this notice an extension will not be possible.
 
 If something unexpected happens and you cannot give 5 business days' notice, see [Academic Concessions](#academic-concessions).
 
@@ -355,15 +355,15 @@ Arrangements specific to individual assessments are on the [Quizzes](quizzes.md)
 
 ### Academic Concessions
 
-Accommodations and concessions are different things. Accommodations, above, are ongoing and arranged through the Centre for Accessibility. Concessions, below, are for short-term unanticipated events.
+Accommodations and concessions are different things. Accommodations, above, are ongoing and arranged through the Centre for Accessibility. Concessions, below, are for unexpected events, or serious situations that affect your studies during the term.
 
 UBC Faculty of Science recognizes that experiencing a challenging emergency or unanticipated event is impactful on a student's ability to fulfill close in time academic commitments. In such circumstances, we want to ensure that you are well connected to support resources and to help you navigate your academic options.
 
-If you experience an emergency or unanticipated event that is impacting your ability to meet academic commitments, please refer to the [Science Academic Concessions Process](https://students.ubc.ca/enrolment/academic-learning-resources/academic-concessions/) for guidance on how to proceed. This resource provides information on the types of support available, the process for requesting concessions, and the documentation required.
+If you experience an emergency or unanticipated event that is impacting your ability to meet academic commitments, please refer to the [Science Academic Concessions Process](https://students.ubc.ca/enrolment/academic-learning-resources/academic-concessions/) for guidance on how to proceed. This resource provides information on the types of support available, the process for requesting concessions, and the documentation you may need.
 
 #### When you need one
 
-The course already drops some of your lowest [quizzes](quizzes.md#if-you-miss-a-quiz), [labs](labs.md#attendance-and-late-arrival) and [lectures](participation.md#attendance-and-late-arrival). If a drop covers what you missed, you don't need to submit anything.
+The course already drops some of your lowest [quizzes](quizzes.md#if-you-miss-a-quiz), [labs](labs.md#attendance-and-late-arrival) and [lectures](participation.md#attendance-and-late-arrival). If a drop covers what you missed, you don't need to submit anything, unless something serious or ongoing is happening.
 
 Submit a concession if:
 
@@ -385,7 +385,7 @@ The instructor looks at what you are going through and how you have been doing i
 
 This is rarely a simple yes or no, so come and talk to the instructor as soon as you can, even if you are not sure you qualify.
 
-If you miss the final exam, contact your faculty's advising office right away. They handle final exam concessions, not the course instructor, and their deadlines are short. See [Final Exam](final.md#if-you-cannot-attend).
+If you miss the final exam, contact your faculty's advising office right away. They handle final exam concessions, not the course instructor, and for a deferred exam you must contact them within 48 hours. See [Final Exam](final.md#if-you-cannot-attend).
 
 ### Remarking Policy
 
