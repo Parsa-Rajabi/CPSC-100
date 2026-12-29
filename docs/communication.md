@@ -7,6 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
+| Dec 29 | Added where to send academic concessions: Canvas first, then drop-in hours. |
 | Dec 28 | Updated the Ed Discussion link and the instructor's drop-in hours for Spring 2027. |
 
 </details>
@@ -87,6 +88,8 @@ flowchart TD
 <span style="color:#A97400">&#9632;</span> Amber is personal to you. &nbsp;
 <span style="color:#B0202C">&#9632;</span> Red is confidential.
 
+Academic concessions are different: submit the form on Canvas first, not by email. See [Academic Concessions](syllabus.md#academic-concessions).
+
 Why public first? Most questions are not unique. Posting publicly means you get an answer faster, and the next person with the same question finds it already answered.
 
 <details>
@@ -96,7 +99,8 @@ Why public first? Most questions are not unique. Posting publicly means you get 
 | :------------- | :------------ |
 | Anything relevant to the class: concepts, logistics, lab questions, deadlines, "how does this work?" | Ed Discussion, public post. Course staff check it daily, and the whole class benefits from the answer. |
 | Something specific to you, but not sensitive: your group, your lab section, a submission question | Ed Discussion, private post (visible only to course staff) and/or email `cpsc100-team@cs.ubc.ca` |
-| Something sensitive or confidential: academic concessions, accessibility arrangements, personal or medical circumstances, academic integrity, conduct concerns | Email `cpsc100-ops@cs.ubc.ca` |
+| An academic concession | Submit the form on Canvas, then come to the instructor's drop-in hours. See [Academic Concessions](syllabus.md#academic-concessions). |
+| Something sensitive or confidential: accessibility arrangements, personal or medical circumstances, academic integrity, conduct concerns | Email `cpsc100-ops@cs.ubc.ca` |
 
 </details>
 
@@ -154,7 +158,7 @@ If you are wondering whether your reason is good enough: it is. Here is what stu
 
 A half-formed question is normal and useful. So is sitting quietly and working while other people ask things. You will often learn something from a question you would never have thought to ask.
 
-Some things need privacy or more time, such as a grade question. For those, use a private Ed Discussion post to arrange a separate meeting rather than emailing. Private posts are visible only to course staff. Genuinely sensitive or confidential matters, including personal circumstances and academic concessions, are the exception and still follow the routing chart above.
+Some things need privacy or more time, such as a grade question. For those, use a private Ed Discussion post to arrange a separate meeting rather than emailing. Private posts are visible only to course staff. Genuinely sensitive or confidential matters, including personal circumstances, are the exception and still follow the routing chart above. For an academic concession, submit the form on Canvas first, then come to drop-in hours.
 
 The regular times are on the [Drop-in Hours](drop-in-hours.md) page, and changes are on the [Schedule](schedule.md).
 
