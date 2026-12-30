@@ -62,7 +62,11 @@ We follow that life in three parts:
 
 ## Pre-requisites (unofficial)
 
-A strong attention to detail, a willingness to learn new problem-solving techniques, and a desire to work collaboratively with others. No prior computing experience is required.
+- **Desire and ability to work collaboratively in a group.** This is the most important one. You work in a group on a [project](project.md) that runs all term, and you must [pass the project](#passing-criteria) to pass the course.
+- Strong attention to detail.
+- Willingness to learn new problem-solving techniques.
+
+No prior computing experience is required.
 
 ## High-Level Learning Outcomes
 
