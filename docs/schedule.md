@@ -1,10 +1,5 @@
 # Course Schedule
 
-> [!NOTE]
-> This schedule is still being written, and it may change as the term goes on.
-> We will fill in details as we go, but what is here is enough to show you what to expect.
-> Check back regularly, and watch the Changelog below for anything that moved.
-
 <details class="changelog">
 <summary>Changelog</summary>
 
@@ -12,55 +7,263 @@
 
 | Date | Update |
 | :--: | :----- |
-| Nov 27 | Computers and Society moved to Mon Nov 30, Digital Adulthood consolidation to Wed Dec 2, and Digital Traces was removed. Fri Dec 4 is a guest speaker from Open WebUI, and Mon Dec 7 a final exam review session. |
-| Nov 1 | Added the final exam, Sat Dec 19 at 8:30am. The project work day moved to Mon Nov 23, with no class, and Artificial Intelligence 4 to Wed Nov 25. |
-| Oct 23 | Added Pre-lab 8, the Project 2 proposal, due Thu Nov 12. |
-| Oct 13 | Added the Project 2 dates and Pre-lab 5, due Mon Oct 19. |
-| Oct 11 | Corrected the Project 1A due date in Week 5: the day after your lab, Thu Oct 8 or Fri Oct 9, not the end of the lab hour. |
-| Oct 5 | Quiz 5 is now the last quiz. Quiz 3 runs Wed Oct 7 to Wed Oct 14, Quiz 4 moved to Wed Oct 28 to Wed Nov 4, and Quiz 5 to Wed Nov 18 to Wed Nov 25. No quiz in Weeks 6 and 12. |
-| Sep 30 | Added the weekly stand-ups, due Fridays at 4:00pm from Oct 2 to Dec 4. Marked iPeer 0 as required. |
-| Sep 28 | Quiz windows now run through the weekend, Wednesday to Sunday. Added the retrospective due dates, including a practice round on Thu Oct 1. |
-| Sep 25 | Added the group contract deadlines: Fri Sep 25, and Thu Oct 1 for re-submissions. |
-| Sep 24 | Updated Weeks 2-3 lectures. Corrected quiz days to Wednesday, Thursday or Friday. Reworded for readability. |
+| Dec 28 | Stand-ups are now due at 5pm, not 11:59pm. |
+| Dec 28 | Made it clear that there is no lab on Wed Jan 6. Labs start Wed Jan 13. |
+| Dec 28 | Added the 11 lab reflections, and the late deadline for Pre-lab 1. |
+| Dec 27 | Posted the Spring 2027 schedule. |
 
 </details>
 
-## Weekly Schedule
+Everything is due at 11:59pm Vancouver time, except stand-ups and quizzes. Stand-ups are due at 5pm. You sit quizzes in ORCA, at the time you book. Dates can still change.
 
-Lecture and lab times and rooms are on the [syllabus](syllabus.md#lectures) and the [Labs](labs.md) page.
+<!-- Each week is a plain list, and the calendar and the deadline list are built from it by
+     assets/js/schedule.js, so write every date once, here. A deadline starts with a day, as in
+     **Due Tue Jan 19**. The calendar shows a lecture's name without the part in brackets. Add ", opens Fri Jan 15" after its name to say when it opens.
+     **Viewing** is when students can look at a marked quiz: "Quiz 0, Wed Jan 20 to Tue Jan 26", or "from
+     Wed Apr 7" until the last day is known.
+     The drop-in hours most weeks share are the usual ones, shown once above the calendar. The
+     calendar shows drop-in hours on every day that has them, and outlines the ones that differ. -->
+<div class="schedule">
 
-| Week | Dates | Lectures | Quiz | Lab | Due (11:59pm PT unless noted) |
-| :------: | :-------- | :----------- | :------- | :------ | :-------------------------------- |
-| 1 | Sep 7 - 11 | W1A: no class, Labour Day<br>W1B: Intro + Syllabus<br>W1C: Data Rep 1 | | [Lab 0](labs.md#schedule) | |
-| 2 | Sep 14 - 18<br>*Course add deadline* | W2A: Data Rep 2<br>W2B: Data Rep 3<br>W2C: Snap 1, intro | [Quiz 0](quizzes.md#schedule) in ORCA, Sun Sep 13 to Sat Sep 19 | [Lab 1](labs.md#schedule) | Group formation survey, Sep 18 |
-| 3 | Sep 21 - 25<br>*Course drop deadline* | W3A: Data Storage<br>W3B: Data Privacy<br>W3C: Snap 2, if/else | [Quiz 1](quizzes.md#schedule) | [Lab 2](labs.md#schedule) | [Group contract](project.md#group-contract), Fri Sep 25 |
-| 4 | Sep 28 - Oct 2 | W4A: Digital Birth consolidation<br>W4B: no class, Truth and Reconciliation<br>W4C: Snap 3, other types of loops | [Quiz 2](quizzes.md#schedule), Thu Oct 1 to Sun Oct 4 | *No lab this week* | [Project 1](project-1.md) image dataset for TA sign-off, Thu Oct 1<br>[Retrospective](project.md#retrospectives) practice round, Thu Oct 1<br>[iPeer 0](project-peer-evaluation.md) required practice round, Thu Oct 1<br>[Group contract](project.md#group-contract) re-submissions, Thu Oct 1<br>[Stand-up 0](project-1.md#weekly-stand-ups), a required practice round, Fri Oct 2, 4:00pm |
-| 5 | Oct 5 - 9 | W5A: Evaluating Algorithms<br>W5B: Using Algorithms<br>W5C: Creating Algorithms | [Quiz 3](quizzes.md#schedule), Wed Oct 7 to Wed Oct 14 | [Lab 3](labs.md#schedule) | [Project 1A](project-1.md#part-a-your-digital-footprint), the day after your lab, Thu Oct 8 or Fri Oct 9<br>[Stand-up 1](project-1.md#weekly-stand-ups), Fri Oct 9, 4:00pm |
-| 6 | Oct 12 - 16 | W6A: no class, Thanksgiving<br>W6B: Algorithmic Bias<br>W6C: Snap 4, functions and lists | *No quiz* | [Lab 4](labs.md#schedule) | Stand-up 2, Fri Oct 16, 4:00pm |
-| 7 | Oct 19 - 23 | W7A: Clustering (k-means), unsupervised learning<br>W7B: Recommender systems<br>W7C: Python 1, intro to Jupyter | *No quiz*, project due | [Lab 5](labs.md#schedule) | [Pre-lab 5](project-1.md#what-you-hand-in), your Part C case, Mon Oct 19<br>[Project 1B](project-1.md#part-b-the-ai-detector-experiment), Tue Oct 20<br>Stand-up 3, Fri Oct 23, 4:00pm |
-| 8 | Oct 26 - 30 | W8A: Programming 1<br>W8B: Programming 2<br>W8C: Python 2, control flow implementation | [Quiz 4](quizzes.md#schedule), Wed Oct 28 to Wed Nov 4 | [Lab 6](labs.md#schedule) | [Project 1C](project-1.md#part-c-algorithmic-bias-case-study), Tue Oct 27<br>Project 1 [retrospective](project-1.md#retrospectives) + [iPeer 1](project-peer-evaluation.md), Thu Oct 29<br>Stand-up 4, Fri Oct 30, 4:00pm |
-| 9 | Nov 2 - 6 | W9A: Programming 3<br>W9B: Programming 4<br>W9C: Python 3, putting it together | Quiz 4 continues to Wed Nov 4 | [Lab 7](labs.md#schedule) | [Project 2A](project-2a.md), the day after your lab, Thu Nov 5 or Fri Nov 6<br>Stand-up 5, Fri Nov 6, 4:00pm |
-| 10 | Nov 9 - 13 | W10A: no class, Midterm Break<br>W10B: no class, Midterm Break<br>W10C: Digital Adolescence consolidation | *No quiz* | *No lab this week* | [Pre-lab 8](project-2b.md#pre-lab-8-your-ideas-sketches-and-proposal), your group's Project 2 ideas, sketches and proposal (one submission per group), Thu Nov 12<br>Stand-up 6, Fri Nov 13, 4:00pm |
-| 11 | Nov 16 - 20 | W11A: Artificial Intelligence 1<br>W11B: Artificial Intelligence 2<br>W11C: Artificial Intelligence 3 | [Quiz 5](quizzes.md#schedule), Wed Nov 18 to Wed Nov 25 | [Lab 8](labs.md#schedule) | Stand-up 7, Fri Nov 20, 4:00pm |
-| 12 | Nov 23 - 27 | W12A: no class, project work day<br>W12B: Artificial Intelligence 4<br>W12C: Digital Consent | Quiz 5 continues to Wed Nov 25 | [Lab 9](labs.md#schedule) | [Project 2B](project-2b.md), Tue Nov 24<br>Stand-up 8, Fri Nov 27, 4:00pm |
-| 13 | Nov 30 - Dec 4 | W13A: Computers and Society<br>W13B: Digital Adulthood consolidation<br>W13C: Guest speaker from Open WebUI | *No quiz* | [Lab 10](labs.md#schedule) | [Project 2C](project-2c.md), the viva voce, Wed Dec 2 to Fri Dec 4<br>Project 2 [retrospective](project.md#retrospectives) + [iPeer 2](project-peer-evaluation.md), Thu Dec 3<br>Stand-up 9, the last one, Fri Dec 4, 4:00pm |
-| 14 | Dec 7 | W14A: Final exam review session. Last day of class. | | | |
-| - | see [important dates](syllabus.md#important-dates) | Final Exam Period | | | [Final Exam](final.md), Sat Dec 19, 8:30am |
+<details class="week" data-start="2027-01-06">
+<summary><b>Week 1</b> <span class="week-dates">Jan 6 - 8</span></summary>
 
-Labs run as a Wednesday/Thursday pair. When a pair is cancelled, both halves are cancelled. So L1E doesn't meet on Thursday Oct 1 or Thursday Nov 12, even though those aren't holidays. All five sections have the same number of labs, which is what the 7-of-9 attendance requirement assumes.
+- **Wed** Intro (syllabus)
+- **Fri** Data Rep 1 (binary and decimal)
+- **Drop-in hours** Wed 4-5pm in EOS 135
+- **Lab** No lab, labs start Wed Jan 13
+- **Quiz** Quiz 0 opens Wed Jan 6
+- **Due Fri Jan 8** Add deadline (last day to add the course)
 
-## Key Dates
+</details>
 
-Term dates, the drop deadline, Midterm Break, and the final exam period are on the [syllabus](syllabus.md#important-dates). The AI policy activity date will be added to the weekly table above once it is scheduled.
+<details class="week" data-start="2027-01-11">
+<summary><b>Week 2</b> <span class="week-dates">Jan 11 - 15</span></summary>
 
-There is no class on September 7 (Labour Day), September 30 (Truth and Reconciliation Day), October 12 (Thanksgiving), November 9 and 11 (Midterm Break), and November 23 (project work day).
+- **Mon** Data Rep 2 (hex and RGB)
+- **Wed** Data Rep 3 (ASCII and Unicode)
+- **Fri** Snap 1 (intro)
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Lab** Lab 1
+- **Due Wed Jan 13** Pre-lab 1, opens Wed Jan 6
+- **Due Thu Jan 14** Lab 1 reflection
+- **Due Fri Jan 15** Group formation survey, opens Fri Jan 8
+- **Due Fri Jan 15** Pre-lab 1 late deadline (for half the points)
 
-There is no lab in Week 4 or Week 10. Lab dates, grading, and attendance rules are on the [Labs](labs.md) page.
+</details>
 
-## How to Use This Page
+<details class="week" data-start="2027-01-18">
+<summary><b>Week 3</b> <span class="week-dates">Jan 18 - 22</span></summary>
 
-- Before each lecture, check the topic so you know what the class will cover.
-- Do your [pre-lab](labs.md#the-pre-lab) before each lab. It is graded.
-- Book your quiz seat early. Quizzes are sat in ORCA, and you book your own slot inside that quiz's window. Every window, and when its reservations open, is listed on [Quizzes](quizzes.md#schedule). Slots are limited, and there are fewer of them at the weekend.
-- Deliverables (work you hand in) are listed in the week they are due, not the week they are assigned. Give yourself more than the final week to work on anything project-related.
-- The deadlines here are a copy for convenience. If this page and an assignment page ever disagree, the assignment page wins. Please tell the teaching team so we can fix it.
+- **Mon** Data Storage
+- **Wed** Data Privacy
+- **Fri** Flex day: no class, take-home lecture. Snap 2 (if/else)
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Lab** Lab 2
+- **Quiz** Quiz 1 opens Wed Jan 20
+- **Viewing** Quiz 0, Wed Jan 20 to Tue Jan 26
+- **Due Mon Jan 18** Drop deadline (last day to drop without a W)
+- **Due Tue Jan 19** Pre-lab 2, opens Fri Jan 15
+- **Due Tue Jan 19** Quiz 0 closes
+- **Due Thu Jan 21** Snap assignment
+- **Due Thu Jan 21** Lab 2 reflection
+- **Due Fri Jan 22** Stand-up 0 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-01-25">
+<summary><b>Week 4</b> <span class="week-dates">Jan 25 - 29</span></summary>
+
+- **Mon** Recap 1 (Digital Birth)
+- **Wed** Snap 3 (Booleans and loops)
+- **Fri** Algorithms 1 (searching and sorting)
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Lab** Lab 3
+- **Viewing** Quiz 1, Wed Jan 27 to Tue Feb 2
+- **Due Mon Jan 25** Group contract, opens Mon Jan 11
+- **Due Tue Jan 26** Pre-lab 3, opens Fri Jan 22
+- **Due Tue Jan 26** Quiz 1 closes
+- **Due Wed Jan 27** Retrospective 0
+- **Due Thu Jan 28** Peer evaluation 0
+- **Due Thu Jan 28** Lab 3 reflection
+- **Due Fri Jan 29** Stand-up 1 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-02-01">
+<summary><b>Week 5</b> <span class="week-dates">Feb 1 - 5</span></summary>
+
+- **Mon** Algorithms 2 (surge pricing and classifiers)
+- **Wed** Algorithms 3 (decision trees)
+- **Fri** Flex day: no class, take-home lecture. Snap 4 (functions and lists)
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Lab** Lab 4
+- **Quiz** Quiz 2 opens Wed Feb 3
+- **Due Mon Feb 1** Revised group contract
+- **Due Tue Feb 2** Pre-lab 4, opens Fri Jan 29
+- **Due Tue Feb 2** AI detector report
+- **Due Thu Feb 4** Lab 4 reflection
+- **Due Fri Feb 5** Stand-up 2 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-02-08">
+<summary><b>Week 6</b> <span class="week-dates">Feb 8 - 12</span></summary>
+
+- **Mon** Algorithms 4 (bias)
+- **Wed** Recommenders (recommender systems)
+- **Fri** Clustering (k-means)
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Lab** Lab 5
+- **Viewing** Quiz 2, Wed Feb 10 to Tue Feb 23
+- **Due Tue Feb 9** Pre-lab 5, opens Fri Feb 5
+- **Due Tue Feb 9** Quiz 2 closes
+- **Due Thu Feb 11** Lab 5 reflection
+- **Due Fri Feb 12** Stand-up 3 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-02-15">
+<summary><b>Week 7</b> <span class="week-dates">Feb 15 - 19</span></summary>
+
+- **Mon** No class, Family Day
+- **Tue-Fri** No class, Reading Break
+- **Drop-in hours** None on Mon and Wed
+
+</details>
+
+<details class="week" data-start="2027-02-22">
+<summary><b>Week 8</b> <span class="week-dates">Feb 22 - 26</span></summary>
+
+- **Mon** Python 1 (from Snap to Python)
+- **Wed** Python 2 (conditionals)
+- **Fri** Flex day: no class, take-home lecture. Python 3 (while loops)
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Lab** Lab 6
+- **Viewing** Quiz 0-2, Wed Feb 24 to Tue Mar 2
+- **Due Mon Feb 22** Case study video
+- **Due Tue Feb 23** Pre-lab 6, opens Fri Feb 12
+- **Due Wed Feb 24** Retrospective 1
+- **Due Thu Feb 25** Peer evaluation 1
+- **Due Thu Feb 25** Lab 6 reflection
+- **Due Fri Feb 26** Stand-up 4 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-03-01">
+<summary><b>Week 9</b> <span class="week-dates">Mar 1 - 5</span></summary>
+
+- **Mon** Python 4 (lists and for loops)
+- **Wed** Python 5 (functions)
+- **Fri** Web 1 (vibe coding and personas)
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Lab** Lab 7
+- **Quiz** Quiz 3 opens Wed Mar 3
+- **Due Tue Mar 2** Pre-lab 7, opens Fri Feb 26
+- **Due Thu Mar 4** Python assignment
+- **Due Thu Mar 4** Lab 7 reflection
+- **Due Fri Mar 5** Stand-up 5 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-03-08">
+<summary><b>Week 10</b> <span class="week-dates">Mar 8 - 12</span></summary>
+
+- **Mon** Flex day: no class, take-home lecture. Web 2 (HTML and CSS)
+- **Wed** Web 3 (from idea to features)
+- **Fri** Recap 2 (Digital Adolescence)
+- **Drop-in hours** Mon 4-5pm on Zoom
+- **Drop-in hours** Wed 4-5pm in EOS 135
+- **Lab** Lab 8
+- **Viewing** Quiz 3, Wed Mar 10 to Tue Mar 16
+- **Due Tue Mar 9** Pre-lab 8, opens Fri Mar 5
+- **Due Tue Mar 9** Quiz 3 closes
+- **Due Thu Mar 11** Lab 8 reflection
+- **Due Fri Mar 12** Stand-up 6 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-03-15">
+<summary><b>Week 11</b> <span class="week-dates">Mar 15 - 19</span></summary>
+
+- **Mon** Flex day: no class. Project work day
+- **Wed** AI 1 (intro)
+- **Fri** AI 2 (what it learns from)
+- **Drop-in hours** Mon 4-5pm on Zoom
+- **Drop-in hours** Wed 4-5pm in EOS 135
+- **Lab** Lab 9
+- **Quiz** Quiz 4 opens Wed Mar 17
+- **Due Tue Mar 16** Pre-lab 9, opens Fri Mar 12
+- **Due Thu Mar 18** Lab 9 reflection
+- **Due Fri Mar 19** Stand-up 7 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-03-22">
+<summary><b>Week 12</b> <span class="week-dates">Mar 22 - 26</span></summary>
+
+- **Mon** AI 3 (agents and learning with AI)
+- **Wed** AI 4 (living with AI)
+- **Fri** No class, Good Friday
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Lab** Lab 10
+- **Viewing** Quiz 4, Wed Mar 24 to Tue Mar 30
+- **Due Tue Mar 23** Pre-lab 10, opens Fri Mar 19
+- **Due Tue Mar 23** Web application
+- **Due Tue Mar 23** Quiz 4 closes
+- **Due Thu Mar 25** Stand-up 8 at 5pm
+- **Due Thu Mar 25** Lab 10 reflection
+
+</details>
+
+<details class="week" data-start="2027-03-29">
+<summary><b>Week 13</b> <span class="week-dates">Mar 29 - Apr 2</span></summary>
+
+- **Mon** No class, Easter Monday
+- **Wed** Consent (digital consent and traces)
+- **Fri** Recap 3 (Digital Adulthood)
+- **Drop-in hours** None on Mon
+- **Drop-in hours** Wed 4-5pm in EOS 135
+- **Lab** Lab 11
+- **Quiz** Quiz 5 opens Wed Mar 31
+- **Due Tue Mar 30** Pre-lab 11, opens Thu Mar 25
+- **Due Thu Apr 1** Lab 11 reflection
+- **Due Fri Apr 2** Stand-up 9 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-04-05">
+<summary><b>Week 14</b> <span class="week-dates">Apr 5 - 9</span></summary>
+
+- **Mon** Viva voce
+- **Wed** Viva voce
+- **Fri** Viva voce
+- **Drop-in hours** Mon and Wed 4-5pm in EOS 135
+- **Viewing** All quizzes, from Wed Apr 7
+- **Due Tue Apr 6** Quiz 5 closes
+- **Due Wed Apr 7** Retrospective 2
+- **Due Thu Apr 8** Peer evaluation 2
+- **Due Fri Apr 9** Stand-up 10 at 5pm
+
+</details>
+
+<details class="week" data-start="2027-04-12">
+<summary><b>Week 15</b> <span class="week-dates">Apr 12</span></summary>
+
+- **Mon** Viva backup (backup viva voce day)
+- **Drop-in hours** Mon 4-5pm in EOS 135
+
+</details>
+
+<details class="week" data-start="2027-04-16">
+<summary><b>Final exams</b> <span class="week-dates">Apr 16 - 27</span></summary>
+
+- **Exam** Final exam period, Fri Apr 16 to Tue Apr 27
+
+</details>
+
+</div>
+
+The final exam falls between Fri Apr 16 and Tue Apr 27. UBC sets the date, and it can be on a weekend. Do not book travel for those days until it is announced.
+
+Lecture times and rooms are on the [syllabus](syllabus.md#lectures), lab times are on the [Labs](labs.md) page, and what to expect at drop-in hours is on the [Drop-in Hours](drop-in-hours.md) page.

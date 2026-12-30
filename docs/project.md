@@ -1,8 +1,5 @@
 # Project
 
-> [!NOTE]
-> This page is still being written. Each project is fully described on its own page: [Project 1](project-1.md) and [Project 2](project-2.md). The [grade breakdown](#grade-breakdown) below covers both projects.
-
 <details class="changelog">
 <summary>Changelog</summary>
 
@@ -10,265 +7,167 @@
 
 | Date | Update |
 | :--: | :----- |
-| Oct 23 | Added the [Project 2](project-2.md) page. Part A is now Python debugging, and Part B is a Copilot web app. |
-| Oct 20 | Added the Project 1 Part C AI disclosures, which can lower the report and video score. |
-| Oct 13 | Added the grade breakdown and the Project 2 dates, and corrected the viva voce description: it is a group presentation. |
-| Sep 30 | Added the stand-up schedule and late penalties, and late penalties for retrospectives. Late stand-ups, retrospectives and peer evaluations are now listed as exceptions to the no-late-work rule. |
-| Sep 28 | Added the retrospective template and due dates, including a practice round on Thu Oct 1. |
-| Sep 25 | Added group contract penalties and the Thu Oct 1 re-submission deadline. |
-| Sep 24 | Reworded for readability. |
+| Dec 28 | Added what happens when a stand-up is late. |
+| Dec 28 | Added the due time for stand-ups: Fridays at 5pm. |
+| Dec 28 | Posted the Spring 2027 project overview. |
 
 </details>
 
+> [!NOTE]
+> Details are coming. We will post the instructions and marking for each part here before you start it. Every due date is already on the [Schedule](schedule.md?view=deadlines&sort=type).
+
 ## Overview
 
-The course project runs the whole term. It is where you use most of what you learn on something real. There are two projects, and both mix individual and group work.
+The project runs all term. You work in a group of 4 or 5 students from your lab section, and you get time for it in the [labs](labs.md).
 
-Groups are 4 to 5 students. They were formed in September, through a group formation activity in Lab 1 and the group formation survey.
+You will:
 
-Groups do not span lab sections. Everyone in your group attends the same section, so you share lab time and have the same lead TA (teaching assistant) to go to.
+- **Test AI detectors** and report how well they work.
+- **Study a real case** where an algorithm caused harm, and explain it in a video.
+- **Build a web app** with your group, and test it with other students.
+- **Present your work** in the viva voce, a short live presentation where your group answers questions.
 
-Each project is built from several parts. You submit them separately, not as one package at the end. The last part of each project is a presentation.
+| Part | Weight | Due |
+| :--- | :----- | :-- |
+| AI detector report | 3% | Tue Feb 2 |
+| Case study video project | 5% | Mon Feb 22 |
+| Web application project | 5% | Tue Mar 23 |
+| Viva voce presentation | 10% | One of Apr 5, 7 or 9 |
+
+Together, the project is 23% of your course grade.
+
+Your [weekly stand-ups](#weekly-stand-ups) are a separate 5% of your course grade.
 
 > [!WARNING]
-> To pass this course, you must achieve at least 50% on the course project. See [Course Evaluation](syllabus.md#course-evaluation) for how much the project is worth.
+> You need to pass the project to pass this course. See the [Passing Criteria](syllabus.md#passing-criteria).
 
-## Project 1: From Data to Decisions
+## How your marks are worked out
 
-Runs from Week 2 to Week 8. Full details are on the [Project 1](project-1.md) page.
+The AI detector report and the web application each get one group mark. Everyone in the group gets that same mark.
 
-Project 1 is about telling real from synthetic (computer-generated), and noticing where automated judgements go wrong. You will look at your own online footprint and test how well AI-detection tools actually perform. You will also study a documented case where an algorithmic system caused harm.
+The case study video and the viva voce also get a group mark, made of two parts:
 
-It has three parts, a mix of individual and group work:
+- **95%** is the video or the viva voce itself.
+- **5%** is your group's retrospective: Retrospective 1 for the video, Retrospective 2 for the viva voce.
 
-- [Part A](project-1.md#part-a-your-digital-footprint), your digital footprint. Individual.
-- [Part B](project-1.md#part-b-the-ai-detector-experiment), the AI detector experiment. Group.
-- [Part C](project-1.md#part-c-algorithmic-bias-case-study), an algorithmic bias case study. Group, and assessed through a written report and a recorded video presentation.
+A retrospective gets 100% if it answers every question, 50% if an answer is missing, and 0% if your group does not submit it. A late retrospective is still marked this way, and the [late penalty](#retrospectives) is taken off as well. Retrospective 0 is practice. It is not marked, but your group must still submit it, and there is a small penalty if it is late.
 
-## Project 2: From Blocks to Code
-
-Runs from Week 8 to Week 13. Full details are on the [Project 2](project-2.md) page, and every deadline is in its [What you hand in](project-2.md#what-you-hand-in) table.
-
-Project 2 is about moving from visual programming (building programs from blocks) into real code, and being able to explain what you built. You will fix a Python program and explain each bug, build a small web app with Microsoft Copilot and test that it works, then demonstrate it and answer questions about it in person.
-
-It has three parts, a mix of individual and group work:
-
-- [Part A](project-2a.md), debugging a Python program, done in your Lab 7. Individual. Due the day after your lab, the same way as Project 1 Part A.
-- [Part B](project-2b.md), building a web app with Microsoft Copilot and testing it. Group. It starts with your group's proposal, Pre-lab 8.
-- [Part C](project-2c.md), the viva voce: a short live presentation by your group, in Week 13. You demo your app and answer questions about the decisions behind it, and every member speaks. Group grade with an individual multiplier. Attending is mandatory and a [passing requirement](syllabus.md#passing-criteria).
-
-## Grade breakdown
-
-Use this breakdown to plan where your group spends its time. The project is 30% of your course
-grade, 15% for each project, and both projects have the same three parts. The weights below are
-percentages of your course grade.
-
-| Part | Weight | Who does it | Project 1 | Project 2 | How it is marked |
-| :--: | :--: | :-- | :-- | :-- | :-- |
-| A | 1% | Individual, in lab | Your digital footprint | Debugging a Python program | Complete, partial or incomplete |
-| B | 4% | Group, with lab time to work on it. In Project 1, it starts with some individual work | The AI detector experiment | Building a web app with Copilot | A rubric, with one grade for the group |
-| C | 10% | Group, with an individual multiplier | Algorithmic bias case study: a report and a recorded video | Viva voce: a live group presentation | A rubric, plus your stand-ups and the retrospective |
-
-### What makes up Part C <!-- {docsify-ignore} -->
-
-Part C is the heaviest part of each project. Most of it is your group's main deliverable, and the
-rest comes from your stand-ups and the retrospective. Post every stand-up and complete the
-retrospective together. They are small marks, but they depend only on you and your group showing
-up.
-
-| Component | Share of Part C | Of your course grade | Marked as | Based on |
-| :-- | :--: | :--: | :-- | :-- |
-| Report and video (Project 1), or viva voce (Project 2) | 90% | 9% | A rubric with four bands | Your group's work |
-| Stand-ups | 5% | 0.5% | Each stand-up: complete, partial or incomplete | Your own posts |
-| Retrospective | 5% | 0.5% | Complete, partial or incomplete | Your group's work |
-
-- Project 1 Part C counts stand-ups 1 to 4 and the Project 1 retrospective. Project 2 Part C
-  counts stand-ups 5 to 9 and the Project 2 retrospective.
-- Stand-up 0 and the practice retrospective are not marked, but they are still required, and their
-  late penalties come off Project 1 Part C.
-- Project 1's report has two AI disclosures from every member on its cover page. They earn no
-  points, but each missing disclosure takes 2 points off the report and video score, and a Yellow
-  or Red without its note takes 1 point off. See [AI disclosures](project-1.md#ai-disclosures).
-- A stand-up is complete when you post it yourself and it answers all three questions, partial
-  when it is missing an answer, and incomplete when it is not posted. A late stand-up can still be
-  complete. Its late penalty is separate.
-- A retrospective is complete when it answers all three of its questions, partial when it is
-  missing an answer, and incomplete when it is not submitted.
-
-### Your individual Part C mark <!-- {docsify-ignore} -->
-
-Part C is the only group part where your mark can differ from your teammates' marks. This is
-deliberate: it lets your grade reflect your own contribution, not only your group's. It is worked
-out in four steps:
-
-1. Add up the three components: 90% report and video (or viva voce), 5% your stand-ups, and 5% the
-   retrospective.
-2. Subtract any late retrospective penalty. It comes off for the whole group.
-3. Multiply by your [peer evaluation](project-peer-evaluation.md) multiplier.
-4. Subtract any late stand-up penalties, and for Project 1, any late iPeer 0 penalty.
-
-Your teammates rate your contribution across Parts B and C, so the work you do in Part B counts
-toward your multiplier. The multiplier changes only your Part C mark. Parts A and B are not
-multiplied.
+Your group mark is then multiplied by your own [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula). This is why teammates can get different marks for the video and the viva voce. [Late stand-ups](#late-stand-ups) lower your multiplier.
 
 <details>
-<summary>Worked example</summary>
+<summary>Worked example for the case study video</summary>
 
-Your group's report and video scores 85%, and its retrospective is complete. You posted stand-ups 1
-to 4, and one of them was missing an answer, so your stand-ups score (1 + 1 + 1 + 0.5) ÷ 4 = 87.5%.
-Your peer evaluation multiplier is 0.95, and nothing was late.
+Your group's video scores 85%, and Retrospective 1 answers every question. Nothing was late, and your multiplier is 0.95.
 
 | Step | Calculation | Result |
-| :-- | :-- | :--: |
-| 1. Add up the components | 0.90 × 85 + 0.05 × 87.5 + 0.05 × 100 | 85.875 |
-| 2. Late retrospective penalty | None | 85.875 |
-| 3. Peer evaluation multiplier | 85.875 × 0.95 | 81.58 |
-| 4. Late stand-up and iPeer 0 penalties | None | 81.58% |
-
-Part C is 10% of your course grade, so 81.58% on Part C adds 8.16% to your course grade.
+| :--- | :---------- | :----- |
+| Group mark | (0.95 × 85) + (0.05 × 100) | 85.75% |
+| Your own mark | 85.75 × 0.95 | 81.46% |
 
 </details>
 
 ## Group process
 
-Alongside the project parts themselves, three things run all term: weekly stand-ups, retrospectives, and peer evaluation. Your group contract, written at the start, sets out how your group handles all of them.
-
-### Weekly stand-ups
-
-A stand-up is a short written progress update. Every Friday, each student posts three or four sentences in their group's Ed Discussion channel. Ed Discussion is the course's online discussion forum. Your post covers what you did, what is next, and what is blocking you. Posting on Ed instead of emailing us means your group and your TA can both see it. That makes it the easiest way to flag a blocker before it becomes a problem. Stand-up 0, on Oct 2, is a practice round, but it is still required. Stand-ups 1 to 4 count toward your individual Project 1 Part C mark, and stand-ups 5 to 9 count toward Project 2 Part C. Each one is marked complete, partial or incomplete, and together they are 5% of Part C. See [What makes up Part C](#what-makes-up-part-c). Late stand-ups lose marks, and every student gets one free late stand-up for the term. The schedule and penalties are in [Weekly stand-ups](project-1.md#weekly-stand-ups).
-
-### Retrospectives
-
-A retrospective is a group conversation about how you worked together and what to improve next time. Your group meets, talks it through, and fills in one shared copy of the template. There are three rounds, each due on the same day as a round of [peer evaluation](project-peer-evaluation.md):
-
-| Round | Focus | Due |
-| :-- | :-- | :-- |
-| 0, practice round | Completing the group contract | Thu Oct 1 |
-| 1 | Teamwork during Project 1 | Thu Oct 29 |
-| 2 | Teamwork during Project 2, and lessons for future groups | Thu Dec 3 |
-
-All three are due at 11:59pm Pacific. The retrospectives after Project 1 and Project 2 are each 5% of that project's Part C, marked complete, partial or incomplete. See [What makes up Part C](#what-makes-up-part-c).
-
-Your group must submit every retrospective, including the practice round, even if it is late. A retrospective that has not been submitted keeps getting the late penalty until your group submits it. The penalty comes off your group's grade for Part C, so every member loses the same amount. Your peer evaluation multiplier is then applied to that lower grade.
-
-| Round | Penalty for every 12 hours late, or part of 12 hours | Taken off |
-| :-- | :--: | :-- |
-| 0, practice round | 0.25% | Your group's grade for Project 1 Part C |
-| 1 | 1% | Your group's grade for Project 1 Part C |
-| 2 | 1% | Your group's grade for Project 2 Part C |
-
-The free late stand-up does not apply to retrospectives.
-
-<details>
-<summary>Worked example</summary>
-
-Your group scores 85% on Project 1 Part C. Your group submitted the practice retrospective 5 hours late, and the Project 1 retrospective 20 hours late. Part of a 12-hour period counts as a full one.
-
-| Item | Calculation | Group grade for Part C |
-| :-- | :-- | :--: |
-| Group grade | | 85% |
-| Practice retrospective, 5 hours late, 1 period | 85 − (1 × 0.25) | 84.75% |
-| Project 1 retrospective, 20 hours late, 2 periods | 84.75 − (2 × 1) | 82.75% |
-
-A member with a peer evaluation multiplier of 0.95 then gets 82.75 × 0.95 = 78.61% on Part C, before any stand-up penalties.
-
-</details>
-
-One member submits the group's copy on Canvas. Finish the group discussion before you start iPeer, then complete iPeer on your own. Guidance for running a retrospective is on [Group Work Resources](group-work-resources.md#retrospectives-and-peer-evaluation).
-
-Use the retrospective template, available in both formats:
-
-- [Group Retrospective Template (PDF)](https://parsa-rajabi.github.io/CPSC-100/assets/group-resources/group-retrospective.pdf)
-- [Group Retrospective Template (Word)](https://parsa-rajabi.github.io/CPSC-100/assets/group-resources/group-retrospective.docx)
-
-### Peer evaluation
-
-In peer evaluation, group members rate each other's contribution to Parts B and C. It runs in iPeer and acts as a multiplier on your whole Part C mark, the heaviest part of each project. It is what allows people in the same group to end up with different grades. [Your individual Part C mark](#your-individual-part-c-mark) shows the steps, and [Project Peer Evaluation](project-peer-evaluation.md) has the formula and the criteria.
+These run alongside the project.
 
 ### Group contract
 
-Your contract is a written agreement within your group. It sets out roles, expectations, how you communicate, and how you resolve conflict. Name specific behaviours, timelines, and consequences. "We will communicate well" is not a contract.
+Your group agrees on how you will work together and writes it down. Templates and advice are on [Group Work Resources](group-work-resources.md).
 
-Your group wrote its contract in September, and it governs how your group works for the rest of the term. Revisit it before each graded peer evaluation. Guidance is on [Group Work Resources](group-work-resources.md).
-
-Use the contract template, available in both formats:
-
-- [Group Contract Template (PDF)](https://parsa-rajabi.github.io/CPSC-100/assets/group-resources/group-contract-template.pdf)
-- [Group Contract Template (Word)](https://parsa-rajabi.github.io/CPSC-100/assets/group-resources/group-contract-template.docx)
-
-<details>
-<summary>Contract deadlines and penalties, from September</summary>
+- **Due:** Mon Jan 25 at 11:59pm. Your TA approves it or sends it back for changes.
+- **Revised contract:** due Mon Feb 1 at 11:59pm, if yours was sent back. Your first re-submission is free.
 
 > [!ATTENTION]
-> You cannot proceed with the group project until your TA has approved your contract.
+> Your group can't start the next part of the project until your TA approves your contract. If your contract is late, you still have to submit it. Keep working on the AI detector report while you wait for approval. The report is still due Tue Feb 2.
 
-The contract was due Fri Sep 25 at 11:59pm. Your TA either approves it or sends it back for revision. Re-submissions were due Thu Oct 1 at 11:59pm. Your group gets one free revision, so treat the first submission as the real one. Guidance for writing the contract is on [Group Work Resources](group-work-resources.md).
+Penalties come off your group's AI detector report mark, for every member. They add up, and the mark can't go below 0%.
 
-A late contract is still required, because your group cannot move ahead without an approved one. Penalties come off your group's grade for [Project 1 Part B](project-1.md#part-b-the-ai-detector-experiment), so every member loses the same amount.
-
-| What happens | Penalty on Part B |
-| :-- | :-- |
-| Your submission is late | 25% for each started 24-hour period after its deadline |
+| What happens | Penalty |
+| :----------- | :------ |
+| Your submission is late | 25% for each 24 hours, or part of 24 hours, after its deadline |
 | You re-submit more than once | 10% for each re-submission after the first |
 
-The penalties add up, and Part B cannot go below 0%.
+These are percentage points. For example, your group scores 85% on the AI detector report. You submitted the contract 30 hours late, which counts as two 24-hour periods (50 points off), and you re-submitted twice (10 points off for the second time). Everyone in the group gets 85 − 50 − 10 = 25%.
+
+### Weekly stand-ups
+
+A stand-up is a short written update: what you did, what is next, and what is blocking you. You post one most weeks, on PrairieLearn.
+
+Stand-ups are due **Fridays at 5pm** Vancouver time. Stand-up 8 is due one day early, on Thu Mar 25 at 5pm, because Fri Mar 26 is a holiday (Good Friday).
+
+Stand-ups are 5% of your course grade, and they are your own mark, not your group's. Stand-ups 1 to 10 count for 0.5% each. Stand-up 0 is practice. It is not marked, but you must still post it.
+
+A stand-up gets full marks if it answers every question, half marks if an answer is missing, and 0 if you do not post it. Every due date is on the [Schedule](schedule.md?view=deadlines&sort=type).
+
+#### Late stand-ups
+
+Your group needs your stand-up while it is still current. If you post late, you still get the marks, but points come off your [peer evaluation](project-peer-evaluation.md) score, which is out of 30.
+
+| When you post | Stand-up marks | Points off |
+| :------------ | :------------- | :--------- |
+| By the due time | Yes | None |
+| Late, by Sunday 11:59pm | Yes | 0.5 |
+| Late, by Tuesday 11:59pm | Yes | 1 |
+| Late, by 5pm on the next Friday | Yes | 1.5 |
+| After that, or never | No | 2 |
+
+"Yes" means we mark it as usual: full marks, or half marks if an answer is missing. The points still come off.
+
+- **Stand-ups 1 to 4** affect your Peer evaluation 1 score, which changes your case study video mark.
+- **Stand-ups 5 to 10** affect your Peer evaluation 2 score, which changes your viva voce mark.
+- **Stand-up 0** is practice, so nothing comes off if it is late.
+
+The points add up. For Stand-up 8, the next Friday is Apr 2, not Mar 26. These times stay the same during holidays and Reading Break. The 24-hour limit in [Late Deliverables](syllabus.md#late-deliverables) does not apply to stand-ups.
 
 <details>
-<summary>Worked example</summary>
+<summary>Worked example for late stand-ups</summary>
 
-Your group scores 85% on Part B. You submitted the contract 30 hours late, which counts as two started 24-hour periods. Your TA sent it back twice, so you re-submitted twice, both by Thu Oct 1. The first re-submission was free, and the second one was not.
+Your teammates give you an average of 27 out of 30 in Peer evaluation 2. You posted one stand-up on Saturday (0.5 points off) and one on Monday (1 point off). The others were on time.
 
-| Item | Change | Part B |
-| :-- | :--: | :--: |
-| Group grade | | 85% |
-| Late, two started 24-hour periods | -50 | 35% |
-| One re-submission after the free one | -10 | 25% |
+| Step | Calculation | Result |
+| :--- | :---------- | :----- |
+| Your score | 27 − 0.5 − 1 | 25.5 out of 30 |
+| Your multiplier | 25.5 ÷ 30 | 0.85, instead of 0.90 |
 
-Everyone in the group gets 25% on Part B.
-
-</details>
+If your group's viva voce mark is 80%, your own mark is 80 × 0.85 = 68%, instead of 72%.
 
 </details>
 
-### If contribution is uneven
+### Retrospectives
 
-By default, everyone in a group receives the same grade for the work the group submits together. If lab records and peer evaluations agree that somebody contributed significantly less, that person's grade may be adjusted down.
+A retrospective is a group conversation about how you worked together and what to improve. There are three, and your group submits each one on Canvas. The template and advice are on [Group Work Resources](group-work-resources.md#retrospectives-and-peer-evaluation).
 
-Raise problems early. Fixing a group takes one to two weeks to actually work. If you leave it until the week before a deadline, there's no time left for anything to change.
+| Round | Due | Late penalty | Taken off |
+| :---- | :-- | :----------- | :-------- |
+| Retrospective 0, practice | Wed Jan 27 | 0.25% per 12 hours | Your group's case study mark |
+| Retrospective 1 | Wed Feb 24 | 1% per 12 hours | Your group's case study mark |
+| Retrospective 2 | Wed Apr 7 | 1% per 12 hours | Your group's viva voce mark |
+
+All three are due at 11:59pm Vancouver time. Part of 12 hours counts as a full 12 hours. Penalties add up, and they are percentage points: 1% off a mark of 85% gives 84%.
+
+Your group must submit every retrospective, including the practice round, even if it is late. The 24-hour limit in [Late Deliverables](syllabus.md#late-deliverables) does not apply to retrospectives. The penalty keeps growing until your group submits it. It comes off your group's mark before your [peer evaluation multiplier](project-peer-evaluation.md#peer-evaluation-multiplier-formula) is applied.
 
 <details>
-<summary>How to escalate a problem in your group</summary>
+<summary>Worked example for late retrospectives</summary>
 
-1. Talk to your teammates, using the process in your contract. Keep a record of what you tried.
-2. If talking did not fix it, bring it to your TA with that record.
-3. If the TA cannot resolve it, ask us to step in. Contact us at least 12 days before the deadline. Set up a meeting at least 9 days before it, with everyone present.
+Your group's case study mark is 85%, with Retrospective 1 already counted in it. Retrospective 0 was 5 hours late, which counts as one 12-hour period. Retrospective 1 was 20 hours late, which counts as two.
 
-Full details are in the [syllabus](syllabus.md#importance-of-group-work-and-participation-policy) and on [Group Work Resources](group-work-resources.md#conflict-resolution).
+| Step | Calculation | Group mark |
+| :--- | :---------- | :--------- |
+| Retrospective 0, one period late | 85 − (1 × 0.25) | 84.75% |
+| Retrospective 1, two periods late | 84.75 − (2 × 1) | 82.75% |
+
+Each member's own multiplier is then applied to 82.75%.
 
 </details>
 
-## Where to submit
+### Peer evaluation
 
-Project parts and retrospectives go to Canvas, UBC's online course platform. Weekly stand-ups are posted on Ed Discussion. Peer evaluations run in iPeer, UBC's tool for rating teammates' contribution. Lab work is submitted separately. See the [Labs](labs.md) page.
-
-The tools are the ones you already use in lab. One is Snap! at [snap.berkeley.edu](https://snap.berkeley.edu), which runs in your browser. The other is Jupyter, for Python later in the term.
-
-> [!ATTENTION]
-> Late project parts are not accepted. A Part A, B or C submitted after its deadline is not marked.
->
-> Some submissions are exceptions. A late one is still required, and it costs marks instead:
->
-> - The group contract. See [Group contract](#group-contract).
-> - Weekly stand-ups. See [Weekly stand-ups](project-1.md#weekly-stand-ups).
-> - Retrospectives. See [Retrospectives](#retrospectives).
-> - Peer evaluations. See [Late Peer Evaluations](project-peer-evaluation.md#late-peer-evaluations).
-
-Submit a partial document rather than nothing. An incomplete submission earns marks, and a missing one does not. If something serious or ongoing is happening, use the [academic concession](syllabus.md#academic-concessions) process. An academic concession is UBC's formal way of giving you flexibility when something serious affects your studies. Tell us early, not afterwards.
+You rate how much each teammate contributed, on iPeer. There are three rounds, each due the day after a retrospective. How it works is on [Project Peer Evaluation](project-peer-evaluation.md).
 
 ## Related
 
-- [Project Peer Evaluation](project-peer-evaluation.md) - the multiplier and criteria
-- [Group Work Resources](group-work-resources.md) - roles, communication, conflict
-- [Labs](labs.md) - where most project work happens
-- [Schedule](schedule.md) - deadlines in context
-- [Course Evaluation](syllabus.md#course-evaluation) - the whole grade breakdown
+- [Schedule](schedule.md): every due date and where to submit
+- [Labs](labs.md): section times and what each lab is for
+- [Group Work Resources](group-work-resources.md): contracts, roles and solving problems in your group
+- [Project Peer Evaluation](project-peer-evaluation.md): how ratings affect your mark

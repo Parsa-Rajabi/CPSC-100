@@ -23,17 +23,11 @@ Run `npm test` before merging any change to `docs/demos/`. After a change to
 
 ## On GitHub
 
-`.github/workflows/card-demos.yml` runs every test on pull requests and pushes to `main`,
-but only when one of these changes: `docs/demos/`, `tests/`, the workflow itself, or the
-Card Demos line in `docs/_sidebar.md` and the lines around it. Edits to other course pages
-and the rest of the sidebar do not run it. To run it anyway, for example after updating
-docsify, start it by hand from the Actions tab.
+No tests start on GitHub by themselves. Run the tests on your own computer before merging. The two
+workflows, `card-demos.yml` and `wrapped.yml` in `.github/workflows/`, start only by hand, from
+the Actions tab.
 
-A pull request that changes `docs/index.html` or `docs/assets/css/` (and nothing above) runs
-one smaller job instead: the unit tests, then `site.spec.js` and `theme.spec.js` in Chromium.
-It never runs on a push to `main`.
-
-It runs inside Playwright's own Linux image, the same version as `package.json`, with one
+They run inside Playwright's own Linux image, the same version as `package.json`, with one
 job each for Chromium, Firefox and WebKit (the engine behind Safari on iPhones).
 When a run fails, its screenshots, traces and error details are attached to the run as
 `test-results`.
@@ -94,6 +88,12 @@ When a run fails, its screenshots, traces and error details are attached to the 
   works with Space and Enter, shows keyboard focus, appears once, works with storage blocked,
   and redraws the Communication flowchart. These read computed styles, so they also catch a
   change to the docsify theme on its CDN. Like `site.spec.js`, they need the network.
+- `schedule.spec.js`: "This week" on the Schedule page is right through the term, follows
+  Vancouver time on any device, and moves on in a page left open. The calendar has a legend
+  even with the filter closed, and it leaves out what the filter hides. The No class tab
+  and Busy weeks have every day without a class.
+  Drop-in hours show on every day that has them, with the changed days outlined,
+  and every deadline says where to submit it. It needs the network too.
 - `visual.spec.js`: screenshots of 20 key states, including the tour, a tooltip and the
   first-visit banner, compared with the saved images in `browser/visual.spec.js-snapshots/`.
 
@@ -119,7 +119,7 @@ after a deliberate change, either run the update inside the same image as GitHub
 docker run --rm -v "$PWD/..":/work -v /work/tests/node_modules -w /work/tests mcr.microsoft.com/playwright:v1.61.1-noble sh -c "npm ci && npm run test:update-screenshots"
 ```
 
-or push the change: the failed run attaches the new images under `test-results`, to look
+or push the change and start the workflow by hand: the failed run attaches the new images under `test-results`, to look
 at and then commit.
 
 ## Firefox and Safari

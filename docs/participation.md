@@ -1,8 +1,5 @@
 # Course Participation
 
-> [!NOTE]
-> This page is in development. Details will be filled in as the term goes on. What is here shows you what to expect.
-
 <details class="changelog">
 <summary>Changelog</summary>
 
@@ -10,8 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
-| Nov 1 | The project work day moved to Mon Nov 23, with no class. |
-| Sep 24 | Clarified: one free lab late arrival per semester. Reworded for readability. |
+| Dec 28 | Updated the iClicker link, dates and number of lectures for Spring 2027. |
 
 </details>
 
@@ -23,7 +19,7 @@ The marks are for taking part, not for attendance alone. Turning up without answ
 
 Participation is graded at every lecture. Fridays additionally include hands-on in-class activities, so those sessions are more involved than a Monday or Wednesday, but every graded session counts the same.
 
-There are 35 lecture sessions this term. Two are not graded, leaving 33 that are, and your 6 lowest sessions are dropped automatically. That means roughly two full weeks of absence is already built into your grade before anything goes wrong.
+There are 28 in-person lectures this term. The first is not graded, leaving 27 that are, and your 6 lowest sessions are dropped automatically. That means two full weeks of absence is already built into your grade before anything goes wrong.
 
 Labs are not part of this component. Lab attendance is graded separately, on the [Labs](labs.md) page.
 
@@ -31,8 +27,8 @@ Labs are not part of this component. Lab attendance is graded separately, on the
 <summary>Setting up iClicker</summary>
 
 1. Install the iClicker app on your phone. This course is app-only; physical remotes are not supported.
-2. Join CPSC 100 using this link: [join.iclicker.com/MGAK](https://join.iclicker.com/MGAK)
-3. Use the first lecture, Sep 9, to check it works. That session is not graded, so it is a free trial run.
+2. Join CPSC 100 using this link: [join.iclicker.com/ISQN](https://join.iclicker.com/ISQN)
+3. Use the first lecture, Wed Jan 6, to check it works. That session is not graded, so it is a free trial run.
 
 There is no cost to you. You do not need a paid iClicker subscription for this course.
 
@@ -40,13 +36,19 @@ There is no cost to you. You do not need a paid iClicker subscription for this c
 
 ## Schedule
 
-Participation is recorded at every lecture, three times a week. Lecture times and the room are on the [syllabus](syllabus.md#lectures). Which sessions actually run, including holiday cancellations, is on the [Schedule](schedule.md).
+Participation is recorded at every in-person lecture, usually three times a week. Lecture times and the room are on the [syllabus](syllabus.md#lectures). Which sessions actually run, including holiday cancellations, is on the [Schedule](schedule.md).
 
-Two sessions are not graded. The first is Wednesday Sep 9, the opening day, which is used to test iClicker. The second is the project work day on Monday Nov 23, which has no class and is set aside for group work. Every other session counts, including Monday Dec 7, the course wrap-up and last day of class.
+These days are not graded:
+
+- **Wed Jan 6**, the first lecture, which is used to test iClicker.
+- **Flex days**, which have no class. Most have a take-home lecture instead.
+- **Viva voce days**, Apr 5 to 12.
+
+Every other lecture counts, including the last one on Fri Apr 2.
 
 ## Checking your record
 
-Grades are released after each session, and you have 48 hours from posting to report an error. Check them as they come in: a missing score is easy to fix in the same week and hard to reconstruct in December.
+Grades are released after each session, and you have 48 hours from posting to report an error. Check them as they come in: a missing score is easy to fix in the same week and hard to reconstruct in April.
 
 If your record for a session looks wrong, come to drop-in hours so we can sort it out. If we hear nothing from you, or you do not show up, that session stands as recorded.
 
@@ -58,7 +60,7 @@ Missing lectures will not fail you outright, unlike [missing labs](labs.md#atten
 
 There is no free late arrival for lectures. [Labs](labs.md) grant one for the whole semester, because arriving late there holds up your teammates rather than only yourself.
 
-If something serious or ongoing is happening, use the [academic concession](syllabus.md#academic-concessions) process rather than spending your drops on it. See [Course Communication](communication.md) for the right address.
+If something serious or ongoing is happening, use the [academic concession](syllabus.md#academic-concessions) process rather than spending your drops on it. You submit the form on Canvas.
 
 <details>
 <summary>Exact deductions</summary>

@@ -2,31 +2,31 @@
 
 Department of Computer Science, University of British Columbia (Vancouver, Point Grey Campus)
 
-Fall 2026, Term 1 - CPSC 100 (Section 101) || Computational Thinking (3)
+Spring 2027, Term 2 - CPSC 100 (Section 201) || Computational Thinking (3)
 
 ## Course Instructor
 
 - Parsa Rajabi (he/him)
   - Email: refer to [Course Communication](communication.md) for details.
   - Office: ICCS 255 
-- Office Hours/Drop-in Hours:
-  - Mondays 2:50-3:50pm SWING 110
-  - Wednesdays 2:50-3:50pm SWING 110
-  - Fridays 2:50-3:20pm SWING 110
+- Drop-in Hours:
+  - Mondays and Wednesdays 4:00-5:00pm in EOS 135
+  - Some weeks are different. The [Schedule](schedule.md) shows every change.
 
-Not sure where ICCS 255 or SWING 110 is? Check the [UBC Map](https://maps.ubc.ca/).
+Not sure where ICCS 255 or EOS 135 is? Check the [UBC Map](https://maps.ubc.ca/).
 
 > [!TIP]
-> Read [Course Communication](communication.md) first. It has the Ed Discussion sign-up link, a flowchart showing where each kind of question should go, and every email address for the teaching team.
+> Read [Course Communication](communication.md) first. It has the Ed Discussion link, a flowchart showing where each kind of question should go, and every email address for the teaching team.
 
-For teaching team profiles, lab section assignments, and TA drop-in hours, see the [Teaching Team](teaching-team.md) page.
+For teaching team profiles and lab section assignments, see the [Teaching Team](teaching-team.md) page. For drop-in hours, see the [Drop-in Hours](drop-in-hours.md) page.
 
 ## Lectures
 
 Delivery Method: In-person
 
-- Monday, Wednesday, Friday 2:00-3:00pm
-- West Mall Swing Space Building (SWNG), Floor 2, Room 222. [UBC Map](https://maps.ubc.ca/?code=SWNG)
+- Monday, Wednesday, Friday 3:00-4:00pm
+- Earth Sciences Building (ESB), Room 1012. [UBC Map](https://maps.ubc.ca/?code=ESB)
+- Canvas: [CPSC 100 on Canvas](https://canvas.ubc.ca/courses/199939). You submit project work here. Labs and stand-ups are on PrairieLearn.
 
 > [!WARNING]
 > This course requires significant commitment for both the teaching team and the students! See below:
@@ -62,7 +62,11 @@ We follow that life in three parts:
 
 ## Pre-requisites (unofficial)
 
-A strong attention to detail, a willingness to learn new problem-solving techniques, and a desire to work collaboratively with others. No prior computing experience is required.
+- **Desire and ability to work collaboratively in a group.** This is the most important one. You work in a group on a [project](project.md) that runs all term, and you must [pass the project](#passing-criteria) to pass the course.
+- Strong attention to detail.
+- Willingness to learn new problem-solving techniques.
+
+No prior computing experience is required.
 
 ## High-Level Learning Outcomes
 
@@ -79,15 +83,25 @@ Each of these is practiced in class and in lab, and assessed through the quizzes
 
 ## Course Evaluation
 
-Each component has its own page with the full details. Click through for format, grading, and what to do if you miss something.
+Click an item to open the page with its details.
 
-| Item                                 | Weight |      Schedule      |
-| :--------------------------------------- | :--------: | :--------------------: |
-| [Course Participation](participation.md) |     2%     |        In-class        |
-| [Labs](labs.md)                          |     8%     | Wednesdays + Thursdays |
-| [Project](project.md)                    |    30%     |  Throughout Semester   |
-| [Quizzes](quizzes.md)                    |    40%     | Wednesdays + Thursdays |
-| [Final Exam](final.md)                   |    20%     |  Sat Dec 19, 8:30am   |
+| Item | Weight | When |
+| :--- | :----- | :--- |
+| [Lecture participation](participation.md) | 2.5% | In class |
+| [Lab](labs.md) | 2.5% | Wednesdays |
+| [Snap assignment](labs.md) | 1% | Due Thu Jan 21 |
+| [Python assignment](labs.md) | 1% | Due Thu Mar 4 |
+| [AI detector report](project.md) | 3% | Due Tue Feb 2 |
+| [Case study video project](project.md) | 5% | Due Mon Feb 22 |
+| [Web application project](project.md) | 5% | Due Tue Mar 23 |
+| [Viva voce presentation](project.md) | 10% | One of Apr 5, 7 or 9 |
+| [Weekly stand-ups](project.md#weekly-stand-ups) | 5% | Most weeks, see the [Schedule](schedule.md) |
+| [Quizzes](quizzes.md) | 45% | See the [Schedule](schedule.md) |
+| [Final exam](final.md) | 20% | Between Apr 16 and 27, date to be announced |
+
+The AI detector report, case study video, web application and viva voce together make up the course project, 23% of your grade. The viva voce is a short live presentation where your group answers questions. Your stand-ups are marked separately.
+
+There are six quizzes. Your lowest one is dropped, and the other five count for 9% each.
 
 *Note: the course evaluation is subject to change until the end of the first week of classes. After this date, the evaluation will be considered final. Any changes will be communicated using a changelog.*
 
@@ -109,7 +123,7 @@ In this course, quizzes will be held in UBC's ORCA (Open Resource Centre for Ass
 
 Your assessments in this course will be self-scheduled in the ORCA. This means that for each assessment, students will be able to schedule a time to write in the ORCA in an available session within an assessment window (typically a few days). Sessions are typically available from around 11 AM until roughly 6 PM, Monday to Sunday, with reduced availability on Saturdays and Sundays. These hours are set by ORCA according to its operational needs and may change without notice, so check what is actually on offer when you book.
 
-Reservations for quizzes open at 10 AM on a Tuesday, about two weeks before the quiz window opens. Reservations for exam viewings open at 10 AM on the Sunday before the viewing window. The exact date for every quiz and viewing is on the [Quizzes](quizzes.md#schedule) page. If you miss your reservation, see [this section of the ORCA website](https://orca.ubc.ca/students/policies/#missed-reservations) for next steps.
+We will post the date reservations open for each quiz and each viewing (a session where you see your results) on the [Quizzes](quizzes.md#schedule) page. If you miss your reservation, see [this section of the ORCA website](https://orca.ubc.ca/students/policies/#missed-reservations) for next steps.
 
 How to enrol in PrairieTest and book a quiz, step by step, is on the [Quizzes](quizzes.md#booking-your-seat) page.
 
@@ -121,7 +135,7 @@ The project is a semester-long group assignment. Full details are on the [Projec
 
 To pass this course, you must:
 
-- attend at least 7 of the 9 graded labs in person
+- attend at least 9 of the 11 labs in person
 - achieve a passing grade (>50%) on the final exam
 - achieve a passing grade (>50%) on the course project
 - attend and participate in the project viva voce in person
@@ -154,15 +168,19 @@ More details here: https://students.ubc.ca/enrolment/courses/grades/
 
 Source: https://vancouver.calendar.ubc.ca/dates-and-deadlines
 
-|            Event             |           Date            |
-| :--------------------------: | :-----------------------: |
-|     First day of classes     |  Wednesday, Sept 9, 2026  |
-| Last day to drop without a W |   Monday, Sept 21, 2026   |
-|        Midterm Break         |     Nov 9 – 11, 2026      |
-|           Last lab           | Dec 2 (Wed) / Dec 3 (Thu) |
-|         Last lecture         |    Monday, Dec 7, 2026    |
-|      Final exam period       |      Dec 11-22, 2026      |
-|   [Final exam](final.md)     | Saturday, Dec 19, 2026, 8:30am |
+| Event | Date |
+| :---- | :--- |
+| First day of classes | Wed Jan 6, 2027 |
+| Last day to add the course | Fri Jan 8, 2027 |
+| First lab | Wed Jan 13, 2027 |
+| Last day to drop without a W | Mon Jan 18, 2027 |
+| Family Day and Reading Break, no classes | Feb 15 to 19, 2027 |
+| Good Friday, no class | Fri Mar 26, 2027 |
+| Easter Monday, no class | Mon Mar 29, 2027 |
+| Last lab | Wed Mar 31, 2027 |
+| Last day of classes | Mon Apr 12, 2027 |
+| Final exam period | Apr 16 to 27, 2027 |
+| [Final exam](final.md) | To be announced |
 
 A week-by-week view of lecture topics, labs, and deliverables is on the [Schedule](schedule.md) page.
 
@@ -204,7 +222,7 @@ For practical guidance on completing the group contract, setting team expectatio
 
 In addition to all university rules, regulations, and academic guidelines, the following policies will hold in CPSC 100:
 
-- Attendance and prompt arrival is expected at all classes and labs. In addition, there will be participation marks for in-class and lab activities.
+- Attendance and prompt arrival is expected at all classes and labs. Lecture participation and labs are marked separately.
 - If you submit it, you should be able to explain it. This applies no matter where the work came from: a teammate, a classmate, documentation, a tutorial, or an AI tool. Being able to explain your own submitted work is the baseline expectation in this course.
 - Make-up assessments are not offered for ordinary absences. Built-in flexibility covers short-term disruption; serious circumstances go through the [academic concession](#academic-concessions) process.
 
@@ -214,7 +232,7 @@ We will read articles, watch videos, and explore other resources as a class. The
 
 ## Course Communication Conventions
 
-All of it lives on one page: [Course Communication](communication.md). That page has the Ed Discussion sign-up link, a flowchart showing where each kind of question belongs, every teaching team email address, and what to include in an email.
+All of it lives on one page: [Course Communication](communication.md). That page has the Ed Discussion link, a flowchart showing where each kind of question belongs, every teaching team email address, and what to include in an email.
 
 ### Professionalism <!-- {docsify-ignore} -->
 
@@ -245,7 +263,7 @@ A more detailed description of academic integrity, including the University's po
 
 ### Artificial Intelligence (AI) Policy
 
-See the [Artificial Intelligence Use Policy](ai-policy.md) page for details on how AI tools may be used in this course.
+We will write the AI policy for this course together in class. You will then have 48 hours to review it. The [Artificial Intelligence Use Policy](ai-policy.md) page explains how this works, and what applies until the policy is ready.
 
 ### Course Waitlist <!-- {docsify-ignore} -->
 
@@ -257,13 +275,13 @@ See the [Artificial Intelligence Use Policy](ai-policy.md) page for details on h
 
 All course items (e.g. labs, projects, etc.) have a specific due date and time. Your work is late if it is not turned in by the deadline. Labs and projects can be submitted up to 24 hours after the due date with a 25% penalty (unless explicitly stated otherwise). After 24 hours, the submission will not be accepted and a score of zero will be assigned. 
 
-Exams including quizzes and the final exam must be taken at the scheduled time. No make-up exams will be given except in cases of documented medical or compassionate reasons.
+Exams including quizzes and the final exam must be taken at the scheduled time. No make-up exams will be given except for medical or compassionate reasons, through an [academic concession](#academic-concessions).
 
 Make-up assessments (including participation, labs, quizzes, project, exams) will not be given. Sometimes life gets in the way of schedules. Sickness or other unplanned or extraordinary events happen and will be dealt with individually. It is your responsibility to ensure your situation is known to the instructor as soon as reasonably possible. You are accountable for being heard, which means you need to ensure that the instructor heard you.
  
 While "life happens," poor planning by you does not count. And definitely do not wait to discuss gray areas. For example, say an interview opportunity comes up, which is good news. Don't wait until the day before the lab is due to tell us you could not finish it because you were preparing. That would be considered poor planning. Good planning would be to alert the TA or Instructor that you got the interview and, while you hope to finish the lab, there is a concern. Then when you don't finish on time, it's clear that you planned your time and that will be taken into consideration. These "good planning" situations will be considered individually as per the instructor's discretion.
 
-In all cases, exceptional situations are considered on an individual basis, subject to the approval of the instructor and supported by legitimate and verified documentation. Refer to the academic concessions section below for more details.
+In all cases, exceptional situations are considered on an individual basis, subject to the approval of the instructor. Include supporting documents if you have them. We may ask for more. Refer to [Academic Concessions](#academic-concessions) below for more details.
 
 ### Academic Accommodations and the Centre for Accessibility
 
@@ -275,14 +293,15 @@ Start early. Registration with the Centre is a multi-step process and can take s
 
 1. Register with the Centre for Accessibility. You must be registered before you can request accommodations.
 2. Send your Letter of Accommodation (LOA). Once registered, you send your LOA to your instructors through [Clockwork](https://students.ubc.ca/about-student-services/centre-for-accessibility/after-registering-with-the-centre-for-accessibility), the Centre's online portal. Do this as soon as possible, and preferably within the first two weeks of class. Sending your LOA is also what unlocks exam booking and note-taker services.
-3. Upload a copy of your LOA to Canvas, using [this assignment](https://canvas.ubc.ca/courses/190791/assignments/2578823). Clockwork delivers your letter to the instructor, but a copy on Canvas keeps it on file for the teaching team, who arrange the day-to-day accommodations in lab.
-4. Book your own accommodated sittings. For quizzes this happens in ORCA, described below. For the final exam, the steps will be announced with its format on the [Final Exam](final.md) page.
+3. Upload a copy of your LOA as a PDF to the CfA Letters and Accommodations assignment on [Canvas](https://canvas.ubc.ca/courses/199939/assignments). Clockwork delivers your letter to the instructor, but a copy on Canvas keeps it on file for the teaching team, who arrange the day-to-day accommodations in lab.
+4. Email the course admin address on [Course Communication](communication.md#email-addresses) to confirm that your accommodations are in place. Please be patient, because the first 2 to 3 weeks of term are busy for email.
+5. Book your own accommodated sittings. For quizzes this happens in ORCA, described below. For the final exam, the steps will be announced with its format on the [Final Exam](final.md) page. If you write the final with the Centre for Accessibility, you must also confirm it with us by email 10 days before the exam.
 
 #### Accommodated sittings in ORCA
 
-Our quizzes run in [ORCA](#self-scheduled-assessments-in-orca), and ORCA hosts most accommodations itself. If your accommodations are on ORCA's supported list, you book an ORCA session the same way everyone else does, and your accommodations are applied there.
+Our quizzes run in [ORCA](#self-scheduled-assessments-in-orca), and ORCA hosts most accommodations itself. If your accommodations are on ORCA's supported list, you must write in ORCA. You book a session the same way everyone else does, and your accommodations are applied there.
 
-The guidance below is quoted from ORCA's [CfA Accommodations page](https://orca.ubc.ca/students/cfa-accommodations/), last updated September 7, 2026. Check that page for any changes since.
+The guidance below is quoted from ORCA's [CfA Accommodations page](https://orca.ubc.ca/students/cfa-accommodations/), last updated November 9, 2026. Check that page for any changes since.
 
 > You will be writing your exam in the ORCA if you have one or more of the following accommodations:
 >
@@ -294,12 +313,12 @@ The guidance below is quoted from ORCA's [CfA Accommodations page](https://orca.
 > - Computer
 > - Calculator
 > - Timer
-> - Fan
+> - Fan (students should bring their own personal fan)
 > - Clocks
 > - White Noise Machine
 > - Exam announcements/instructions in writing
-> - Formula sheets for exams
-> - Computer with Spellchecking
+> - Formula sheets for exams (digital version only)
+> - Computer with Spellchecking (not available in Lockdown Browser)
 >
 > If you have any exam accommodations other than the ones listed above, then you should plan to write with the CfA and must register for your quiz or exam by their deadline. If you have any concerns about your accommodations being met, please reach out to your Accessibility Advisor for discussion.
 
@@ -325,6 +344,12 @@ Booking an accommodated sitting is your responsibility, and the deadlines are se
 
 If anything about your own accommodations is unclear, contact us early rather than close to an assessment.
 
+#### If your accommodations allow occasional extensions
+
+Talk to the course instructor at least 5 business days before the due date, at [drop-in hours](drop-in-hours.md) or by email to the course admin address on [Course Communication](communication.md#email-addresses). Extensions are not automatic, and without this notice an extension will not be possible.
+
+If something unexpected happens and you cannot give 5 business days' notice, see [Academic Concessions](#academic-concessions).
+
 #### Where to go with questions
 
 - About your accommodations, registration, or booking: contact the Centre for Accessibility directly at info.accessibility@ubc.ca or 604-822-5844.
@@ -334,13 +359,37 @@ Arrangements specific to individual assessments are on the [Quizzes](quizzes.md)
 
 ### Academic Concessions
 
-Accommodations and concessions are different things. Accommodations, above, are ongoing and arranged through the Centre for Accessibility. Concessions, below, are for short-term unanticipated events.
+Accommodations and concessions are different things. Accommodations, above, are ongoing and arranged through the Centre for Accessibility. Concessions, below, are for unexpected events, or serious situations that affect your studies during the term.
 
 UBC Faculty of Science recognizes that experiencing a challenging emergency or unanticipated event is impactful on a student's ability to fulfill close in time academic commitments. In such circumstances, we want to ensure that you are well connected to support resources and to help you navigate your academic options.
 
-If you experience an emergency or unanticipated event that is impacting your ability to meet academic commitments, please refer to the [Science Academic Concessions Process](https://students.ubc.ca/enrolment/academic-learning-resources/academic-concessions/) for guidance on how to proceed. This resource provides information on the types of support available, the process for requesting concessions, and the documentation required.
+If you experience an emergency or unanticipated event that is impacting your ability to meet academic commitments, please refer to the [Science Academic Concessions Process](https://students.ubc.ca/enrolment/academic-learning-resources/academic-concessions/) for guidance on how to proceed. This resource provides information on the types of support available, the process for requesting concessions, and the documentation you may need.
 
-For in-term concessions, please complete this [Student Declaration of Academic Concession Form](https://parsa-rajabi.github.io/CPSC-100/assets/academic-concession.pdf) and submit it, alongside any supporting documentation, using [this Canvas assignment](https://canvas.ubc.ca/courses/190791/assignments/2578828).
+#### When you need one
+
+The course already drops some of your lowest [quizzes](quizzes.md#if-you-miss-a-quiz), [labs](labs.md#attendance-and-late-arrival) and [lectures](participation.md#attendance-and-late-arrival). If a drop covers what you missed, you don't need to submit anything, unless something serious or ongoing is happening.
+
+Submit a concession if:
+
+- you missed work that the drops do not cover, or
+- something serious or ongoing is affecting your studies.
+
+#### How to ask for one
+
+1. Fill in the [Student Declaration of Academic Concession Form](https://parsa-rajabi.github.io/CPSC-100/assets/academic-concession.pdf).
+2. Submit it as a PDF to the Academic Concessions assignment on [Canvas](https://canvas.ubc.ca/courses/199939/assignments). Do this as soon as you can, and within 5 business days of the missed work. Include supporting documents if you have them. We may ask for more.
+3. Come to the instructor's [drop-in hours](drop-in-hours.md) to talk about your situation. This meeting is required.
+
+> [!WARNING]
+> Submitting the form does not mean your concession is approved. You must also meet with the course instructor.
+
+#### How it is reviewed
+
+The instructor looks at what you are going through and how you have been doing in the course. If you have not been attending, keeping up or taking part, your concession may not be approved.
+
+This is rarely a simple yes or no, so come and talk to the instructor as soon as you can, even if you are not sure you qualify.
+
+If you miss the final exam, contact your faculty's advising office right away. They handle final exam concessions, not the course instructor, and for a deferred exam you must contact them within 48 hours. See [Final Exam](final.md#if-you-cannot-attend).
 
 ### Remarking Policy
 

@@ -531,3 +531,1371 @@ body .markdown-section {
         transition: none;
     }
 }
+
+
+/* Schedule page (docs/schedule.md, assets/js/schedule.js): a calendar, the weeks and the
+   deadlines. Quizzes are blue circles, labs green squares, project work brown diamonds
+   (orange in the dark theme), stand-ups violet crosses, retrospectives teal rings, peer evaluations
+   olive outlined squares the exam period navy triangles (near white in the dark theme)
+   and drop-in hours grey hourglasses. The
+   kinds differ by shape as well as colour, and the words are always there too. The mark colours
+   also differ in lightness, so no two look alike to colour-blind readers. Text is 4.5:1 or more and marks are 3:1 or more against their background in both themes. */
+.markdown-section .schedule {
+    --rule: #C9CED2;
+    --quiet: #5E6A71;
+    --quiz: #0055B7;
+    --quiz-fill: #D6E6F7;
+    --quiz-text: #00305F;
+    --lab: #12542D;
+    --lab-fill: #D9EEDF;
+    --lab-text: #143D26;
+    --project: #804400;
+    --project-fill: #FCEBC7;
+    --project-text: #553900;
+    --standup: #533181;
+    --standup-fill: #E4DFF7;
+    --standup-text: #33246F;
+    --retrospective: #00858F;
+    --retrospective-fill: #C5ECEB;
+    --retrospective-text: #00393F;
+    --peer: #818A00;
+    --peer-fill: #E7ECB9;
+    --peer-text: #343B00;
+    --on-mark: #FFFFFF;
+    --light: #FFF0B3;
+    --light-ink: #3D2F00;
+    --medium: #F2A033;
+    --medium-ink: #2B1700;
+    --busy: #7A2E0E;
+    --busy-ink: #FFFFFF;
+    --registration: #B3261E;
+    --exam: #002145;
+    --exam-fill: #CBD5E1;
+    --exam-text: #002145;
+    --hours: #5E6A71;
+    --off-fill: #ECEFF1;
+    --off-text: #333F48;
+    max-width: 52rem;
+    margin: 1rem 0 1.5rem;
+    container-type: inline-size;
+}
+
+:root[data-theme="dark"] .markdown-section .schedule {
+    --rule: #4A5560;
+    --quiet: #B2B4B4;
+    --quiz: #6FB1E7;
+    --quiz-fill: #123A5E;
+    --quiz-text: #BDDCF5;
+    --lab: #24A85B;
+    --lab-fill: #1D4630;
+    --lab-text: #BFE6CC;
+    --project: #CC6D00;
+    --project-fill: #4A3A12;
+    --project-text: #F0D9A0;
+    --standup: #987DE8;
+    --standup-fill: #372C66;
+    --standup-text: #DAD2FB;
+    --retrospective: #00E4F5;
+    --retrospective-fill: #0E4A4F;
+    --retrospective-text: #BDEFEF;
+    --peer: #B0BD00;
+    --peer-fill: #414A0C;
+    --peer-text: #E9F0B4;
+    --on-mark: #0B1F33;
+    --light: #51471F;
+    --light-ink: #FFF3C9;
+    --medium: #C9801F;
+    --medium-ink: #140B00;
+    --busy: #FFDF8C;
+    --busy-ink: #2B1700;
+    --registration: #FF7A6B;
+    --exam: #E8EDF2;
+    --exam-fill: #56636F;
+    --exam-text: #FFFFFF;
+    --hours: #B2B4B4;
+    --off-fill: #333B43;
+    --off-text: #E8EDF2;
+}
+
+.markdown-section .schedule [hidden] {
+    display: none !important;
+}
+
+.markdown-section .schedule :focus-visible {
+    outline: 2px solid var(--link-color);
+    outline-offset: 2px;
+}
+
+.markdown-section .schedule button {
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.markdown-section .schedule .kind-quiz { --mark: var(--quiz); --fill: var(--quiz-fill); --ink: var(--quiz-text); }
+.markdown-section .schedule .kind-viewing { --mark: var(--quiz); --fill: var(--quiz-fill); --ink: var(--quiz-text); }
+.markdown-section .schedule .kind-registration { --mark: var(--registration); --fill: #B3261E; --ink: #FFFFFF; }
+.markdown-section .schedule .kind-lab { --mark: var(--lab); --fill: var(--lab-fill); --ink: var(--lab-text); }
+.markdown-section .schedule .kind-project { --mark: var(--project); --fill: var(--project-fill); --ink: var(--project-text); }
+.markdown-section .schedule .kind-standup { --mark: var(--standup); --fill: var(--standup-fill); --ink: var(--standup-text); }
+.markdown-section .schedule .kind-retrospective { --mark: var(--retrospective); --fill: var(--retrospective-fill); --ink: var(--retrospective-text); }
+.markdown-section .schedule .kind-peer { --mark: var(--peer); --fill: var(--peer-fill); --ink: var(--peer-text); }
+.markdown-section .schedule .kind-exam { --mark: var(--exam); --fill: var(--exam-fill); --ink: var(--exam-text); }
+.markdown-section .schedule .kind-hours { --mark: var(--hours); --fill: transparent; --ink: var(--off-text); }
+.markdown-section .schedule .kind-off { --fill: var(--off-fill); --ink: var(--off-text); }
+
+.markdown-section .schedule .kind::before {
+    content: "";
+    display: inline-block;
+    flex: none;
+    width: 0.55rem;
+    height: 0.55rem;
+    margin-right: 0.5rem;
+    background: var(--mark);
+}
+
+.markdown-section .schedule .kind-quiz::before {
+    border-radius: 50%;
+}
+
+.markdown-section .schedule .kind-project::before {
+    transform: rotate(45deg) scale(0.9);
+}
+
+.markdown-section .schedule .kind-standup::before {
+    clip-path: polygon(33% 0, 67% 0, 67% 33%, 100% 33%, 100% 67%, 67% 67%, 67% 100%, 33% 100%, 33% 67%, 0 67%, 0 33%, 33% 33%);
+}
+
+.markdown-section .schedule .kind-retrospective::before {
+    box-sizing: border-box;
+    border: 0.15rem solid var(--mark);
+    border-radius: 50%;
+    background: none;
+}
+
+.markdown-section .schedule .kind-peer::before {
+    box-sizing: border-box;
+    border: 0.15rem solid var(--mark);
+    background: none;
+}
+
+/* An eye: quiz blue, because it is about a quiz. */
+.markdown-section .schedule .kind-viewing::before {
+    border-radius: 0 100%;
+    transform: rotate(45deg);
+}
+
+/* A flag. */
+.markdown-section .schedule .kind-registration::before {
+    clip-path: polygon(0 0, 100% 30%, 25% 60%, 25% 100%, 0 100%);
+}
+
+/* An hourglass. */
+.markdown-section .schedule .kind-hours::before {
+    clip-path: polygon(0 0, 100% 0, 50% 50%, 100% 100%, 0 100%, 50% 50%);
+}
+
+.markdown-section .schedule .kind-exam::before {
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+/* The lecture's code, such as W3A, which the Quizzes page uses to say what a quiz covers. */
+.markdown-section .schedule .lecture-code {
+    display: inline-block;
+    margin-right: 0.35em;
+    padding: 0 0.35em;
+    border: 1px solid var(--quiet);
+    border-radius: 4px;
+    color: var(--quiet);
+    font-size: 0.85em;
+    line-height: 1.35;
+}
+
+.markdown-section .schedule .drop-in-hours {
+    margin: 0 0 1rem;
+}
+
+.markdown-section .schedule .drop-in-hours:empty {
+    display: none;
+}
+
+.markdown-section .schedule .view-picker {
+    display: flex;
+    max-width: 24rem;
+    border: 1px solid var(--quiet);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.markdown-section .schedule .view-picker button {
+    flex: 1;
+    min-height: 44px;
+    padding: 0 0.5rem;
+    border: 0;
+    background: none;
+}
+
+.markdown-section .schedule .view-picker button:focus-visible {
+    outline-offset: -4px;
+}
+
+.markdown-section .schedule .view-picker button[aria-pressed="true"] {
+    background: var(--quiz-fill);
+    color: var(--quiz-text);
+    font-weight: 700;
+}
+
+.markdown-section .schedule .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+}
+
+.markdown-section .schedule .toolbar .view-picker {
+    flex: 0 1 36rem;
+    max-width: none;
+}
+
+.markdown-section .schedule .filter-button {
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 1px solid var(--quiet);
+    border-radius: 8px;
+    background: none;
+}
+
+.markdown-section .schedule .filter-button[aria-expanded="true"] {
+    background: var(--quiz-fill);
+    color: var(--quiz-text);
+}
+
+/* Where to submit, as a word in a rounded outline. Lecture codes have square corners. */
+.markdown-section .schedule .place {
+    display: inline-block;
+    margin-left: 0.5rem;
+    padding: 0 0.5em;
+    border: 1px solid var(--quiet);
+    border-radius: 999px;
+    color: var(--quiet);
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+.markdown-section .schedule .key-places {
+    display: none;
+}
+
+.markdown-section .schedule[data-view="calendar"] .key-places {
+    display: flex;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin-top: 0.5rem;
+}
+
+.markdown-section .schedule .key-places b {
+    flex: 1 0 100%;
+}
+
+.markdown-section .schedule .key-places .place {
+    margin-left: 0;
+}
+
+/* A checkbox for each kind, in its colour and with its icon, behind the Filter button. */
+.markdown-section .schedule .filter-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    margin-top: 0.75rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+}
+
+.markdown-section .schedule .filter-title {
+    align-self: center;
+}
+
+.markdown-section .schedule .filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.25rem;
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+.markdown-section .schedule .filter input {
+    width: 1.1rem;
+    height: 1.1rem;
+    margin: 0;
+    accent-color: var(--mark, var(--quiet));
+}
+
+.markdown-section .schedule .filter input:not(:checked) + span {
+    color: var(--quiet);
+    text-decoration: line-through;
+}
+
+/* On the last line of checkboxes, at the right. On phones it is under them. */
+.markdown-section .schedule .filter-all {
+    align-self: center;
+    width: 5.5rem;
+    min-height: 2.25rem;
+    margin-left: auto;
+    padding: 0;
+    border: 1px solid var(--quiet);
+    border-radius: 8px;
+    background: none;
+    font-size: 0.9em;
+}
+
+.markdown-section .schedule .key-mark,
+.markdown-section .schedule .key-title {
+    display: none;
+}
+
+.markdown-section .schedule[data-view="calendar"] .key-mark {
+    display: inline;
+}
+
+.markdown-section .schedule[data-view="calendar"] .key-title {
+    display: block;
+    flex: 1 0 100%;
+}
+
+.markdown-section .schedule .key-help {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin: 0.75rem 0;
+    color: var(--quiet);
+    font-size: 0.85em;
+}
+
+/* The deadline list has no lectures or days off, and Busy weeks has only what is due, so their part of the key goes. */
+.markdown-section .schedule[data-view="deadlines"] .key-help,
+.markdown-section .schedule[data-view="busy"] .key-help,
+.markdown-section .schedule[data-view="deadlines"] .filter-lecture,
+.markdown-section .schedule[data-view="busy"] .filter-lecture,
+.markdown-section .schedule[data-view="busy"] .filter-viewing,
+.markdown-section .schedule[data-view="busy"] .filter-registration,
+.markdown-section .schedule[data-view="busy"] .filter-exam,
+.markdown-section .schedule[data-view="deadlines"] .filter-hours,
+.markdown-section .schedule[data-view="busy"] .filter-hours {
+    display: none;
+}
+
+/* Nothing to filter or explain in the list of days with no class. */
+.markdown-section .schedule[data-view="no-class"] .key-help,
+.markdown-section .schedule[data-view="no-class"] .filter-button,
+.markdown-section .schedule[data-view="no-class"] .filter-panel {
+    display: none;
+}
+
+.markdown-section .schedule .no-class-days h3 {
+    margin: 1.5rem 0 0.25rem;
+    font-size: 1.1em;
+    font-weight: 700;
+}
+
+.markdown-section .schedule .no-class-note {
+    margin: 0 0 0.5rem;
+    color: var(--quiet);
+}
+
+.markdown-section .schedule .no-class-days ul {
+    margin: 0.5rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.markdown-section .schedule .no-class-days li {
+    display: grid;
+    grid-template-columns: 11.5rem 1fr;
+    gap: 0 1rem;
+    padding: 0.6rem 0;
+    border-top: 1px solid var(--rule);
+}
+
+.markdown-section .schedule .no-class-days li strong {
+    position: static;
+}
+
+.markdown-section .schedule .no-class-due {
+    grid-column: 2;
+    color: var(--quiet);
+    font-size: 0.9em;
+}
+
+.markdown-section .schedule .no-class-days .past,
+.markdown-section .schedule .no-class-days .past strong {
+    color: var(--quiet);
+}
+
+.markdown-section .schedule .sort-picker {
+    max-width: 14rem;
+    margin: 0.75rem 0 1rem;
+}
+
+/* Calendar */
+.markdown-section .schedule .calendar-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    margin: 1rem 0 0.5rem;
+}
+
+.markdown-section .schedule .calendar-title {
+    margin: 0;
+    font-size: 1.25em;
+    font-weight: 700;
+}
+
+.markdown-section .schedule .calendar-steps {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.markdown-section .schedule .calendar-steps button {
+    min-height: 44px;
+    padding: 0 0.8rem;
+    border: 1px solid var(--quiet);
+    border-radius: 8px;
+    background: none;
+    white-space: nowrap;
+}
+
+.markdown-section .schedule .calendar-steps button:hover:enabled {
+    background: var(--quiz-fill);
+    color: var(--quiz-text);
+}
+
+.markdown-section .schedule .calendar-steps button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.markdown-section .schedule .calendar-grid {
+    display: table;
+    width: 100%;
+    margin: 0;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.markdown-section .schedule .calendar-grid tr {
+    border: 0;
+    background: none;
+}
+
+.markdown-section .schedule .calendar-grid th {
+    padding: 0.4rem;
+    border: 0;
+    background: none;
+    color: var(--quiet);
+    font-weight: 400;
+    text-align: left;
+}
+
+.markdown-section .schedule .calendar-grid td {
+    position: relative;
+    height: 7.5rem;
+    padding: 0.4rem;
+    border: 1px solid var(--rule);
+    vertical-align: top;
+    text-align: left;
+}
+
+.markdown-section .schedule .calendar-grid .no-class {
+    background: var(--off-fill);
+}
+
+.markdown-section .schedule .calendar-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 1.7rem;
+}
+
+.markdown-section .schedule .calendar-number {
+    min-width: 1.6em;
+    border-radius: 999px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.markdown-section .schedule .today .calendar-number {
+    background: var(--link-color);
+    color: var(--base-background-color);
+    font-weight: 700;
+}
+
+.markdown-section .schedule .calendar-week {
+    color: var(--quiet);
+    font-size: 0.8em;
+}
+
+.markdown-section .schedule .other-month .calendar-number {
+    color: var(--quiet);
+    font-style: italic;
+}
+
+/* The lecture sits right under the date on every day. A week with a day off gives every day
+   room for a second line, so the bars below still line up. */
+.markdown-section .schedule .class-line {
+    height: 1.5rem;
+    margin-bottom: 0.3rem;
+    padding: 0 0.25rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+    line-height: 1.5rem;
+    white-space: nowrap;
+}
+
+.markdown-section .schedule .has-status .class-line {
+    height: 2.7rem;
+}
+
+/* Room for "Flex day: no class, take-home lecture", which takes two lines. */
+.markdown-section .schedule .has-take-home .class-line {
+    height: 3.8rem;
+}
+
+.markdown-section .schedule .class-line[class*="kind-"] {
+    background: var(--fill);
+    color: var(--ink);
+}
+
+.markdown-section .schedule .class-name,
+.markdown-section .schedule .class-status {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.markdown-section .schedule .class-name {
+    min-height: 1.5rem;
+}
+
+.markdown-section .schedule .class-name.kind::before {
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.15rem;
+}
+
+.markdown-section .schedule .class-line .lecture-code {
+    margin-right: 0.1em;
+    padding: 0 0.25em;
+}
+
+.markdown-section .schedule .class-status {
+    font-weight: 700;
+    line-height: 1.1rem;
+    white-space: normal;
+}
+
+.markdown-section .schedule .past .class-line {
+    background: none;
+    color: var(--quiet);
+}
+
+.markdown-section .schedule .calendar-flex {
+    display: none;
+}
+
+.markdown-section .schedule .key-off::before {
+    content: "";
+    display: inline-block;
+    width: 0.9rem;
+    height: 0.7rem;
+    margin-right: 0.5rem;
+    border: 1px solid var(--quiet);
+    background: var(--off-fill);
+}
+
+/* Quizzes and the exam period run as a bar from their first day to their last. Each day draws its own piece, and
+   the pieces reach over the cell's padding and border to meet. A bar that carries on after the
+   weekend ends in a point on Friday and starts with a notch on Monday. */
+.markdown-section .schedule .bar {
+    height: 1.4rem;
+    margin: 0.2rem calc(-0.4rem - 1px) 0;
+    font-size: 0.82em;
+    line-height: 1.4rem;
+}
+
+.markdown-section .schedule .bar.kind {
+    background: var(--fill);
+    color: var(--ink);
+}
+
+.markdown-section .schedule .bar.kind::before {
+    display: none;
+}
+
+.markdown-section .schedule .bar-label {
+    display: block;
+    overflow: hidden;
+    padding: 0 0.45rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.markdown-section .schedule .bar-start {
+    margin-left: 0;
+    border-radius: 5px 0 0 5px;
+}
+
+.markdown-section .schedule .bar-continued {
+    margin-left: -0.4rem;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0.4rem 50%);
+}
+
+.markdown-section .schedule .bar-continued .bar-label {
+    padding-left: 0.8rem;
+}
+
+.markdown-section .schedule .bar-continues {
+    margin-right: -0.4rem;
+    clip-path: polygon(0 0, calc(100% - 0.4rem) 0, 100% 50%, calc(100% - 0.4rem) 100%, 0 100%);
+}
+
+.markdown-section .schedule .bar-end {
+    margin-right: 0;
+    border-radius: 0 5px 5px 0;
+}
+
+/* The last day of a bar has a solid edge, so the end is easy to spot. */
+.markdown-section .schedule .bar-end.kind {
+    border-right: 4px solid var(--mark);
+}
+
+.markdown-section .schedule .bar-continues .bar-label {
+    padding-right: 0.3rem;
+    letter-spacing: -0.01em;
+}
+
+.markdown-section .schedule .bar-past.kind {
+    background: var(--off-fill);
+    color: var(--quiet);
+}
+
+/* Busy weeks. Yellow, orange and brown go steadily from light to dark (dark to light in the dark
+   theme), so they stay apart for colour-blind readers and in black and white. Each also has
+   its own shape, one, two or three bars filled in, and its word, so colour is never the only cue. */
+.markdown-section .schedule .busy-head,
+.markdown-section .schedule .week.busy-week summary {
+    display: grid;
+    grid-template-columns: 7.5rem repeat(5, minmax(0, 1fr)) 5.5rem;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.markdown-section .schedule .busy-head {
+    padding: 0.5rem 0 0.25rem;
+    color: var(--quiet);
+    text-align: center;
+}
+
+.markdown-section .schedule .week.busy-week summary {
+    padding: 0.25rem 0;
+}
+
+.markdown-section .schedule .week.busy-week summary::before {
+    display: none;
+}
+
+.markdown-section .schedule .busy-name {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 0.5rem;
+}
+
+.markdown-section .schedule .week.busy-week summary b {
+    min-width: 0;
+}
+
+.markdown-section .schedule .heat {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    min-height: 2.25rem;
+    padding: 0.2rem;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    font-size: 0.8rem;
+    line-height: 1.25;
+    text-align: center;
+}
+
+/* No class: grey if nothing is due, and striped either way, so it shows on top of any colour. */
+.markdown-section .schedule .heat.no-class {
+    position: relative;
+    isolation: isolate;
+}
+
+.markdown-section .schedule .heat.no-class:not([class*="level-"]),
+.markdown-section .schedule .busy-level.no-class {
+    background: var(--off-fill);
+    color: var(--off-text);
+}
+
+.markdown-section .schedule .heat.no-class::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    border-radius: 3px;
+    background: repeating-linear-gradient(-45deg, transparent 0 5px, color-mix(in srgb, currentColor 14%, transparent) 5px 7px);
+}
+
+.markdown-section .schedule .heat-off {
+    font-style: italic;
+}
+
+.markdown-section .schedule .busy-key .no-class {
+    min-height: 0;
+    margin-left: 1rem;
+    border-color: var(--rule);
+}
+
+.markdown-section .schedule .heat-item.big {
+    font-weight: 700;
+}
+
+.markdown-section .schedule .heat-count {
+    display: none;
+}
+
+.markdown-section .schedule .busy-key {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0.5rem 0;
+}
+
+.markdown-section .schedule .busy-key .busy-level {
+    min-width: 5.5rem;
+}
+
+.markdown-section .schedule .busy-note {
+    margin: 0 0 0.5rem;
+    color: var(--quiet);
+    font-size: 0.9em;
+}
+
+.markdown-section .schedule .busy-level {
+    padding: 0.15rem 0.25rem;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    font-size: 0.9em;
+    text-align: center;
+}
+
+.markdown-section .schedule .level-l { background: var(--light); color: var(--light-ink); border-color: var(--rule); }
+.markdown-section .schedule .level-m { background: var(--medium); color: var(--medium-ink); }
+.markdown-section .schedule .level-b { background: var(--busy); color: var(--busy-ink); }
+.markdown-section .schedule .level-n { color: var(--quiet); }
+
+.markdown-section .schedule .busy-level.level-b {
+    font-weight: 700;
+}
+
+.markdown-section .schedule .level-l,
+.markdown-section .schedule .level-m,
+.markdown-section .schedule .level-b {
+    --filled: 100%;
+}
+
+.markdown-section .schedule .level-l { --filled: 32%; }
+.markdown-section .schedule .level-m { --filled: 68%; }
+
+.markdown-section .schedule .level-l::before,
+.markdown-section .schedule .level-m::before,
+.markdown-section .schedule .level-b::before {
+    content: "";
+    display: inline-block;
+    flex: none;
+    width: 0.85rem;
+    height: 0.6rem;
+    margin-right: 0.4rem;
+    background: linear-gradient(to right, currentColor var(--filled), color-mix(in srgb, currentColor 28%, transparent) var(--filled));
+    clip-path: polygon(0 60%, 27% 60%, 27% 100%, 37% 100%, 37% 30%, 63% 30%, 63% 100%, 73% 100%, 73% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.markdown-section .schedule .heat::before {
+    align-self: center;
+    margin: 0 0 0.15rem;
+}
+
+/* Weeks that are over lose their colour, so what stands out is still ahead. */
+.markdown-section .schedule .busy .past .heat,
+.markdown-section .schedule .busy .past .busy-level {
+    background: none;
+    color: var(--quiet);
+    font-weight: 400;
+}
+
+.markdown-section .schedule .busy .past .busy-level {
+    border-color: transparent;
+}
+
+/* Deadlines by type: every type is open, in two columns where there is room. */
+.markdown-section .schedule .type-groups {
+    columns: 2 19rem;
+    column-gap: 2.5rem;
+    margin-top: 0.75rem;
+}
+
+.markdown-section .schedule .type-group {
+    break-inside: avoid;
+    padding-bottom: 1.25rem;
+}
+
+.markdown-section .schedule .type-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin: 0 0 0.35rem;
+    padding: 0 0.5rem 0.35rem;
+    border-bottom: 1px solid var(--rule);
+    color: inherit;
+    font-size: 1em;
+    font-weight: 700;
+}
+
+.markdown-section .schedule .type-note {
+    margin: 0.35rem 0.5rem 0;
+    color: var(--quiet);
+    font-size: 0.85em;
+}
+
+/* A retrospective and its peer evaluation, side by side. */
+.markdown-section .schedule .rounds {
+    display: table;
+    width: 100%;
+    max-width: 30rem;
+    margin: 0 0 1rem;
+    border-collapse: collapse;
+}
+
+.markdown-section .schedule .rounds tr {
+    border: 0;
+    background: none;
+}
+
+.markdown-section .schedule .rounds th,
+.markdown-section .schedule .rounds td {
+    padding: 0.35rem 0.25rem 0.35rem 0.5rem;
+    border: 0;
+    background: none;
+    font-weight: 400;
+    text-align: left;
+}
+
+.markdown-section .schedule .rounds th {
+    color: var(--quiet);
+}
+
+.markdown-section .schedule .deadlines .past,
+.markdown-section .schedule .deadlines .past strong {
+    color: var(--quiet);
+}
+
+.markdown-section .schedule .deadlines .past .kind::before {
+    opacity: 0.45;
+}
+
+/* Shown only while a student points at an item: the days it is open. */
+.markdown-section .schedule .calendar-grid .traced {
+    background: var(--fill);
+}
+
+.markdown-section .schedule .trace {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    text-align: left;
+}
+
+.markdown-section .schedule .calendar-hint {
+    margin: 0.5rem 0 0;
+    color: var(--quiet);
+    font-size: 0.9em;
+}
+
+.markdown-section .schedule .calendar-items {
+    display: grid;
+    gap: 0.25rem;
+    margin: 0.25rem 0 0;
+    padding: 0;
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.markdown-section .schedule .calendar-items li {
+    padding: 0.15rem 0.25rem;
+}
+
+.markdown-section .schedule .calendar-items .kind {
+    padding: 0.2rem 0.3rem 0.2rem 1.1rem;
+    border-radius: 4px;
+    background: var(--fill);
+    color: var(--ink);
+}
+
+/* Drop-in hours are not something due, so they have no colour. Changed ones have an outline. */
+.markdown-section .schedule .calendar-items .kind.kind-viewing,
+.markdown-section .schedule .calendar-items .kind.kind-hours {
+    background: none;
+}
+
+.markdown-section .schedule .calendar-items .kind-hours.changed {
+    box-shadow: inset 0 0 0 1px var(--rule);
+}
+
+/* "No lab" has an outline and no fill, so it does not look like a lab day. */
+.markdown-section .schedule td:not(.past) .calendar-items .kind-lab.changed {
+    background: none;
+    box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+/* Days that are over go grey and keep only their coloured shape, so what is left stands out. */
+.markdown-section .schedule .past .calendar-items li {
+    color: var(--quiet);
+}
+
+.markdown-section .schedule .past .calendar-items .kind {
+    background: var(--off-fill);
+    color: var(--quiet);
+}
+
+/* Add and drop deadlines are solid red with a white flag, so nobody misses them. */
+.markdown-section .schedule td:not(.past) .calendar-items .kind-registration::before {
+    background: #FFFFFF;
+}
+
+/* The shape sits outside the text, so wrapped words line up. */
+.markdown-section .schedule .calendar-items .kind {
+    position: relative;
+}
+
+.markdown-section .schedule .calendar-items .kind::before {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.35rem;
+    width: 0.5rem;
+    height: 0.5rem;
+}
+
+.markdown-section .schedule .bar-label.kind::before {
+    margin-right: 0.35rem;
+    width: 0.5rem;
+    height: 0.5rem;
+}
+
+.markdown-section .schedule .calendar-marks,
+.markdown-section .schedule .calendar-pick,
+.markdown-section .schedule .calendar-detail {
+    display: none;
+}
+
+/* Too narrow for words in five columns, so each day shows marks and its items go below. */
+@container (max-width: 40rem) {
+    /* Five tabs: three, then two. */
+    .markdown-section .schedule .toolbar .view-picker {
+        flex-wrap: wrap;
+    }
+
+    .markdown-section .schedule .toolbar .view-picker button {
+        flex: 1 0 30%;
+        padding: 0 0.1rem;
+    }
+
+    .markdown-section .schedule .busy-head,
+    .markdown-section .schedule .week.busy-week summary {
+        grid-template-columns: 4.2rem repeat(5, minmax(0, 1fr)) 4rem;
+        gap: 0.2rem;
+    }
+
+    .markdown-section .schedule .day-rest,
+    .markdown-section .schedule .heat-item {
+        display: none;
+    }
+
+    .markdown-section .schedule .heat-count {
+        display: inline;
+    }
+
+    .markdown-section .schedule .heat {
+        padding: 0;
+        font-size: 1rem;
+    }
+
+    .markdown-section .schedule .heat::before {
+        width: 0.7rem;
+        height: 0.5rem;
+    }
+
+    /* The three colours fill one line, and their names are enough. */
+    .markdown-section .schedule .busy-key {
+        flex-wrap: nowrap;
+    }
+
+    .markdown-section .schedule .key-end {
+        display: none;
+    }
+
+    .markdown-section .schedule .busy-key .no-class {
+        justify-content: center;
+        margin-left: 0;
+        padding: 0.15rem 0.25rem;
+        font-size: 0.9em;
+    }
+
+    .markdown-section .schedule .no-class-days li {
+        grid-template-columns: 6rem minmax(0, 1fr);
+        gap: 0 0.75rem;
+    }
+
+    /* No room beside the word, so the bars go above it. */
+    .markdown-section .schedule .busy-level {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .markdown-section .schedule .busy-level::before {
+        margin: 0.1rem 0;
+    }
+
+    .markdown-section .schedule .busy-key .busy-level {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .markdown-section .schedule .toolbar .view-picker {
+        flex: 1 0 100%;
+    }
+
+    .markdown-section .schedule .filter-panel {
+        flex-direction: column;
+    }
+
+    .markdown-section .schedule .filter-title {
+        align-self: flex-start;
+    }
+
+    /* One checkbox to a line, then the button under the last one. */
+    .markdown-section .schedule .filter-all {
+        align-self: flex-start;
+        margin: 0.25rem 0;
+    }
+
+    .markdown-section .schedule .calendar-steps {
+        flex: 1 0 100%;
+    }
+
+    .markdown-section .schedule .calendar-steps button {
+        flex: 1 1 auto;
+        padding: 0 0.4rem;
+    }
+
+    .markdown-section .schedule .calendar-grid th {
+        text-align: center;
+    }
+
+    .markdown-section .schedule .calendar-grid td {
+        height: 4.25rem;
+        padding: 0.3rem 0.4rem 0.4rem;
+    }
+
+    .markdown-section .schedule .calendar-head {
+        justify-content: center;
+    }
+
+    .markdown-section .schedule .calendar-flex {
+        display: block;
+        margin-top: 0.15rem;
+        font-size: 0.75em;
+        font-weight: 700;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .markdown-section .schedule .class-line,
+    .markdown-section .schedule .calendar-week,
+    .markdown-section .schedule .calendar-hint,
+    .markdown-section .schedule .calendar-items,
+    .markdown-section .schedule .bar-label {
+        display: none;
+    }
+
+    /* Bars become thin lines, and the item's mark sits on the day it is due. */
+    .markdown-section .schedule .bar {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        height: 0.6rem;
+        border-radius: 0;
+        clip-path: none;
+    }
+
+    .markdown-section .schedule .bar.kind {
+        background: linear-gradient(var(--mark), var(--mark)) center / 100% 3px no-repeat;
+    }
+
+    .markdown-section .schedule .bar-start.kind {
+        margin-left: 35%;
+    }
+
+    .markdown-section .schedule .bar-end.kind {
+        border: 0;
+        margin-right: 35%;
+    }
+
+    .markdown-section .schedule .bar-end.kind::before {
+        display: block;
+        margin: 0;
+    }
+
+    .markdown-section .schedule .bar-past.kind {
+        opacity: 0.45;
+    }
+
+    .markdown-section .schedule .calendar-pick {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: 0;
+        background: none;
+    }
+
+    .markdown-section .schedule .calendar-pick[aria-pressed="true"] {
+        box-shadow: inset 0 0 0 2px var(--link-color);
+    }
+
+    .markdown-section .schedule .calendar-marks {
+        display: flex;
+        justify-content: center;
+        gap: 0.25rem;
+        margin-top: 0.25rem;
+    }
+
+    .markdown-section .schedule .calendar-marks .kind::before {
+        display: block;
+        margin: 0;
+    }
+
+    .markdown-section .schedule .calendar-detail {
+        display: block;
+        margin-top: 0.75rem;
+    }
+
+    .markdown-section .schedule .calendar-detail-day {
+        margin: 0 0 0.25rem;
+        font-weight: 700;
+    }
+
+    .markdown-section .schedule .calendar-detail li {
+        padding: 0.3rem 0;
+    }
+}
+
+/* Weeks and deadlines. Each week is one line that opens, with a 48px touch target. */
+.markdown-section .schedule .week {
+    padding: 0;
+    border-bottom: 0;
+    border-top: 1px solid var(--rule);
+}
+
+/* Lines go between rows, so the first row of a list has none above it. */
+.markdown-section .schedule .weeks > .week:first-child,
+.markdown-section .schedule .deadlines .week:first-child,
+.markdown-section .schedule .no-class-days li:first-child {
+    border-top: 0;
+}
+
+.markdown-section .schedule .weeks {
+    margin-top: 0.5rem;
+}
+
+.markdown-section .schedule .week summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.75rem;
+    min-height: 48px;
+    padding: 0.4rem 0;
+    color: inherit;
+    list-style: none;
+}
+
+.markdown-section .schedule .week summary::-webkit-details-marker {
+    display: none;
+}
+
+/* An arrow that turns down when the line is open. */
+.markdown-section .schedule .week summary::before {
+    content: "";
+    width: 0.4rem;
+    height: 0.4rem;
+    border: solid var(--quiet);
+    border-width: 0 2px 2px 0;
+    margin-left: 0.2rem;
+    transform: rotate(-45deg);
+}
+
+.markdown-section .schedule .week[open] summary::before {
+    transform: rotate(45deg);
+}
+
+.markdown-section .schedule .week summary b {
+    min-width: 4rem;
+}
+
+.markdown-section .schedule .week-dates,
+.markdown-section .schedule li strong {
+    color: var(--quiet);
+    font-weight: 400;
+}
+
+.markdown-section .schedule .week-now {
+    color: var(--link-color);
+    font-size: 0.85em;
+    font-weight: 700;
+}
+
+.markdown-section .schedule .week-labels {
+    display: flex;
+    gap: 0.4rem;
+    margin-left: auto;
+}
+
+.markdown-section .schedule .week[open] .week-labels {
+    display: none;
+}
+
+.markdown-section .schedule .week-label {
+    padding: 0.1em 0.65em;
+    border-radius: 999px;
+    background: var(--fill);
+    color: var(--ink);
+    font-size: 0.8em;
+}
+
+.markdown-section .schedule ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.markdown-section .schedule li {
+    position: relative;
+    margin: 0;
+}
+
+.markdown-section .schedule .week ul {
+    padding-bottom: 1rem;
+}
+
+.markdown-section .schedule .week li,
+.markdown-section .schedule .deadlines li {
+    padding: 0.3rem 0 0.3rem 7.25rem;
+}
+
+/* Wrapped text lines up with the words, not with the mark. */
+.markdown-section .schedule .week li.kind {
+    padding-left: 8.3rem;
+}
+
+.markdown-section .schedule .deadlines li {
+    padding-right: 0.5rem;
+    padding-left: 6.2rem;
+}
+
+.markdown-section .schedule .deadlines li strong {
+    left: 0.5rem;
+    color: inherit;
+}
+
+/* Every other row is shaded, so a date and its item read as one line. */
+.markdown-section .schedule .deadlines li:nth-child(odd),
+.markdown-section .schedule .rounds tbody tr:nth-child(odd) {
+    border-radius: 4px;
+    background: color-mix(in srgb, var(--quiet) 11%, transparent);
+}
+
+.markdown-section .schedule .week.busy-week li {
+    padding-left: 6rem;
+}
+
+.markdown-section .schedule .deadline-item {
+    display: block;
+    padding-left: 1.05rem;
+}
+
+.markdown-section .schedule .week li.kind::before,
+.markdown-section .schedule .deadline-item::before {
+    margin-left: -1.05rem;
+}
+
+.markdown-section .schedule li strong {
+    position: absolute;
+    left: 0;
+}
+
+@container (max-width: 40rem) {
+    .markdown-section .schedule .place {
+        margin-left: 0;
+        padding: 0 0.4em;
+        font-size: 0.7rem;
+    }
+
+    .markdown-section .schedule .rounds {
+        font-size: 0.85em;
+    }
+
+    .markdown-section .schedule .rounds th,
+    .markdown-section .schedule .rounds td {
+        padding-right: 0.2rem;
+    }
+
+    .markdown-section .schedule .weeks .week li {
+        padding-left: 6.9rem;
+    }
+
+    .markdown-section .schedule .weeks .week li.kind {
+        padding-left: 7.95rem;
+    }
+}
+
+/* A gap between what happens in class and what is due. */
+.markdown-section .schedule .week .first-due {
+    margin-top: 0.9rem;
+}
+
+/* On a phone the top menu wraps onto three lines and covers the page title. The sidebar has
+   every one of its links, so hide the menu there. A page opened without the sidebar keeps it. */
+@media screen and (max-width: 768px) {
+    body:has(.sidebar) .app-nav {
+        display: none;
+    }
+
+    body:has(.sidebar) .app-nav:not(:empty) ~ main .markdown-section {
+        padding-top: 3.5rem;
+    }
+}

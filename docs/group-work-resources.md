@@ -7,9 +7,7 @@
 
 | Date | Update |
 | :--: | :----- |
-| Sep 28 | Added the retrospective template and how to use it. |
-| Sep 25 | Noted that a late contract and extra re-submissions cost marks on Part B. |
-| Sep 24 | Reworded for readability. |
+| Dec 28 | Updated for Spring 2027, with new dates in the contract and retrospective templates. |
 
 </details>
 
@@ -38,7 +36,7 @@ You complete the contract once, early in the term, and then use it all term. Wor
 - The template has a changelog, which is a dated list of changes. Start at Version 1.0 with the date. Add an entry whenever you revise the contract.
 
 > [!ATTENTION]
-> You cannot move ahead with the group project until your TA (teaching assistant) has approved your contract. Your group gets one free revision. A late contract costs marks on Project 1 Part B, and so does each re-submission after the free one. See [Project](project.md#group-contract) for the penalties.
+> Your group can't start the next part of the project until your TA (teaching assistant) approves your contract. Keep working on the AI detector report while you wait. The report is still due Tue Feb 2. Your group gets one free revision. A late contract costs marks, and so does each re-submission after the free one. See [Group contract](project.md#group-contract) for the dates and penalties.
 
 The template walks through these sections:
 
@@ -51,7 +49,7 @@ The template walks through these sections:
 | Group AI Usage Policy | Which tools are allowed, how output is checked, and consequences for not disclosing AI use |
 | Group Participation and Accountability | Attendance, contribution, response time, meeting deadlines |
 | Group Conflict Resolution | Your internal process, consequences, and repeat infractions |
-| Team Retrospective and Peer Evaluation | Dates for the two required retrospectives (meetings where the team looks back at how it is working), and how feedback stays constructive |
+| Team Retrospective and Peer Evaluation | Dates for the two graded-round retrospectives (meetings where the team looks back at how it is working), and how feedback stays constructive |
 | Signatures | Every member signs to accept the terms and consequences |
 
 ## Start Here
@@ -388,7 +386,7 @@ Useful message template:
 
 ## Retrospectives and Peer Evaluation
 
-A retrospective is a group conversation about how you worked together and what to improve next time. Your group submits three, each on the same day as a round of peer evaluation. The first is a practice round about completing the group contract. The due dates are on [Project](project.md#retrospectives).
+A retrospective is a group conversation about how you worked together and what to improve next time. Your group submits three, each due the day before a round of peer evaluation. The first is a practice round about completing the group contract. The due dates are on the [Schedule](schedule.md).
 
 - Plan for 30 to 45 minutes. Take longer if you need to. No step has a time limit.
 - Fill in one shared copy of the template. Short bullet points are enough.
@@ -419,7 +417,7 @@ Rotate the meeting roles each round. Start each retrospective by reviewing the t
 <details open>
 <summary>Team Retrospectives</summary>
 
-Your contract must name dates and times for two required retrospective meetings, one before each graded peer evaluation. Book them when you write the contract, not when the deadline arrives. Use the template in those meetings.
+Your contract must name dates and times for two retrospective meetings, one before each graded peer evaluation. Book them when you write the contract, not when the deadline arrives. Use the template in those meetings.
 
 Run a shorter one any time the team feels stuck. It does not need the template. Suggested agenda:
 
